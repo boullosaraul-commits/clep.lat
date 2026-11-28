@@ -1,59 +1,57 @@
 {
-  "generated_at": "2026-11-27T20:00:34+00:00",
-  "records": 8216,
-  "academic_records": 6964,
+  "generated_at": "2026-11-28T18:57:57+00:00",
+  "records": 8277,
+  "academic_records": 7028,
   "missing_editorial_score": 0,
   "buckets": {
-    "0_4_9": 6923,
-    "5_6_9": 36,
+    "0_4_9": 6994,
+    "5_6_9": 29,
     "7_8_9": 5
   },
   "decisions": {
-    "INELIGIBLE": 580,
-    "THEMATIC_REJECTED": 5123,
-    "THEMATIC_REVIEW": 1215,
-    "REVIEW": 36,
+    "INELIGIBLE": 592,
+    "THEMATIC_REJECTED": 5175,
+    "THEMATIC_REVIEW": 1222,
+    "REVIEW": 29,
     "PUBLISHABLE": 5,
     "ARCHIVE": 5
   },
   "by_source": {
     "academic_oai": {
-      "0_4_9": 4146,
-      "5_6_9": 34,
+      "0_4_9": 4160,
+      "5_6_9": 28,
       "7_8_9": 4
     },
     "crossref_academic": {
-      "0_4_9": 678
+      "0_4_9": 685
     },
     "doab_oai": {
-      "0_4_9": 1695,
-      "5_6_9": 1,
+      "0_4_9": 1741,
       "7_8_9": 1
     },
     "nep_report": {
-      "0_4_9": 404,
+      "0_4_9": 408,
       "5_6_9": 1
     }
   },
   "by_type": {
     "book": {
-      "0_4_9": 1695,
-      "5_6_9": 1,
+      "0_4_9": 1741,
       "7_8_9": 1
     },
     "chapter": {
-      "0_4_9": 444
+      "0_4_9": 446
     },
     "edition_translation": {
-      "0_4_9": 76
+      "0_4_9": 77
     },
     "paper": {
-      "0_4_9": 3574,
-      "5_6_9": 34,
+      "0_4_9": 3584,
+      "5_6_9": 28,
       "7_8_9": 4
     },
     "report": {
-      "0_4_9": 1109
+      "0_4_9": 1121
     },
     "special_issue": {
       "0_4_9": 2
@@ -65,11 +63,11 @@
   },
   "source_funnel": {
     "cepal-oai-publications": {
-      "discovered": 618,
-      "thematic_rejected": 233,
-      "thematic_review": 253,
+      "discovered": 626,
+      "thematic_rejected": 237,
+      "thematic_review": 255,
       "access_verified": 185,
-      "thematic_auto": 132
+      "thematic_auto": 134
     },
     "clacso-repository-oai": {
       "discovered": 306,
@@ -81,10 +79,10 @@
       "thematic_rescue": 1
     },
     "crossref-academic-novelties": {
-      "discovered": 678,
-      "thematic_rejected": 364,
-      "thematic_review": 206,
-      "thematic_auto": 108,
+      "discovered": 685,
+      "thematic_rejected": 369,
+      "thematic_review": 207,
+      "thematic_auto": 109,
       "access_verified": 3,
       "oa_evidence": 2
     },
@@ -92,7 +90,7 @@
       "discovered": 3250,
       "thematic_rejected": 2700,
       "thematic_review": 393,
-      "access_verified": 689,
+      "access_verified": 693,
       "thematic_auto": 157,
       "publishable": 4
     },
@@ -103,12 +101,12 @@
       "thematic_review": 1
     },
     "doab-economics": {
-      "discovered": 1697,
-      "thematic_rejected": 1453,
-      "oa_evidence": 1697,
+      "discovered": 1742,
+      "thematic_rejected": 1495,
+      "oa_evidence": 1742,
       "access_verified": 28,
-      "thematic_auto": 75,
-      "thematic_review": 166,
+      "thematic_auto": 76,
+      "thematic_review": 168,
       "thematic_rescue": 3,
       "publishable": 1
     },
@@ -129,12 +127,12 @@
       "thematic_review": 7
     },
     "nep-his": {
-      "discovered": 49,
+      "discovered": 52,
       "thematic_auto": 12,
-      "thematic_rejected": 25,
+      "thematic_rejected": 26,
       "access_verified": 13,
       "oa_evidence": 13,
-      "thematic_review": 12
+      "thematic_review": 14
     },
     "nep-hme": {
       "discovered": 12,
@@ -198,11 +196,11 @@
       "thematic_review": 22
     },
     "nep-pke": {
-      "discovered": 7,
+      "discovered": 8,
       "thematic_review": 2,
       "access_verified": 4,
       "oa_evidence": 4,
-      "thematic_rescue": 1,
+      "thematic_rescue": 2,
       "thematic_auto": 4
     },
     "nep-pub": {
@@ -223,10 +221,10 @@
     }
   },
   "health": {
-    "oa_pending": 5830,
-    "repec_metadata_pending": 1248,
+    "oa_pending": 5890,
+    "repec_metadata_pending": 1245,
     "publishable": 5,
-    "pluralist_rescues_total": 6
+    "pluralist_rescues_total": 7
   },
   "calibration_sample": {
     "pluralist_rescues": [
@@ -268,6 +266,19 @@
         "relevance_reasons": "decision=REVISION_EDITORIAL;disciplina=economia;areas=historia-pensamiento-metodologia;anclas=economics;pluralismo_rescate=si;senales_pluralistas=feminist economics;historia-pensamiento-metodologia=feminist economics",
         "access_status": "PUBLIC_ACCESS_VERIFIED",
         "oa_status": "VERIFICADO_FUENTE"
+      },
+      {
+        "candidate_id": "CAND-57B3A75D5F358044",
+        "title": "From Correlation to Ideology? A Critical Reassessment of",
+        "source": "nep-pke",
+        "type": "paper",
+        "score": "0.0",
+        "decision": "INELIGIBLE",
+        "components": "eligibilidad=fallida",
+        "relevance_score": "28",
+        "relevance_reasons": "decision=REVISION_EDITORIAL;disciplina=economia;areas=historia-pensamiento-metodologia,trabajo-distribucion-bienestar;anclas=ninguna;pluralismo_rescate=si;senales_pluralistas=wage-led;historia-pensamiento-metodologia=wage-led;trabajo-distribucion-bienestar=wage",
+        "access_status": "",
+        "oa_status": "POR_VERIFICAR"
       },
       {
         "candidate_id": "CAND-6CB9A4049F39E8A5",
@@ -372,19 +383,6 @@
         "components": "editorial_decision=REVIEW;P=3.0;V=2.0;A=0.5;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=economia-politica-instituciones,internacional-latinoamerica,trabajo-distribucion-bienestar;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
         "relevance_score": "43",
         "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=economia-politica-instituciones,internacional-latinoamerica,trabajo-distribucion-bienestar;anclas=trabajo;pluralismo_rescate=no;senales_pluralistas=ninguna;economia-politica-instituciones=poder;internacional-latinoamerica=colombia;trabajo-distribucion-bienestar=trabajo",
-        "access_status": "PUBLIC_ACCESS_VERIFIED",
-        "oa_status": "POR_VERIFICAR"
-      },
-      {
-        "candidate_id": "CAND-E6E3D48207A1BC01",
-        "title": "Caracterización de sistemas de producción ovina en el altiplano central de México",
-        "source": "dialnet-articles-oai",
-        "type": "paper",
-        "score": "6.5",
-        "decision": "REVIEW",
-        "components": "editorial_decision=REVIEW;P=3.0;V=2.0;A=0.5;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=internacional-latinoamerica,produccion-reproduccion-sectorial,trabajo-distribucion-bienestar;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
-        "relevance_score": "47",
-        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,produccion-reproduccion-sectorial,trabajo-distribucion-bienestar;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=mexico,méxico;produccion-reproduccion-sectorial=production system;trabajo-distribucion-bienestar=welfare",
         "access_status": "PUBLIC_ACCESS_VERIFIED",
         "oa_status": "POR_VERIFICAR"
       },
@@ -558,32 +556,6 @@
         "oa_status": "POR_VERIFICAR"
       },
       {
-        "candidate_id": "CAND-261E04317C5E1D61",
-        "title": "Letters on the moral and religious state of South America: el método lancasteriano y su relación con la gramaticografía argentina a través de la correspondencia de James Thomson",
-        "source": "dialnet-articles-oai",
-        "type": "paper",
-        "score": "5.5",
-        "decision": "REVIEW",
-        "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=0.5;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=internacional-latinoamerica,trabajo-distribucion-bienestar;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
-        "relevance_score": "32",
-        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,trabajo-distribucion-bienestar;anclas=trabajo;pluralismo_rescate=no;senales_pluralistas=ninguna;exclusiones=lingüística;internacional-latinoamerica=argentina;trabajo-distribucion-bienestar=labor,trabajo",
-        "access_status": "PUBLIC_ACCESS_VERIFIED",
-        "oa_status": "POR_VERIFICAR"
-      },
-      {
-        "candidate_id": "CAND-37F2002CC2DB7393",
-        "title": "Tecnología, innovación y digitalización durante la COVID-19: Claves para la permanencia de las empresas familiares en ciudades del interior de Venezuela",
-        "source": "dialnet-articles-oai",
-        "type": "paper",
-        "score": "5.5",
-        "decision": "REVIEW",
-        "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=0.5;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=economia-politica-instituciones,trabajo-distribucion-bienestar;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
-        "relevance_score": "30",
-        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=economia-politica-instituciones,trabajo-distribucion-bienestar;anclas=economic;pluralismo_rescate=no;senales_pluralistas=ninguna;economia-politica-instituciones=institutions;trabajo-distribucion-bienestar=employment",
-        "access_status": "PUBLIC_ACCESS_VERIFIED",
-        "oa_status": "POR_VERIFICAR"
-      },
-      {
         "candidate_id": "CAND-4378195DF75A9821",
         "title": "Mujeres jóvenes en México. Entre la precariedad laboral y el trabajo doméstico",
         "source": "dialnet-articles-oai",
@@ -632,6 +604,45 @@
         "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=0.5;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=economia-politica-instituciones,internacional-latinoamerica;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
         "relevance_score": "30",
         "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=economia-politica-instituciones,internacional-latinoamerica;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna;economia-politica-instituciones=power;internacional-latinoamerica=peru,global south",
+        "access_status": "PUBLIC_ACCESS_VERIFIED",
+        "oa_status": "POR_VERIFICAR"
+      },
+      {
+        "candidate_id": "CAND-89E21E936D88C1D6",
+        "title": "Política de Ciencia Tecnología e Innovación en Colombia: aportes entre 2000 y 2022",
+        "source": "dialnet-articles-oai",
+        "type": "paper",
+        "score": "5.5",
+        "decision": "REVIEW",
+        "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=0.5;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=internacional-latinoamerica,trabajo-distribucion-bienestar;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
+        "relevance_score": "32",
+        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,trabajo-distribucion-bienestar;anclas=económico;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=colombia;trabajo-distribucion-bienestar=distribución",
+        "access_status": "PUBLIC_ACCESS_VERIFIED",
+        "oa_status": "POR_VERIFICAR"
+      },
+      {
+        "candidate_id": "CAND-8E73AC66112F0A0F",
+        "title": "La resignificación del marco curricular común en contextos comunitarios: del currículum prescrito al currículum vivido en la educación media superior",
+        "source": "dialnet-articles-oai",
+        "type": "paper",
+        "score": "5.5",
+        "decision": "REVIEW",
+        "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=0.5;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=economia-politica-instituciones,internacional-latinoamerica;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
+        "relevance_score": "30",
+        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=economia-politica-instituciones,internacional-latinoamerica;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna;economia-politica-instituciones=institutions;internacional-latinoamerica=mexico",
+        "access_status": "PUBLIC_ACCESS_VERIFIED",
+        "oa_status": "POR_VERIFICAR"
+      },
+      {
+        "candidate_id": "CAND-97F1542EC44B5E19",
+        "title": "Corrupción de líderes sindicales en México: los casos de Leonardo Rodríguez Alcaine y Carlos Romero Deschamps",
+        "source": "dialnet-articles-oai",
+        "type": "paper",
+        "score": "5.5",
+        "decision": "REVIEW",
+        "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=0.5;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=internacional-latinoamerica,economia-politica-instituciones;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
+        "relevance_score": "31",
+        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,economia-politica-instituciones;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=méxico;economia-politica-instituciones=poder",
         "access_status": "PUBLIC_ACCESS_VERIFIED",
         "oa_status": "POR_VERIFICAR"
       }
@@ -991,32 +1002,6 @@
         "oa_status": "POR_VERIFICAR"
       },
       {
-        "candidate_id": "CAND-B5839187F69354C9",
-        "title": "Hematologies",
-        "source": "doab-economics",
-        "type": "book",
-        "score": "6.5",
-        "decision": "REVIEW",
-        "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=0.5;O=1.0;R=0.0;H=1.0;freshness=publication_date;areas=economia-politica-instituciones,historia-pensamiento-metodologia;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=political economy",
-        "relevance_score": "30",
-        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=economia-politica-instituciones,historia-pensamiento-metodologia;anclas=economy,political economy;pluralismo_rescate=no;senales_pluralistas=political economy;exclusiones=medicine,medical,nursing;economia-politica-instituciones=political economy;historia-pensamiento-metodologia=political economy",
-        "access_status": "PUBLIC_ACCESS_VERIFIED",
-        "oa_status": "VERIFICADO_FUENTE"
-      },
-      {
-        "candidate_id": "CAND-E6E3D48207A1BC01",
-        "title": "Caracterización de sistemas de producción ovina en el altiplano central de México",
-        "source": "dialnet-articles-oai",
-        "type": "paper",
-        "score": "6.5",
-        "decision": "REVIEW",
-        "components": "editorial_decision=REVIEW;P=3.0;V=2.0;A=0.5;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=internacional-latinoamerica,produccion-reproduccion-sectorial,trabajo-distribucion-bienestar;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
-        "relevance_score": "47",
-        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,produccion-reproduccion-sectorial,trabajo-distribucion-bienestar;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=mexico,méxico;produccion-reproduccion-sectorial=production system;trabajo-distribucion-bienestar=welfare",
-        "access_status": "PUBLIC_ACCESS_VERIFIED",
-        "oa_status": "POR_VERIFICAR"
-      },
-      {
         "candidate_id": "CAND-EF9E575FCEF21940",
         "title": "A proporcionalidade na compensação ambiental após a ADI 3.378: o limite do Grau de Impacto",
         "source": "dialnet-articles-oai",
@@ -1212,32 +1197,6 @@
         "oa_status": "POR_VERIFICAR"
       },
       {
-        "candidate_id": "CAND-261E04317C5E1D61",
-        "title": "Letters on the moral and religious state of South America: el método lancasteriano y su relación con la gramaticografía argentina a través de la correspondencia de James Thomson",
-        "source": "dialnet-articles-oai",
-        "type": "paper",
-        "score": "5.5",
-        "decision": "REVIEW",
-        "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=0.5;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=internacional-latinoamerica,trabajo-distribucion-bienestar;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
-        "relevance_score": "32",
-        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,trabajo-distribucion-bienestar;anclas=trabajo;pluralismo_rescate=no;senales_pluralistas=ninguna;exclusiones=lingüística;internacional-latinoamerica=argentina;trabajo-distribucion-bienestar=labor,trabajo",
-        "access_status": "PUBLIC_ACCESS_VERIFIED",
-        "oa_status": "POR_VERIFICAR"
-      },
-      {
-        "candidate_id": "CAND-37F2002CC2DB7393",
-        "title": "Tecnología, innovación y digitalización durante la COVID-19: Claves para la permanencia de las empresas familiares en ciudades del interior de Venezuela",
-        "source": "dialnet-articles-oai",
-        "type": "paper",
-        "score": "5.5",
-        "decision": "REVIEW",
-        "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=0.5;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=economia-politica-instituciones,trabajo-distribucion-bienestar;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
-        "relevance_score": "30",
-        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=economia-politica-instituciones,trabajo-distribucion-bienestar;anclas=economic;pluralismo_rescate=no;senales_pluralistas=ninguna;economia-politica-instituciones=institutions;trabajo-distribucion-bienestar=employment",
-        "access_status": "PUBLIC_ACCESS_VERIFIED",
-        "oa_status": "POR_VERIFICAR"
-      },
-      {
         "candidate_id": "CAND-4378195DF75A9821",
         "title": "Mujeres jóvenes en México. Entre la precariedad laboral y el trabajo doméstico",
         "source": "dialnet-articles-oai",
@@ -1286,6 +1245,58 @@
         "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=0.5;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=economia-politica-instituciones,internacional-latinoamerica;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
         "relevance_score": "30",
         "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=economia-politica-instituciones,internacional-latinoamerica;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna;economia-politica-instituciones=power;internacional-latinoamerica=peru,global south",
+        "access_status": "PUBLIC_ACCESS_VERIFIED",
+        "oa_status": "POR_VERIFICAR"
+      },
+      {
+        "candidate_id": "CAND-89E21E936D88C1D6",
+        "title": "Política de Ciencia Tecnología e Innovación en Colombia: aportes entre 2000 y 2022",
+        "source": "dialnet-articles-oai",
+        "type": "paper",
+        "score": "5.5",
+        "decision": "REVIEW",
+        "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=0.5;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=internacional-latinoamerica,trabajo-distribucion-bienestar;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
+        "relevance_score": "32",
+        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,trabajo-distribucion-bienestar;anclas=económico;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=colombia;trabajo-distribucion-bienestar=distribución",
+        "access_status": "PUBLIC_ACCESS_VERIFIED",
+        "oa_status": "POR_VERIFICAR"
+      },
+      {
+        "candidate_id": "CAND-8E73AC66112F0A0F",
+        "title": "La resignificación del marco curricular común en contextos comunitarios: del currículum prescrito al currículum vivido en la educación media superior",
+        "source": "dialnet-articles-oai",
+        "type": "paper",
+        "score": "5.5",
+        "decision": "REVIEW",
+        "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=0.5;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=economia-politica-instituciones,internacional-latinoamerica;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
+        "relevance_score": "30",
+        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=economia-politica-instituciones,internacional-latinoamerica;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna;economia-politica-instituciones=institutions;internacional-latinoamerica=mexico",
+        "access_status": "PUBLIC_ACCESS_VERIFIED",
+        "oa_status": "POR_VERIFICAR"
+      },
+      {
+        "candidate_id": "CAND-97F1542EC44B5E19",
+        "title": "Corrupción de líderes sindicales en México: los casos de Leonardo Rodríguez Alcaine y Carlos Romero Deschamps",
+        "source": "dialnet-articles-oai",
+        "type": "paper",
+        "score": "5.5",
+        "decision": "REVIEW",
+        "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=0.5;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=internacional-latinoamerica,economia-politica-instituciones;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
+        "relevance_score": "31",
+        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,economia-politica-instituciones;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=méxico;economia-politica-instituciones=poder",
+        "access_status": "PUBLIC_ACCESS_VERIFIED",
+        "oa_status": "POR_VERIFICAR"
+      },
+      {
+        "candidate_id": "CAND-B544F5ACFF26AC8E",
+        "title": "Banco general como actor del desarrollo sostenible en panamá: análisis de la integración de los objetivos de desarrollo sostenible y las finanzas sostenibles en sus reportes corporativos (2023-2025)",
+        "source": "dialnet-articles-oai",
+        "type": "paper",
+        "score": "5.5",
+        "decision": "REVIEW",
+        "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=0.5;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=finanzas-sector-publico,economia-politica-instituciones;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
+        "relevance_score": "33",
+        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=finanzas-sector-publico,economia-politica-instituciones;anclas=economic,finance,financial,finanzas;pluralismo_rescate=no;senales_pluralistas=ninguna;finanzas-sector-publico=finance,financial,banking,finanzas;economia-politica-instituciones=institutions",
         "access_status": "PUBLIC_ACCESS_VERIFIED",
         "oa_status": "POR_VERIFICAR"
       }
@@ -1358,32 +1369,6 @@
       "oa_status": "POR_VERIFICAR"
     },
     {
-      "candidate_id": "CAND-E6E3D48207A1BC01",
-      "title": "Caracterización de sistemas de producción ovina en el altiplano central de México",
-      "source": "dialnet-articles-oai",
-      "type": "paper",
-      "score": "6.5",
-      "decision": "REVIEW",
-      "components": "editorial_decision=REVIEW;P=3.0;V=2.0;A=0.5;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=internacional-latinoamerica,produccion-reproduccion-sectorial,trabajo-distribucion-bienestar;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
-      "relevance_score": "47",
-      "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,produccion-reproduccion-sectorial,trabajo-distribucion-bienestar;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=mexico,méxico;produccion-reproduccion-sectorial=production system;trabajo-distribucion-bienestar=welfare",
-      "access_status": "PUBLIC_ACCESS_VERIFIED",
-      "oa_status": "POR_VERIFICAR"
-    },
-    {
-      "candidate_id": "CAND-B5839187F69354C9",
-      "title": "Hematologies",
-      "source": "doab-economics",
-      "type": "book",
-      "score": "6.5",
-      "decision": "REVIEW",
-      "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=0.5;O=1.0;R=0.0;H=1.0;freshness=publication_date;areas=economia-politica-instituciones,historia-pensamiento-metodologia;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=political economy",
-      "relevance_score": "30",
-      "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=economia-politica-instituciones,historia-pensamiento-metodologia;anclas=economy,political economy;pluralismo_rescate=no;senales_pluralistas=political economy;exclusiones=medicine,medical,nursing;economia-politica-instituciones=political economy;historia-pensamiento-metodologia=political economy",
-      "access_status": "PUBLIC_ACCESS_VERIFIED",
-      "oa_status": "VERIFICADO_FUENTE"
-    },
-    {
       "candidate_id": "CAND-44E92953820C456D",
       "title": "Transformación social a partir de la seguridad alimentaria: huertas orgánicas en entornos de educación media",
       "source": "dialnet-articles-oai",
@@ -1445,6 +1430,32 @@
       "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=1.0;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=internacional-latinoamerica,trabajo-distribucion-bienestar;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
       "relevance_score": "32",
       "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,trabajo-distribucion-bienestar;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=mexico,méxico;trabajo-distribucion-bienestar=labor",
+      "access_status": "PUBLIC_ACCESS_VERIFIED",
+      "oa_status": "POR_VERIFICAR"
+    },
+    {
+      "candidate_id": "CAND-CBC96A79AE572F33",
+      "title": "Procesos de gerencia estratégica en empresas de construcción del departamento de Córdoba",
+      "source": "dialnet-articles-oai",
+      "type": "paper",
+      "score": "6.0",
+      "decision": "REVIEW",
+      "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=1.0;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=macroeconomia-dinero,internacional-latinoamerica,trabajo-distribucion-bienestar;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
+      "relevance_score": "43",
+      "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=macroeconomia-dinero,internacional-latinoamerica,trabajo-distribucion-bienestar;anclas=economic,macroeconomic;pluralismo_rescate=no;senales_pluralistas=ninguna;macroeconomia-dinero=macroeconomic;internacional-latinoamerica=colombia;trabajo-distribucion-bienestar=unemployment",
+      "access_status": "PUBLIC_ACCESS_VERIFIED",
+      "oa_status": "POR_VERIFICAR"
+    },
+    {
+      "candidate_id": "CAND-34760F75010FC4C4",
+      "title": "US media hegemony: the creation and normalization of latin american stereotypes — ES: Hegemonía de los medios estadounidenses: la creación y normalización de estereotipos latinos americanos",
+      "source": "dialnet-articles-oai",
+      "type": "paper",
+      "score": "6.0",
+      "decision": "REVIEW",
+      "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=1.0;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=internacional-latinoamerica,economia-politica-instituciones;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
+      "relevance_score": "34",
+      "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,economia-politica-instituciones;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=latin american;economia-politica-instituciones=power",
       "access_status": "PUBLIC_ACCESS_VERIFIED",
       "oa_status": "POR_VERIFICAR"
     }
