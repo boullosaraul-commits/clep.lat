@@ -1,43 +1,41 @@
 {
-  "generated_at": "2026-11-28T18:57:57+00:00",
-  "records": 8277,
-  "academic_records": 7028,
+  "generated_at": "2026-11-29T19:17:16+00:00",
+  "records": 8479,
+  "academic_records": 7234,
   "missing_editorial_score": 0,
   "buckets": {
-    "0_4_9": 6994,
+    "0_4_9": 7201,
     "5_6_9": 29,
-    "7_8_9": 5
+    "7_8_9": 4
   },
   "decisions": {
-    "INELIGIBLE": 592,
-    "THEMATIC_REJECTED": 5175,
-    "THEMATIC_REVIEW": 1222,
+    "INELIGIBLE": 599,
+    "THEMATIC_REJECTED": 5341,
+    "THEMATIC_REVIEW": 1256,
     "REVIEW": 29,
-    "PUBLISHABLE": 5,
-    "ARCHIVE": 5
+    "ARCHIVE": 5,
+    "PUBLISHABLE": 4
   },
   "by_source": {
     "academic_oai": {
-      "0_4_9": 4160,
+      "0_4_9": 4360,
       "5_6_9": 28,
       "7_8_9": 4
     },
     "crossref_academic": {
-      "0_4_9": 685
+      "0_4_9": 687
     },
     "doab_oai": {
-      "0_4_9": 1741,
-      "7_8_9": 1
+      "0_4_9": 1742
     },
     "nep_report": {
-      "0_4_9": 408,
+      "0_4_9": 412,
       "5_6_9": 1
     }
   },
   "by_type": {
     "book": {
-      "0_4_9": 1741,
-      "7_8_9": 1
+      "0_4_9": 1742
     },
     "chapter": {
       "0_4_9": 446
@@ -46,12 +44,12 @@
       "0_4_9": 77
     },
     "paper": {
-      "0_4_9": 3584,
+      "0_4_9": 3788,
       "5_6_9": 28,
       "7_8_9": 4
     },
     "report": {
-      "0_4_9": 1121
+      "0_4_9": 1123
     },
     "special_issue": {
       "0_4_9": 2
@@ -79,19 +77,19 @@
       "thematic_rescue": 1
     },
     "crossref-academic-novelties": {
-      "discovered": 685,
-      "thematic_rejected": 369,
-      "thematic_review": 207,
+      "discovered": 687,
+      "thematic_rejected": 370,
+      "thematic_review": 208,
       "thematic_auto": 109,
       "access_verified": 3,
       "oa_evidence": 2
     },
     "dialnet-articles-oai": {
-      "discovered": 3250,
-      "thematic_rejected": 2700,
-      "thematic_review": 393,
+      "discovered": 3450,
+      "thematic_rejected": 2864,
+      "thematic_review": 425,
       "access_verified": 693,
-      "thematic_auto": 157,
+      "thematic_auto": 161,
       "publishable": 4
     },
     "dialnet-theses-oai": {
@@ -107,8 +105,7 @@
       "access_verified": 28,
       "thematic_auto": 76,
       "thematic_review": 168,
-      "thematic_rescue": 3,
-      "publishable": 1
+      "thematic_rescue": 3
     },
     "nep-dev": {
       "discovered": 14,
@@ -127,9 +124,9 @@
       "thematic_review": 7
     },
     "nep-his": {
-      "discovered": 52,
+      "discovered": 53,
       "thematic_auto": 12,
-      "thematic_rejected": 26,
+      "thematic_rejected": 27,
       "access_verified": 13,
       "oa_evidence": 13,
       "thematic_review": 14
@@ -188,20 +185,20 @@
       "thematic_rejected": 40
     },
     "nep-mon": {
-      "discovered": 76,
+      "discovered": 77,
       "thematic_auto": 46,
       "access_verified": 26,
       "oa_evidence": 26,
       "thematic_rejected": 8,
-      "thematic_review": 22
+      "thematic_review": 23
     },
     "nep-pke": {
-      "discovered": 8,
+      "discovered": 10,
       "thematic_review": 2,
-      "access_verified": 4,
-      "oa_evidence": 4,
+      "access_verified": 5,
+      "oa_evidence": 5,
       "thematic_rescue": 2,
-      "thematic_auto": 4
+      "thematic_auto": 6
     },
     "nep-pub": {
       "discovered": 8,
@@ -221,9 +218,9 @@
     }
   },
   "health": {
-    "oa_pending": 5890,
-    "repec_metadata_pending": 1245,
-    "publishable": 5,
+    "oa_pending": 6095,
+    "repec_metadata_pending": 1241,
+    "publishable": 4,
     "pluralist_rescues_total": 7
   },
   "calibration_sample": {
@@ -649,6 +646,19 @@
     ],
     "thematic_rejected": [
       {
+        "candidate_id": "CAND-000201520D488504",
+        "title": "Instantáneas y paisajes sobre biotecnología en la prensa española: análisis de prensa de tres aplicaciones biotecnológicas en el año 2002: alimentos y cultivos transgénicos, terapia genética y clonación",
+        "source": "dialnet-articles-oai",
+        "type": "paper",
+        "score": "0.0",
+        "decision": "THEMATIC_REJECTED",
+        "components": "pertinencia_temática=no_aprobada",
+        "relevance_score": "0",
+        "relevance_reasons": "decision=ARCHIVADO;disciplina=no_confirmada;areas=ninguna;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna",
+        "access_status": "SOURCE_UNCHECKED",
+        "oa_status": "POR_VERIFICAR"
+      },
+      {
         "candidate_id": "CAND-0006E8BBF37190EB",
         "title": "El baldaquino de la iglesia de San Salvador de Murillo de Gállego (1791-1792), un proyecto clasicista del arquitecto ilustrado Agustín Sanz en la estela de Ventura Rodríguez, I: estudio histórico",
         "source": "dialnet-articles-oai",
@@ -958,19 +968,6 @@
         "relevance_score": "0",
         "relevance_reasons": "decision=ARCHIVADO;disciplina=no_confirmada;areas=ninguna;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna",
         "access_status": "SOURCE_OA_UNCHECKED",
-        "oa_status": "VERIFICADO_FUENTE"
-      },
-      {
-        "candidate_id": "CAND-01A22858A6789DEE",
-        "title": "Dynamic Discrete Choice and Inverse Reinforcement Learning: Inferring Preferences and Beliefs From Human Behavior",
-        "source": "nep-ecm",
-        "type": "paper",
-        "score": "0.0",
-        "decision": "THEMATIC_REJECTED",
-        "components": "pertinencia_temática=no_aprobada",
-        "relevance_score": "3",
-        "relevance_reasons": "decision=ARCHIVADO;disciplina=economia;areas=ninguna;anclas=economics;pluralismo_rescate=no;senales_pluralistas=ninguna",
-        "access_status": "PUBLIC_ACCESS_VERIFIED",
         "oa_status": "VERIFICADO_FUENTE"
       }
     ],
@@ -1304,19 +1301,6 @@
   },
   "top_candidates": [
     {
-      "candidate_id": "CAND-845C5F61552EB0AA",
-      "title": "Sons of the Gods, Children of Earth",
-      "source": "doab-economics",
-      "type": "book",
-      "score": "7.5",
-      "decision": "PUBLISHABLE",
-      "components": "editorial_decision=PUBLISHABLE;P=3.0;V=1.0;A=0.5;O=1.0;R=0.0;H=2.0;freshness=publication_date;areas=economia-politica-instituciones,historia-pensamiento-metodologia;plural_explicit=marxian;plural_concepts=ninguna;plural_history=ninguna",
-      "relevance_score": "30",
-      "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=economia-politica-instituciones,historia-pensamiento-metodologia;anclas=economic;pluralismo_rescate=no;senales_pluralistas=marxian;exclusiones=literary studies;economia-politica-instituciones=power,marx;historia-pensamiento-metodologia=marxian",
-      "access_status": "PUBLIC_ACCESS_VERIFIED",
-      "oa_status": "VERIFICADO_FUENTE"
-    },
-    {
       "candidate_id": "CAND-5971A3D19D943CFB",
       "title": "Entre CAD e inteligencia artificial: Utilidad situada en la arquitectura Brasileña",
       "source": "dialnet-articles-oai",
@@ -1456,6 +1440,19 @@
       "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=1.0;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=internacional-latinoamerica,economia-politica-instituciones;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
       "relevance_score": "34",
       "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,economia-politica-instituciones;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=latin american;economia-politica-instituciones=power",
+      "access_status": "PUBLIC_ACCESS_VERIFIED",
+      "oa_status": "POR_VERIFICAR"
+    },
+    {
+      "candidate_id": "CAND-86FBFF14F6B15806",
+      "title": "Madurez digital en empresas de base tecnológica en Sinaloa, México: un análisis sectorial",
+      "source": "dialnet-articles-oai",
+      "type": "paper",
+      "score": "6.0",
+      "decision": "REVIEW",
+      "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=1.0;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=internacional-latinoamerica,trabajo-distribucion-bienestar;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
+      "relevance_score": "32",
+      "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,trabajo-distribucion-bienestar;anclas=economy;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=méxico;trabajo-distribucion-bienestar=labor,employment",
       "access_status": "PUBLIC_ACCESS_VERIFIED",
       "oa_status": "POR_VERIFICAR"
     }
