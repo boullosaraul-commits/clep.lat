@@ -1,54 +1,54 @@
 {
-  "generated_at": "2026-12-02T09:00:10+00:00",
-  "records": 8852,
-  "academic_records": 7404,
+  "generated_at": "2026-12-03T13:23:18+00:00",
+  "records": 8950,
+  "academic_records": 7507,
   "missing_editorial_score": 0,
   "buckets": {
-    "0_4_9": 7382,
+    "0_4_9": 7485,
     "5_6_9": 17,
     "7_8_9": 5
   },
   "decisions": {
-    "INELIGIBLE": 634,
-    "THEMATIC_REJECTED": 5460,
-    "THEMATIC_REVIEW": 1288,
+    "INELIGIBLE": 646,
+    "THEMATIC_REJECTED": 5536,
+    "THEMATIC_REVIEW": 1303,
     "REVIEW": 17,
     "PUBLISHABLE": 5
   },
   "by_source": {
     "academic_oai": {
-      "0_4_9": 4392,
+      "0_4_9": 4397,
       "5_6_9": 16,
       "7_8_9": 5
     },
     "crossref_academic": {
-      "0_4_9": 734
+      "0_4_9": 744
     },
     "doab_oai": {
-      "0_4_9": 1834
+      "0_4_9": 1917
     },
     "nep_report": {
-      "0_4_9": 422,
+      "0_4_9": 427,
       "5_6_9": 1
     }
   },
   "by_type": {
     "book": {
-      "0_4_9": 1834
+      "0_4_9": 1917
     },
     "chapter": {
-      "0_4_9": 487
+      "0_4_9": 490
     },
     "edition_translation": {
-      "0_4_9": 77
+      "0_4_9": 80
     },
     "paper": {
-      "0_4_9": 3808,
+      "0_4_9": 3813,
       "5_6_9": 17,
       "7_8_9": 5
     },
     "report": {
-      "0_4_9": 1147
+      "0_4_9": 1156
     },
     "special_issue": {
       "0_4_9": 2
@@ -59,11 +59,11 @@
   },
   "source_funnel": {
     "cepal-oai-publications": {
-      "discovered": 644,
-      "thematic_rejected": 240,
-      "thematic_review": 264,
+      "discovered": 649,
+      "thematic_rejected": 241,
+      "thematic_review": 267,
       "access_verified": 185,
-      "thematic_auto": 140
+      "thematic_auto": 141
     },
     "clacso-repository-oai": {
       "discovered": 306,
@@ -75,12 +75,13 @@
       "thematic_rescue": 1
     },
     "crossref-academic-novelties": {
-      "discovered": 734,
-      "thematic_rejected": 404,
-      "thematic_review": 220,
-      "thematic_auto": 110,
+      "discovered": 744,
+      "thematic_rejected": 409,
+      "thematic_review": 223,
+      "thematic_auto": 111,
       "access_verified": 3,
-      "oa_evidence": 2
+      "oa_evidence": 2,
+      "thematic_rescue": 1
     },
     "dialnet-articles-oai": {
       "discovered": 3450,
@@ -97,13 +98,13 @@
       "thematic_review": 1
     },
     "doab-economics": {
-      "discovered": 1834,
-      "thematic_rejected": 1574,
-      "oa_evidence": 1834,
+      "discovered": 1917,
+      "thematic_rejected": 1644,
+      "oa_evidence": 1917,
       "access_verified": 28,
-      "thematic_auto": 80,
-      "thematic_review": 177,
-      "thematic_rescue": 3
+      "thematic_auto": 83,
+      "thematic_review": 186,
+      "thematic_rescue": 4
     },
     "nep-dev": {
       "discovered": 14,
@@ -183,10 +184,10 @@
       "thematic_rejected": 40
     },
     "nep-mon": {
-      "discovered": 85,
-      "thematic_auto": 52,
-      "access_verified": 26,
-      "oa_evidence": 26,
+      "discovered": 90,
+      "thematic_auto": 57,
+      "access_verified": 27,
+      "oa_evidence": 27,
       "thematic_rejected": 8,
       "thematic_review": 25
     },
@@ -216,10 +217,10 @@
     }
   },
   "health": {
-    "oa_pending": 6242,
-    "repec_metadata_pending": 1444,
+    "oa_pending": 6344,
+    "repec_metadata_pending": 1439,
     "publishable": 5,
-    "pluralist_rescues_total": 7
+    "pluralist_rescues_total": 9
   },
   "calibration_sample": {
     "pluralist_rescues": [
@@ -235,6 +236,19 @@
         "relevance_reasons": "decision=REVISION_EDITORIAL;disciplina=economia;areas=historia-pensamiento-metodologia;anclas=economic,economic theory;pluralismo_rescate=si;senales_pluralistas=economic theory,concept of equilibrium;historia-pensamiento-metodologia=economic theory,concept of equilibrium",
         "access_status": "PUBLIC_ACCESS_VERIFIED",
         "oa_status": "VERIFICADO_FUENTE"
+      },
+      {
+        "candidate_id": "CAND-10FDE7AF8C61BBF2",
+        "title": "Economic Theory",
+        "source": "crossref-academic-novelties",
+        "type": "edition_translation",
+        "score": "0.0",
+        "decision": "INELIGIBLE",
+        "components": "eligibilidad=fallida",
+        "relevance_score": "17",
+        "relevance_reasons": "decision=REVISION_EDITORIAL;disciplina=economia;areas=historia-pensamiento-metodologia;anclas=economic,economic theory;pluralismo_rescate=si;senales_pluralistas=economic theory;historia-pensamiento-metodologia=economic theory",
+        "access_status": "",
+        "oa_status": "POR_VERIFICAR"
       },
       {
         "candidate_id": "CAND-3276EB4C2468385C",
@@ -286,6 +300,19 @@
         "relevance_score": "14",
         "relevance_reasons": "decision=REVISION_EDITORIAL;disciplina=economia;areas=historia-pensamiento-metodologia;anclas=economía;pluralismo_rescate=si;senales_pluralistas=economía feminista;historia-pensamiento-metodologia=economía feminista",
         "access_status": "PUBLIC_ACCESS_VERIFIED",
+        "oa_status": "VERIFICADO_FUENTE"
+      },
+      {
+        "candidate_id": "CAND-6D29CFC9E6D3D357",
+        "title": "Corporate Governance in Transition Economies",
+        "source": "doab-economics",
+        "type": "book",
+        "score": "0.0",
+        "decision": "INELIGIBLE",
+        "components": "eligibilidad=fallida",
+        "relevance_score": "27",
+        "relevance_reasons": "decision=REVISION_EDITORIAL;disciplina=economia;areas=historia-pensamiento-metodologia,finanzas-sector-publico;anclas=economic,finance,economic theory;pluralismo_rescate=si;senales_pluralistas=economic theory;historia-pensamiento-metodologia=economic theory;finanzas-sector-publico=finance",
+        "access_status": "ACCESS_FAILED",
         "oa_status": "VERIFICADO_FUENTE"
       },
       {
