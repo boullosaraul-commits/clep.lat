@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-05T19:18:11+00:00",
-  "records": 9228,
-  "academic_records": 7793,
+  "generated_at": "2026-12-06T19:18:53+00:00",
+  "records": 9291,
+  "academic_records": 7832,
   "missing_editorial_score": 0,
   "buckets": {
-    "0_4_9": 7765,
+    "0_4_9": 7804,
     "5_6_9": 28
   },
   "decisions": {
-    "INELIGIBLE": 658,
-    "THEMATIC_REJECTED": 5768,
-    "THEMATIC_REVIEW": 1339,
+    "INELIGIBLE": 661,
+    "THEMATIC_REJECTED": 5801,
+    "THEMATIC_REVIEW": 1342,
     "REVIEW": 28
   },
   "by_source": {
@@ -19,32 +19,32 @@
       "5_6_9": 27
     },
     "crossref_academic": {
-      "0_4_9": 770
+      "0_4_9": 774
     },
     "doab_oai": {
-      "0_4_9": 1960
+      "0_4_9": 1991
     },
     "nep_report": {
-      "0_4_9": 437,
+      "0_4_9": 441,
       "5_6_9": 1
     }
   },
   "by_type": {
     "book": {
-      "0_4_9": 1960
+      "0_4_9": 1991
     },
     "chapter": {
-      "0_4_9": 509
+      "0_4_9": 511
     },
     "edition_translation": {
       "0_4_9": 82
     },
     "paper": {
-      "0_4_9": 4016,
+      "0_4_9": 4020,
       "5_6_9": 28
     },
     "report": {
-      "0_4_9": 1166
+      "0_4_9": 1168
     },
     "special_issue": {
       "0_4_9": 3
@@ -71,10 +71,10 @@
       "thematic_rescue": 1
     },
     "crossref-academic-novelties": {
-      "discovered": 770,
-      "thematic_rejected": 426,
+      "discovered": 774,
+      "thematic_rejected": 429,
       "thematic_review": 230,
-      "thematic_auto": 113,
+      "thematic_auto": 114,
       "access_verified": 3,
       "oa_evidence": 2,
       "thematic_rescue": 1
@@ -83,7 +83,7 @@
       "discovered": 3650,
       "thematic_rejected": 3036,
       "thematic_review": 448,
-      "access_verified": 742,
+      "access_verified": 747,
       "thematic_auto": 166
     },
     "dialnet-theses-oai": {
@@ -93,12 +93,12 @@
       "thematic_review": 1
     },
     "doab-economics": {
-      "discovered": 1960,
-      "thematic_rejected": 1682,
-      "oa_evidence": 1960,
-      "access_verified": 28,
+      "discovered": 1991,
+      "thematic_rejected": 1711,
+      "oa_evidence": 1991,
+      "access_verified": 29,
       "thematic_auto": 87,
-      "thematic_review": 187,
+      "thematic_review": 189,
       "thematic_rescue": 4
     },
     "nep-dev": {
@@ -179,12 +179,12 @@
       "thematic_rejected": 40
     },
     "nep-mon": {
-      "discovered": 100,
-      "thematic_auto": 63,
+      "discovered": 104,
+      "thematic_auto": 65,
       "access_verified": 27,
       "oa_evidence": 27,
-      "thematic_rejected": 10,
-      "thematic_review": 27
+      "thematic_rejected": 11,
+      "thematic_review": 28
     },
     "nep-pke": {
       "discovered": 10,
@@ -212,8 +212,8 @@
     }
   },
   "health": {
-    "oa_pending": 6603,
-    "repec_metadata_pending": 1430,
+    "oa_pending": 6636,
+    "repec_metadata_pending": 1454,
     "publishable": 0,
     "pluralist_rescues_total": 9
   },
@@ -405,14 +405,14 @@
       },
       {
         "candidate_id": "CAND-447472EC33EC2FB3",
-        "title": "Chocolate museums in Mexico: Organizational management and their contribution to cultural tourism",
+        "title": "Chocolate museums in Mexico: Organizational management and their contribution to cultural tourism — ES: Museos de chocolate en México: Gestión organizacional y su contribución al turismo cultural",
         "source": "dialnet-articles-oai",
         "type": "paper",
         "score": "6.0",
         "decision": "REVIEW",
         "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=1.0;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=internacional-latinoamerica,economia-politica-instituciones;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
         "relevance_score": "34",
-        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,economia-politica-instituciones;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=mexico;economia-politica-instituciones=institutions",
+        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,economia-politica-instituciones;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=mexico,méxico;economia-politica-instituciones=institutions",
         "access_status": "PUBLIC_ACCESS_VERIFIED",
         "oa_status": "POR_VERIFICAR"
       },
@@ -1059,14 +1059,14 @@
       },
       {
         "candidate_id": "CAND-447472EC33EC2FB3",
-        "title": "Chocolate museums in Mexico: Organizational management and their contribution to cultural tourism",
+        "title": "Chocolate museums in Mexico: Organizational management and their contribution to cultural tourism — ES: Museos de chocolate en México: Gestión organizacional y su contribución al turismo cultural",
         "source": "dialnet-articles-oai",
         "type": "paper",
         "score": "6.0",
         "decision": "REVIEW",
         "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=1.0;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=internacional-latinoamerica,economia-politica-instituciones;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
         "relevance_score": "34",
-        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,economia-politica-instituciones;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=mexico;economia-politica-instituciones=institutions",
+        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,economia-politica-instituciones;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=mexico,méxico;economia-politica-instituciones=institutions",
         "access_status": "PUBLIC_ACCESS_VERIFIED",
         "oa_status": "POR_VERIFICAR"
       },
@@ -1426,14 +1426,14 @@
     },
     {
       "candidate_id": "CAND-447472EC33EC2FB3",
-      "title": "Chocolate museums in Mexico: Organizational management and their contribution to cultural tourism",
+      "title": "Chocolate museums in Mexico: Organizational management and their contribution to cultural tourism — ES: Museos de chocolate en México: Gestión organizacional y su contribución al turismo cultural",
       "source": "dialnet-articles-oai",
       "type": "paper",
       "score": "6.0",
       "decision": "REVIEW",
       "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=1.0;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=internacional-latinoamerica,economia-politica-instituciones;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
       "relevance_score": "34",
-      "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,economia-politica-instituciones;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=mexico;economia-politica-instituciones=institutions",
+      "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,economia-politica-instituciones;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=mexico,méxico;economia-politica-instituciones=institutions",
       "access_status": "PUBLIC_ACCESS_VERIFIED",
       "oa_status": "POR_VERIFICAR"
     }
