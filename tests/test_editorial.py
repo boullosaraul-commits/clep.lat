@@ -273,6 +273,20 @@ class EditorialPriorityTests(unittest.TestCase):
         self.assertFalse(oai_oa_evidence(xml.replace("https://creativecommons.org/licenses/by/4.0/","not open access"),row))
         self.assertFalse(oai_oa_evidence(xml,dict(row,title="Different work")))
 
+    def test_historical_scan_does_not_recycle_new_posts(self):
+        import sys
+        sys.path.insert(0,str(ROOT/"recovery"))
+        from historical_worker import historical_scope, historical_order, plausible_title, inventory_snapshot
+        old={"id":"old","created_time":"2025-01-01T12:00:00Z","message":"LIBRO ABIERTO · CLEP\nTítulo: A History of Economic Thought\nAutores: Author"}
+        current=dict(old,id="current",created_time="2026-11-01T12:00:00Z")
+        self.assertEqual(plausible_title(old["message"]),"A History of Economic Thought")
+        self.assertEqual(plausible_title("PAPER ABIERTO · CLEP"),"")
+        self.assertTrue(historical_scope(old,set(),"2026-10-02"))
+        self.assertFalse(historical_scope(current,set(),"2026-10-02"))
+        self.assertFalse(historical_scope(old,{"old"},"2026-10-02"))
+        self.assertEqual(len(inventory_snapshot([old,current],set(),{},"2026-10-02")),1)
+        self.assertLess(historical_order(old,{}),historical_order(current,{"current":{"last_checked":"2026-12-01"}}))
+
     def test_planner_reads_canonical_score_only(self):
         self.assertEqual(editorial_index_10({"editorial_score":"8.5","notas":"indice_editorial=2"}),8.5)
         self.assertEqual(editorial_index_10({"notas":"editorial_score=9"}),0.0)
