@@ -51,6 +51,8 @@ def freshness(r,cfg,now):
     if d is not None:return d,"publication_date"
     allowed=set(cfg["eligibility"].get("detected_at_freshness_sources",[]))
     if r.get("source_type") in allowed:
+        if r.get("source_id") in {"dialnet-articles-oai","dialnet-theses-oai"}:
+            return None,"dialnet_publication_date_required"
         # A recent OAI modification/detection does not make an old work new.
         # Year-only metadata can be used only when compatible with the window.
         y=year(r)
