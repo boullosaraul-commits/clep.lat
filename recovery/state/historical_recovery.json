@@ -215,9 +215,87 @@
       "status": "SIN_IDENTIFICAR",
       "title": "Recomendaciones CLEP",
       "last_checked": "2026-12-06T20:50:58.607016+00:00"
+    },
+    "110527044555541_1454243293540563": {
+      "status": "SIN_IDENTIFICAR",
+      "title": "Recientemente nuestro docente Marco Vinicio Monge-Mora, publicó el artículo: \"A monetary and fiscal history of Costa Rica, 1960–2024\" en Latin American Journal of Central Banking. Disponible en: https://ucr.cr/r/uVGU9",
+      "last_checked": "2026-12-08T00:31:40.007910+00:00"
+    },
+    "110527044555541_1454132490218310": {
+      "status": "OBRA_VERIFICADA",
+      "title": "Adam Smith’s Wealth of Nations After 250 Years: Enduring Insights, New Challenges",
+      "candidate": "Adam Smith’s Wealth of Nations After 250 Years",
+      "match": {
+        "status": "IDENTIFICADO",
+        "title_full": 0.7317,
+        "title_main": 1.0,
+        "title_effective": 1.0,
+        "coverage": 1.0,
+        "precision": 1.0,
+        "type_relation": "compatible",
+        "missing_people": [],
+        "extra_people": [],
+        "rescued_by_main": true
+      },
+      "edition_status": "POR_VERIFICAR",
+      "last_checked": "2026-12-08T00:31:55.870878+00:00"
+    },
+    "110527044555541_1454127850218774": {
+      "status": "SIN_IDENTIFICAR",
+      "title": "Article: Sraffa’s Subtle yet Pivotal Role in the Evolution of Austrian Economics, by Alexandru Pătruți &",
+      "last_checked": "2026-12-08T00:32:11.956887+00:00"
+    },
+    "110527044555541_1454115840219975": {
+      "status": "OBRA_VERIFICADA",
+      "title": "Ensayos selectos sobre macroeconomía de economías emergentes",
+      "candidate": "Ensayos selectos sobre macroeconomía de economías emergentes",
+      "match": {
+        "status": "IDENTIFICADO",
+        "title_full": 1.0,
+        "title_main": 1.0,
+        "title_effective": 1.0,
+        "coverage": 1.0,
+        "precision": 1.0,
+        "type_relation": "compatible",
+        "missing_people": [],
+        "extra_people": [],
+        "rescued_by_main": false
+      },
+      "edition_status": "POR_VERIFICAR",
+      "last_checked": "2026-12-08T00:32:28.034602+00:00"
+    },
+    "110527044555541_1454086240222935": {
+      "status": "SIN_IDENTIFICAR",
+      "title": "¿A quién le interesa la economía?",
+      "last_checked": "2026-12-08T00:32:43.988467+00:00"
+    },
+    "110527044555541_1454084376889788": {
+      "status": "SIN_IDENTIFICAR",
+      "title": "Por si te lo has perdido, mira la última sesión en: https://www.youtube.com/watch?v=upE4pj2MQRM",
+      "last_checked": "2026-12-08T00:33:00.088483+00:00"
+    },
+    "110527044555541_1454031173561775": {
+      "status": "SIN_IDENTIFICAR",
+      "title": "Las ponencias se pueden ver en diferido en el siguiente enlace:",
+      "last_checked": "2026-12-08T00:33:16.280733+00:00"
+    },
+    "110527044555541_1454030226895203": {
+      "status": "SIN_IDENTIFICAR",
+      "title": "Pueden ver las ponencias en diferido en este enlace:",
+      "last_checked": "2026-12-08T00:33:33.186892+00:00"
+    },
+    "110527044555541_1454029416895284": {
+      "status": "SIN_IDENTIFICAR",
+      "title": "Fotos de la publicación de Rethinking Economics",
+      "last_checked": "2026-12-08T00:33:49.377383+00:00"
+    },
+    "110527044555541_1454028850228674": {
+      "status": "SIN_IDENTIFICAR",
+      "title": "📢 Compañeros, les compartimos el enlace de Zoom para la ponencia internacional que tendremos hoy con el Dr. Francisco Antonio Martínez Hernández y el Dr. Víctor Manuel Isidro Luna, en el marco de nuestro taller sobre Anwar Shaikh y la reconstrucción de la economía política marxista.",
+      "last_checked": "2026-12-08T00:34:05.415080+00:00"
     }
   },
-  "last_run": "2026-12-06T20:53:23.407402+00:00",
+  "last_run": "2026-12-08T00:34:05.415181+00:00",
   "last_run_status": "OK",
   "last_run_error": "",
   "last_run_searched": 10,
