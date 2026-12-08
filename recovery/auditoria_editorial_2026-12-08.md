@@ -47,3 +47,11 @@ README de recovery: 1,040 posts sin mensaje y con attachments de 1,974 publicaci
 ## Criterio de salida
 
 No se promovió ningún candidato ni se programó ningún post. No se auditó el corpus histórico completo por falta de los archivos fuente. La corrección de acceso DOAB usa una URL alternativa ya registrada, no prueba por sí sola correspondencia visual. Mantener aprobación de imagen según política v2, verificación de subida y conservación del original hasta reemplazo verificado. Antes de considerar recuperada la jornada: cola con fichas certificadas, imágenes inspeccionadas y publicación Meta comprobada. 
+
+## Evidencia visual inspeccionada
+
+- `data/editorial/media/CAND-00667A602648E2A3-landing-1755a0247a65fb9d.png`: visor PDF vacío con barra de carga; no identifica la obra. Fila PUBLICADO, ID Meta 110527044555541_1389764566655103, sin aprobación visual v2 en la cola. Rechazar reutilización.
+- `data/editorial/media/paper-synopsis-0576066b5b7b120f.png`: tarjeta tipográfica con identidad CLEP, título y autores visibles; la sinopsis queda truncada y contiene leyenda «Síntesis asistida por IA». Existe discrepancia con el README que prohíbe resúmenes LLM; no inferir aprobación de contenido ni publicación a partir del PNG.
+- `data/editorial/media/CAND-EBB20F55F6C37A87-card-ae9fc985c1073837.svg`: fila PUBLICADO y aprobación v2 VALID/VALID; tarjeta de desempleo BLS sin cifra, periodo específico o gráfica. Su certificación no demuestra suficiencia informativa para una serie estadística. Verificar naturaleza de la pieza antes de reeditar.
+- En las 24 filas PUBLICADO del corte, sólo una conserva aprobación visual v2 VALID/VALID; 23 sin campos de aprobación v2. No se han inspeccionado los píxeles en Meta.
+- Se detectó además que el worker histórico incluye publicaciones generadas por el propio automatismo: el ID del visor PDF vacío aparece también en su estado SIN_IDENTIFICAR. El parche excluye los IDs nuevos ya registrados en la cola, sin retirar originales.
