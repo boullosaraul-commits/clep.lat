@@ -306,8 +306,13 @@ def main():
     searched=queued=0
     # First visit unseen posts; retry previously visited cases oldest-first.
     # A bounded search batch must not repeatedly consume the newest ten posts.
+    queue_rows,_=load_queue()
+    # Do not feed publications created by the current pipeline back into recovery.
+    created_ids={str(r.get("post_nuevo_id") or r.get("meta_post_id") or "")
+                 for r in queue_rows}
     pending=[p for p in facebook_posts(page,token)
-             if seen.get(str(p.get("id","")),{}).get("status") not in {"QUEUED","MATCHED","ORIGINAL_RETIRADO"}]
+             if str(p.get("id","")) not in created_ids
+             and seen.get(str(p.get("id","")),{}).get("status") not in {"QUEUED","MATCHED","ORIGINAL_RETIRADO"}]
     pending.sort(key=lambda p:(seen.get(str(p.get("id","")),{}).get("last_checked",""),
                                str(p.get("id",""))))
     for post in pending:
