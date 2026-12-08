@@ -392,6 +392,7 @@ if __name__=="__main__":
     try:
         main()
     except Exception as e:
+        if "--audit-only" in sys.argv:raise
         try:
             state=load_state()
             state["last_run"]=datetime.now(timezone.utc).isoformat()
