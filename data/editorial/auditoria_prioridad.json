@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-06T19:18:53+00:00",
-  "records": 9291,
-  "academic_records": 7832,
+  "generated_at": "2026-12-08T00:31:15+00:00",
+  "records": 9449,
+  "academic_records": 7865,
   "missing_editorial_score": 0,
   "buckets": {
-    "0_4_9": 7804,
+    "0_4_9": 7837,
     "5_6_9": 28
   },
   "decisions": {
-    "INELIGIBLE": 661,
-    "THEMATIC_REJECTED": 5801,
-    "THEMATIC_REVIEW": 1342,
+    "INELIGIBLE": 665,
+    "THEMATIC_REJECTED": 5814,
+    "THEMATIC_REVIEW": 1358,
     "REVIEW": 28
   },
   "by_source": {
@@ -19,13 +19,13 @@
       "5_6_9": 27
     },
     "crossref_academic": {
-      "0_4_9": 774
+      "0_4_9": 804
     },
     "doab_oai": {
       "0_4_9": 1991
     },
     "nep_report": {
-      "0_4_9": 441,
+      "0_4_9": 444,
       "5_6_9": 1
     }
   },
@@ -34,17 +34,17 @@
       "0_4_9": 1991
     },
     "chapter": {
-      "0_4_9": 511
+      "0_4_9": 530
     },
     "edition_translation": {
-      "0_4_9": 82
+      "0_4_9": 84
     },
     "paper": {
-      "0_4_9": 4020,
+      "0_4_9": 4023,
       "5_6_9": 28
     },
     "report": {
-      "0_4_9": 1168
+      "0_4_9": 1177
     },
     "special_issue": {
       "0_4_9": 3
@@ -71,10 +71,10 @@
       "thematic_rescue": 1
     },
     "crossref-academic-novelties": {
-      "discovered": 774,
-      "thematic_rejected": 429,
-      "thematic_review": 230,
-      "thematic_auto": 114,
+      "discovered": 804,
+      "thematic_rejected": 441,
+      "thematic_review": 246,
+      "thematic_auto": 116,
       "access_verified": 3,
       "oa_evidence": 2,
       "thematic_rescue": 1
@@ -83,7 +83,7 @@
       "discovered": 3650,
       "thematic_rejected": 3036,
       "thematic_review": 448,
-      "access_verified": 747,
+      "access_verified": 752,
       "thematic_auto": 166
     },
     "dialnet-theses-oai": {
@@ -179,11 +179,11 @@
       "thematic_rejected": 40
     },
     "nep-mon": {
-      "discovered": 104,
-      "thematic_auto": 65,
+      "discovered": 107,
+      "thematic_auto": 67,
       "access_verified": 27,
       "oa_evidence": 27,
-      "thematic_rejected": 11,
+      "thematic_rejected": 12,
       "thematic_review": 28
     },
     "nep-pke": {
@@ -212,8 +212,8 @@
     }
   },
   "health": {
-    "oa_pending": 6636,
-    "repec_metadata_pending": 1454,
+    "oa_pending": 6664,
+    "repec_metadata_pending": 1579,
     "publishable": 0,
     "pluralist_rescues_total": 9
   },
@@ -391,19 +391,6 @@
         "oa_status": "POR_VERIFICAR"
       },
       {
-        "candidate_id": "CAND-3B5F3044F9D771DD",
-        "title": "Investigación científica y tecnológica en el campo de las TIC: ¿conocimientos técnicos, contextuales o transversales?",
-        "source": "dialnet-articles-oai",
-        "type": "paper",
-        "score": "6.0",
-        "decision": "REVIEW",
-        "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=1.0;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=desarrollo-estructura,internacional-latinoamerica,trabajo-distribucion-bienestar;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
-        "relevance_score": "39",
-        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=desarrollo-estructura,internacional-latinoamerica,trabajo-distribucion-bienestar;anclas=económico,desarrollo económico,trabajo;pluralismo_rescate=no;senales_pluralistas=ninguna;desarrollo-estructura=desarrollo económico;internacional-latinoamerica=argentina;trabajo-distribucion-bienestar=trabajo",
-        "access_status": "PUBLIC_ACCESS_VERIFIED",
-        "oa_status": "POR_VERIFICAR"
-      },
-      {
         "candidate_id": "CAND-447472EC33EC2FB3",
         "title": "Chocolate museums in Mexico: Organizational management and their contribution to cultural tourism — ES: Museos de chocolate en México: Gestión organizacional y su contribución al turismo cultural",
         "source": "dialnet-articles-oai",
@@ -417,19 +404,6 @@
         "oa_status": "POR_VERIFICAR"
       },
       {
-        "candidate_id": "CAND-5F33291239DC364D",
-        "title": "De \"átomos para la paz\" a los reactores de potencia: tecnología y política nuclear en la Argentina (1955-1976)",
-        "source": "dialnet-articles-oai",
-        "type": "paper",
-        "score": "6.0",
-        "decision": "REVIEW",
-        "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=1.0;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=internacional-latinoamerica,economia-politica-instituciones;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
-        "relevance_score": "31",
-        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,economia-politica-instituciones;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=mexico,argentina,brazil;economia-politica-instituciones=power",
-        "access_status": "PUBLIC_ACCESS_VERIFIED",
-        "oa_status": "POR_VERIFICAR"
-      },
-      {
         "candidate_id": "CAND-C0A345B5E4636297",
         "title": "El discurso de la cotidianeidad y los sentimientos en textos epistolares y de escribanía de la colonia en chile",
         "source": "dialnet-articles-oai",
@@ -439,19 +413,6 @@
         "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=1.0;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=internacional-latinoamerica,economia-politica-instituciones;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
         "relevance_score": "31",
         "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,economia-politica-instituciones;anclas=económica;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=chile;economia-politica-instituciones=poder",
-        "access_status": "PUBLIC_ACCESS_VERIFIED",
-        "oa_status": "POR_VERIFICAR"
-      },
-      {
-        "candidate_id": "CAND-F0A6AFA3B04C6680",
-        "title": "La colonialidad del ser y del saber: la mitologización del desarrollo en América Latina",
-        "source": "dialnet-articles-oai",
-        "type": "paper",
-        "score": "6.0",
-        "decision": "REVIEW",
-        "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=1.0;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=internacional-latinoamerica,economia-politica-instituciones;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
-        "relevance_score": "31",
-        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,economia-politica-instituciones;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=américa latina;economia-politica-instituciones=poder",
         "access_status": "PUBLIC_ACCESS_VERIFIED",
         "oa_status": "POR_VERIFICAR"
       },
@@ -517,6 +478,32 @@
         "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=0.5;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=internacional-latinoamerica,trabajo-distribucion-bienestar;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
         "relevance_score": "36",
         "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,trabajo-distribucion-bienestar;anclas=inequality,desigualdad;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=peru,perú;trabajo-distribucion-bienestar=inequality,desigualdad",
+        "access_status": "PUBLIC_ACCESS_VERIFIED",
+        "oa_status": "POR_VERIFICAR"
+      },
+      {
+        "candidate_id": "CAND-3B5F3044F9D771DD",
+        "title": "Investigación científica y tecnológica en el campo de las TIC: ¿conocimientos técnicos, contextuales o transversales?",
+        "source": "dialnet-articles-oai",
+        "type": "paper",
+        "score": "5.5",
+        "decision": "REVIEW",
+        "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=0.5;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=desarrollo-estructura,internacional-latinoamerica,trabajo-distribucion-bienestar;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
+        "relevance_score": "39",
+        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=desarrollo-estructura,internacional-latinoamerica,trabajo-distribucion-bienestar;anclas=económico,desarrollo económico,trabajo;pluralismo_rescate=no;senales_pluralistas=ninguna;desarrollo-estructura=desarrollo económico;internacional-latinoamerica=argentina;trabajo-distribucion-bienestar=trabajo",
+        "access_status": "PUBLIC_ACCESS_VERIFIED",
+        "oa_status": "POR_VERIFICAR"
+      },
+      {
+        "candidate_id": "CAND-5F33291239DC364D",
+        "title": "De \"átomos para la paz\" a los reactores de potencia: tecnología y política nuclear en la Argentina (1955-1976)",
+        "source": "dialnet-articles-oai",
+        "type": "paper",
+        "score": "5.5",
+        "decision": "REVIEW",
+        "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=0.5;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=internacional-latinoamerica,economia-politica-instituciones;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
+        "relevance_score": "31",
+        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,economia-politica-instituciones;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=mexico,argentina,brazil;economia-politica-instituciones=power",
         "access_status": "PUBLIC_ACCESS_VERIFIED",
         "oa_status": "POR_VERIFICAR"
       },
@@ -621,6 +608,19 @@
         "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=0.5;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=economia-politica-instituciones,internacional-latinoamerica;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
         "relevance_score": "34",
         "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=economia-politica-instituciones,internacional-latinoamerica;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna;economia-politica-instituciones=class,clase;internacional-latinoamerica=mexico",
+        "access_status": "PUBLIC_ACCESS_VERIFIED",
+        "oa_status": "POR_VERIFICAR"
+      },
+      {
+        "candidate_id": "CAND-F0A6AFA3B04C6680",
+        "title": "La colonialidad del ser y del saber: la mitologización del desarrollo en América Latina",
+        "source": "dialnet-articles-oai",
+        "type": "paper",
+        "score": "5.5",
+        "decision": "REVIEW",
+        "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=0.5;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=internacional-latinoamerica,economia-politica-instituciones;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
+        "relevance_score": "31",
+        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,economia-politica-instituciones;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=américa latina;economia-politica-instituciones=poder",
         "access_status": "PUBLIC_ACCESS_VERIFIED",
         "oa_status": "POR_VERIFICAR"
       }
@@ -1032,19 +1032,6 @@
         "oa_status": "POR_VERIFICAR"
       },
       {
-        "candidate_id": "CAND-3B5F3044F9D771DD",
-        "title": "Investigación científica y tecnológica en el campo de las TIC: ¿conocimientos técnicos, contextuales o transversales?",
-        "source": "dialnet-articles-oai",
-        "type": "paper",
-        "score": "6.0",
-        "decision": "REVIEW",
-        "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=1.0;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=desarrollo-estructura,internacional-latinoamerica,trabajo-distribucion-bienestar;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
-        "relevance_score": "39",
-        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=desarrollo-estructura,internacional-latinoamerica,trabajo-distribucion-bienestar;anclas=económico,desarrollo económico,trabajo;pluralismo_rescate=no;senales_pluralistas=ninguna;desarrollo-estructura=desarrollo económico;internacional-latinoamerica=argentina;trabajo-distribucion-bienestar=trabajo",
-        "access_status": "PUBLIC_ACCESS_VERIFIED",
-        "oa_status": "POR_VERIFICAR"
-      },
-      {
         "candidate_id": "CAND-43948BCC486176BE",
         "title": "Optimal monetary and exchange rate frameworks for commodity-exposed economies",
         "source": "nep-mon",
@@ -1071,32 +1058,6 @@
         "oa_status": "POR_VERIFICAR"
       },
       {
-        "candidate_id": "CAND-5F33291239DC364D",
-        "title": "De \"átomos para la paz\" a los reactores de potencia: tecnología y política nuclear en la Argentina (1955-1976)",
-        "source": "dialnet-articles-oai",
-        "type": "paper",
-        "score": "6.0",
-        "decision": "REVIEW",
-        "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=1.0;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=internacional-latinoamerica,economia-politica-instituciones;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
-        "relevance_score": "31",
-        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,economia-politica-instituciones;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=mexico,argentina,brazil;economia-politica-instituciones=power",
-        "access_status": "PUBLIC_ACCESS_VERIFIED",
-        "oa_status": "POR_VERIFICAR"
-      },
-      {
-        "candidate_id": "CAND-743B93AB1069B4DB",
-        "title": "La compulsión al trabajo y el porvenir de otra ilusión",
-        "source": "dialnet-articles-oai",
-        "type": "paper",
-        "score": "6.0",
-        "decision": "REVIEW",
-        "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=1.0;O=0.0;R=0.0;H=1.0;freshness=bounded_stream_detection;areas=trabajo-distribucion-bienestar,economia-politica-instituciones,historia-pensamiento-metodologia;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=political economy",
-        "relevance_score": "44",
-        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=trabajo-distribucion-bienestar,economia-politica-instituciones,historia-pensamiento-metodologia;anclas=economy,political economy,trabajo;pluralismo_rescate=no;senales_pluralistas=political economy;trabajo-distribucion-bienestar=trabajo;economia-politica-instituciones=political economy;historia-pensamiento-metodologia=political economy",
-        "access_status": "PUBLIC_ACCESS_VERIFIED",
-        "oa_status": "POR_VERIFICAR"
-      },
-      {
         "candidate_id": "CAND-C0A345B5E4636297",
         "title": "El discurso de la cotidianeidad y los sentimientos en textos epistolares y de escribanía de la colonia en chile",
         "source": "dialnet-articles-oai",
@@ -1106,19 +1067,6 @@
         "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=1.0;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=internacional-latinoamerica,economia-politica-instituciones;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
         "relevance_score": "31",
         "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,economia-politica-instituciones;anclas=económica;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=chile;economia-politica-instituciones=poder",
-        "access_status": "PUBLIC_ACCESS_VERIFIED",
-        "oa_status": "POR_VERIFICAR"
-      },
-      {
-        "candidate_id": "CAND-F0A6AFA3B04C6680",
-        "title": "La colonialidad del ser y del saber: la mitologización del desarrollo en América Latina",
-        "source": "dialnet-articles-oai",
-        "type": "paper",
-        "score": "6.0",
-        "decision": "REVIEW",
-        "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=1.0;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=internacional-latinoamerica,economia-politica-instituciones;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
-        "relevance_score": "31",
-        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,economia-politica-instituciones;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=américa latina;economia-politica-instituciones=poder",
         "access_status": "PUBLIC_ACCESS_VERIFIED",
         "oa_status": "POR_VERIFICAR"
       },
@@ -1201,6 +1149,19 @@
         "oa_status": "POR_VERIFICAR"
       },
       {
+        "candidate_id": "CAND-3B5F3044F9D771DD",
+        "title": "Investigación científica y tecnológica en el campo de las TIC: ¿conocimientos técnicos, contextuales o transversales?",
+        "source": "dialnet-articles-oai",
+        "type": "paper",
+        "score": "5.5",
+        "decision": "REVIEW",
+        "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=0.5;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=desarrollo-estructura,internacional-latinoamerica,trabajo-distribucion-bienestar;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
+        "relevance_score": "39",
+        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=desarrollo-estructura,internacional-latinoamerica,trabajo-distribucion-bienestar;anclas=económico,desarrollo económico,trabajo;pluralismo_rescate=no;senales_pluralistas=ninguna;desarrollo-estructura=desarrollo económico;internacional-latinoamerica=argentina;trabajo-distribucion-bienestar=trabajo",
+        "access_status": "PUBLIC_ACCESS_VERIFIED",
+        "oa_status": "POR_VERIFICAR"
+      },
+      {
         "candidate_id": "CAND-40F259BDA583709E",
         "title": "Apuntes sobre el origen y la historia de la ciudad",
         "source": "dialnet-articles-oai",
@@ -1210,6 +1171,19 @@
         "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=0.5;O=0.0;R=0.0;H=1.0;freshness=bounded_stream_detection;areas=produccion-reproduccion-sectorial,historia-pensamiento-metodologia,trabajo-distribucion-bienestar;plural_explicit=ninguna;plural_concepts=reproducción social;plural_history=ninguna",
         "relevance_score": "40",
         "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=produccion-reproduccion-sectorial,historia-pensamiento-metodologia,trabajo-distribucion-bienestar;anclas=económico,económica;pluralismo_rescate=no;senales_pluralistas=reproducción social;produccion-reproduccion-sectorial=reproducción social;historia-pensamiento-metodologia=reproducción social;trabajo-distribucion-bienestar=distribución",
+        "access_status": "PUBLIC_ACCESS_VERIFIED",
+        "oa_status": "POR_VERIFICAR"
+      },
+      {
+        "candidate_id": "CAND-5F33291239DC364D",
+        "title": "De \"átomos para la paz\" a los reactores de potencia: tecnología y política nuclear en la Argentina (1955-1976)",
+        "source": "dialnet-articles-oai",
+        "type": "paper",
+        "score": "5.5",
+        "decision": "REVIEW",
+        "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=0.5;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=internacional-latinoamerica,economia-politica-instituciones;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
+        "relevance_score": "31",
+        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,economia-politica-instituciones;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=mexico,argentina,brazil;economia-politica-instituciones=power",
         "access_status": "PUBLIC_ACCESS_VERIFIED",
         "oa_status": "POR_VERIFICAR"
       },
@@ -1253,6 +1227,19 @@
         "oa_status": "POR_VERIFICAR"
       },
       {
+        "candidate_id": "CAND-743B93AB1069B4DB",
+        "title": "La compulsión al trabajo y el porvenir de otra ilusión",
+        "source": "dialnet-articles-oai",
+        "type": "paper",
+        "score": "5.5",
+        "decision": "REVIEW",
+        "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=0.5;O=0.0;R=0.0;H=1.0;freshness=bounded_stream_detection;areas=trabajo-distribucion-bienestar,economia-politica-instituciones,historia-pensamiento-metodologia;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=political economy",
+        "relevance_score": "44",
+        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=trabajo-distribucion-bienestar,economia-politica-instituciones,historia-pensamiento-metodologia;anclas=economy,political economy,trabajo;pluralismo_rescate=no;senales_pluralistas=political economy;trabajo-distribucion-bienestar=trabajo;economia-politica-instituciones=political economy;historia-pensamiento-metodologia=political economy",
+        "access_status": "PUBLIC_ACCESS_VERIFIED",
+        "oa_status": "POR_VERIFICAR"
+      },
+      {
         "candidate_id": "CAND-86FBFF14F6B15806",
         "title": "Madurez digital en empresas de base tecnológica en Sinaloa, México: un análisis sectorial",
         "source": "dialnet-articles-oai",
@@ -1275,6 +1262,19 @@
         "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=0.5;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=internacional-latinoamerica,economia-politica-instituciones;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
         "relevance_score": "31",
         "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,economia-politica-instituciones;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=méxico;economia-politica-instituciones=poder",
+        "access_status": "PUBLIC_ACCESS_VERIFIED",
+        "oa_status": "POR_VERIFICAR"
+      },
+      {
+        "candidate_id": "CAND-CBC96A79AE572F33",
+        "title": "Procesos de gerencia estratégica en empresas de construcción del departamento de Córdoba",
+        "source": "dialnet-articles-oai",
+        "type": "paper",
+        "score": "5.5",
+        "decision": "REVIEW",
+        "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=0.5;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=macroeconomia-dinero,internacional-latinoamerica,trabajo-distribucion-bienestar;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
+        "relevance_score": "43",
+        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=macroeconomia-dinero,internacional-latinoamerica,trabajo-distribucion-bienestar;anclas=economic,macroeconomic;pluralismo_rescate=no;senales_pluralistas=ninguna;macroeconomia-dinero=macroeconomic;internacional-latinoamerica=colombia;trabajo-distribucion-bienestar=unemployment",
         "access_status": "PUBLIC_ACCESS_VERIFIED",
         "oa_status": "POR_VERIFICAR"
       }
@@ -1360,58 +1360,6 @@
       "oa_status": "VERIFICADO_FUENTE"
     },
     {
-      "candidate_id": "CAND-5F33291239DC364D",
-      "title": "De \"átomos para la paz\" a los reactores de potencia: tecnología y política nuclear en la Argentina (1955-1976)",
-      "source": "dialnet-articles-oai",
-      "type": "paper",
-      "score": "6.0",
-      "decision": "REVIEW",
-      "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=1.0;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=internacional-latinoamerica,economia-politica-instituciones;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
-      "relevance_score": "31",
-      "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,economia-politica-instituciones;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=mexico,argentina,brazil;economia-politica-instituciones=power",
-      "access_status": "PUBLIC_ACCESS_VERIFIED",
-      "oa_status": "POR_VERIFICAR"
-    },
-    {
-      "candidate_id": "CAND-3B5F3044F9D771DD",
-      "title": "Investigación científica y tecnológica en el campo de las TIC: ¿conocimientos técnicos, contextuales o transversales?",
-      "source": "dialnet-articles-oai",
-      "type": "paper",
-      "score": "6.0",
-      "decision": "REVIEW",
-      "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=1.0;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=desarrollo-estructura,internacional-latinoamerica,trabajo-distribucion-bienestar;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
-      "relevance_score": "39",
-      "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=desarrollo-estructura,internacional-latinoamerica,trabajo-distribucion-bienestar;anclas=económico,desarrollo económico,trabajo;pluralismo_rescate=no;senales_pluralistas=ninguna;desarrollo-estructura=desarrollo económico;internacional-latinoamerica=argentina;trabajo-distribucion-bienestar=trabajo",
-      "access_status": "PUBLIC_ACCESS_VERIFIED",
-      "oa_status": "POR_VERIFICAR"
-    },
-    {
-      "candidate_id": "CAND-F0A6AFA3B04C6680",
-      "title": "La colonialidad del ser y del saber: la mitologización del desarrollo en América Latina",
-      "source": "dialnet-articles-oai",
-      "type": "paper",
-      "score": "6.0",
-      "decision": "REVIEW",
-      "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=1.0;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=internacional-latinoamerica,economia-politica-instituciones;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
-      "relevance_score": "31",
-      "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,economia-politica-instituciones;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=américa latina;economia-politica-instituciones=poder",
-      "access_status": "PUBLIC_ACCESS_VERIFIED",
-      "oa_status": "POR_VERIFICAR"
-    },
-    {
-      "candidate_id": "CAND-743B93AB1069B4DB",
-      "title": "La compulsión al trabajo y el porvenir de otra ilusión",
-      "source": "dialnet-articles-oai",
-      "type": "paper",
-      "score": "6.0",
-      "decision": "REVIEW",
-      "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=1.0;O=0.0;R=0.0;H=1.0;freshness=bounded_stream_detection;areas=trabajo-distribucion-bienestar,economia-politica-instituciones,historia-pensamiento-metodologia;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=political economy",
-      "relevance_score": "44",
-      "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=trabajo-distribucion-bienestar,economia-politica-instituciones,historia-pensamiento-metodologia;anclas=economy,political economy,trabajo;pluralismo_rescate=no;senales_pluralistas=political economy;trabajo-distribucion-bienestar=trabajo;economia-politica-instituciones=political economy;historia-pensamiento-metodologia=political economy",
-      "access_status": "PUBLIC_ACCESS_VERIFIED",
-      "oa_status": "POR_VERIFICAR"
-    },
-    {
       "candidate_id": "CAND-C0A345B5E4636297",
       "title": "El discurso de la cotidianeidad y los sentimientos en textos epistolares y de escribanía de la colonia en chile",
       "source": "dialnet-articles-oai",
@@ -1434,6 +1382,58 @@
       "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=1.0;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=internacional-latinoamerica,economia-politica-instituciones;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
       "relevance_score": "34",
       "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,economia-politica-instituciones;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=mexico,méxico;economia-politica-instituciones=institutions",
+      "access_status": "PUBLIC_ACCESS_VERIFIED",
+      "oa_status": "POR_VERIFICAR"
+    },
+    {
+      "candidate_id": "CAND-F26BFF3EBBDC7D02",
+      "title": "Sandbox regulatorio y fintech en Perú: ¿innovación financiera o barrera invisible?",
+      "source": "dialnet-articles-oai",
+      "type": "paper",
+      "score": "6.0",
+      "decision": "REVIEW",
+      "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=1.0;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=internacional-latinoamerica,finanzas-sector-publico;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
+      "relevance_score": "31",
+      "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,finanzas-sector-publico;anclas=finance,financial;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=colombia,peru,perú;finanzas-sector-publico=finance,financial,banking",
+      "access_status": "PUBLIC_ACCESS_VERIFIED",
+      "oa_status": "POR_VERIFICAR"
+    },
+    {
+      "candidate_id": "CAND-236226F0B06E8C82",
+      "title": "El modelo de centro de incubación en las universidades: impulsando la innovación empresarial y la transferencia de tecnología",
+      "source": "dialnet-articles-oai",
+      "type": "paper",
+      "score": "6.0",
+      "decision": "REVIEW",
+      "components": "editorial_decision=REVIEW;P=3.0;V=2.0;A=1.0;O=0.0;R=0.0;H=0.0;freshness=bounded_stream_detection;areas=economia-politica-instituciones,trabajo-distribucion-bienestar;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
+      "relevance_score": "30",
+      "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=economia-politica-instituciones,trabajo-distribucion-bienestar;anclas=económico,económica;pluralismo_rescate=no;senales_pluralistas=ninguna;exclusiones=literatura;economia-politica-instituciones=instituciones;trabajo-distribucion-bienestar=empleo",
+      "access_status": "PUBLIC_ACCESS_VERIFIED",
+      "oa_status": "POR_VERIFICAR"
+    },
+    {
+      "candidate_id": "CAND-97F1542EC44B5E19",
+      "title": "Corrupción de líderes sindicales en México: los casos de Leonardo Rodríguez Alcaine y Carlos Romero Deschamps",
+      "source": "dialnet-articles-oai",
+      "type": "paper",
+      "score": "5.5",
+      "decision": "REVIEW",
+      "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=0.5;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=internacional-latinoamerica,economia-politica-instituciones;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
+      "relevance_score": "31",
+      "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,economia-politica-instituciones;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=méxico;economia-politica-instituciones=poder",
+      "access_status": "PUBLIC_ACCESS_VERIFIED",
+      "oa_status": "POR_VERIFICAR"
+    },
+    {
+      "candidate_id": "CAND-40F259BDA583709E",
+      "title": "Apuntes sobre el origen y la historia de la ciudad",
+      "source": "dialnet-articles-oai",
+      "type": "paper",
+      "score": "5.5",
+      "decision": "REVIEW",
+      "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=0.5;O=0.0;R=0.0;H=1.0;freshness=bounded_stream_detection;areas=produccion-reproduccion-sectorial,historia-pensamiento-metodologia,trabajo-distribucion-bienestar;plural_explicit=ninguna;plural_concepts=reproducción social;plural_history=ninguna",
+      "relevance_score": "40",
+      "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=produccion-reproduccion-sectorial,historia-pensamiento-metodologia,trabajo-distribucion-bienestar;anclas=económico,económica;pluralismo_rescate=no;senales_pluralistas=reproducción social;produccion-reproduccion-sectorial=reproducción social;historia-pensamiento-metodologia=reproducción social;trabajo-distribucion-bienestar=distribución",
       "access_status": "PUBLIC_ACCESS_VERIFIED",
       "oa_status": "POR_VERIFICAR"
     }
