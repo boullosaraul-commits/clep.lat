@@ -248,6 +248,12 @@ class EditorialPriorityTests(unittest.TestCase):
            "detected_at":"2026-10-06T12:00:00+00:00"}
         self.assertEqual(freshness(r,self.cfg,reference_now()),(None,"publication_year_outside_window"))
 
+    def test_dialnet_requires_actual_publication_date(self):
+        from calcular_prioridad_editorial import freshness, reference_now
+        r={"source_id":"dialnet-articles-oai","source_type":"academic_oai",
+           "publication_year":"2026","published_at":"2026","detected_at":"2026-10-06T12:00:00+00:00"}
+        self.assertEqual(freshness(r,self.cfg,reference_now()),(None,"dialnet_publication_date_required"))
+
     def test_future_issue_date_is_not_present_publication(self):
         from calcular_prioridad_editorial import freshness, reference_now
         r={"source_type":"nep_report","publication_year":"2026","published_at":"2026-12-31",
