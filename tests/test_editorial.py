@@ -277,5 +277,30 @@ class ConfigTests(unittest.TestCase):
         self.assertFalse(by_id["scielo-books-oai"]["habilitada"])
         self.assertIn("TLS",by_id["scielo-books-oai"]["nota"])
 
+
+class EditorialRecoveryRegressionTests(unittest.TestCase):
+    def test_series_heading_not_title(self):
+        from historical_worker import plausible_title
+        self.assertEqual(plausible_title("PAPER ABIERTO · CLEP\nTítulo: Effective Demand and Growth\nAutores: Jane Doe"),"Effective Demand and Growth")
+        self.assertEqual(plausible_title("LIBRO ABIERTO · CLEP"),"")
+
+    def test_dialnet_catalog_update_not_publication(self):
+        from calcular_prioridad_editorial import freshness
+        from datetime import datetime, timezone
+        cfg={"eligibility":{"detected_at_freshness_sources":["academic_oai"]}}
+        row={"source_id":"dialnet-articles-oai","source_type":"academic_oai","published_at":"2010","detected_at":"2026-12-08"}
+        now=datetime(2026,12,8,tzinfo=timezone.utc)
+        self.assertEqual(freshness(row,cfg,now),(None,"none"))
+        row["published_at"]="2026-12-06"
+        self.assertEqual(freshness(row,cfg,now),(2,"publication_date"))
+
+    def test_oa_retries_recorded_landing_only(self):
+        from unittest.mock import patch
+        from verificar_oa import verify_candidate_url
+        with patch("verificar_oa.verify_public_url",side_effect=[(False,"",""),(True,"https://example.org/landing","text/html")]) as verify:
+            result=verify_candidate_url("https://example.org/file.pdf",True,"https://example.org/landing")
+            self.assertTrue(result[0])
+            self.assertEqual(verify.call_args_list[1].args,("https://example.org/landing",False))
+
 if __name__=="__main__":
     unittest.main()
