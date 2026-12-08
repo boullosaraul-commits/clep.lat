@@ -242,6 +242,37 @@ class EditorialPriorityTests(unittest.TestCase):
         self.assertGreater(preverification_score(plural,cfg,now),preverification_score(ordinary,cfg,now))
         self.assertGreater(preverification_score(regional,cfg,now),preverification_score(ordinary,cfg,now))
 
+    def test_recent_detection_does_not_make_previous_year_novel(self):
+        from calcular_prioridad_editorial import freshness, reference_now
+        r={"source_type":"academic_oai","publication_year":"2007","published_at":"2007",
+           "detected_at":"2026-10-06T12:00:00+00:00"}
+        self.assertEqual(freshness(r,self.cfg,reference_now()),(None,"publication_year_outside_window"))
+
+    def test_future_issue_date_is_not_present_publication(self):
+        from calcular_prioridad_editorial import freshness, reference_now
+        r={"source_type":"nep_report","publication_year":"2026","published_at":"2026-12-31",
+           "detected_at":"2026-10-06T12:00:00+00:00"}
+        self.assertLess(freshness(r,self.cfg,reference_now())[0],0)
+
+    def test_research_evidence_terms_are_used(self):
+        from calcular_prioridad_editorial import editorial_value
+        r={"content_type":"paper"}
+        self.assertEqual(editorial_value(r,self.cfg,"empirical evidence from panel data"),2)
+        self.assertEqual(editorial_value(r,self.cfg,"a scholarly article"),1)
+
+    def test_oai_rights_exact_record_only(self):
+        from verificar_oa import oai_oa_evidence
+        row={"source_item_id":"oai:example:1","title":"Exact scholarly title"}
+        xml="""<OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/">
+          <GetRecord><record><header><identifier>oai:example:1</identifier></header>
+          <metadata><dc xmlns:d="http://purl.org/dc/elements/1.1/"><d:title>Exact scholarly title</d:title>
+          <d:rights>https://creativecommons.org/licenses/by/4.0/</d:rights></dc></metadata>
+          </record></GetRecord></OAI-PMH>"""
+        self.assertTrue(oai_oa_evidence(xml,row))
+        self.assertFalse(oai_oa_evidence(xml,dict(row,source_item_id="oai:example:2")))
+        self.assertFalse(oai_oa_evidence(xml.replace("https://creativecommons.org/licenses/by/4.0/","not open access"),row))
+        self.assertFalse(oai_oa_evidence(xml,dict(row,title="Different work")))
+
     def test_planner_reads_canonical_score_only(self):
         self.assertEqual(editorial_index_10({"editorial_score":"8.5","notas":"indice_editorial=2"}),8.5)
         self.assertEqual(editorial_index_10({"notas":"editorial_score=9"}),0.0)
