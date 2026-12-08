@@ -219,7 +219,7 @@
     "110527044555541_1454243293540563": {
       "status": "SIN_IDENTIFICAR",
       "title": "Recientemente nuestro docente Marco Vinicio Monge-Mora, publicó el artículo: \"A monetary and fiscal history of Costa Rica, 1960–2024\" en Latin American Journal of Central Banking. Disponible en: https://ucr.cr/r/uVGU9",
-      "last_checked": "2026-12-08T22:25:07.191017+00:00"
+      "last_checked": "2026-12-08T23:44:58.708652+00:00"
     },
     "110527044555541_1454132490218310": {
       "status": "OBRA_VERIFICADA",
@@ -238,12 +238,12 @@
         "rescued_by_main": true
       },
       "edition_status": "POR_VERIFICAR",
-      "last_checked": "2026-12-08T22:25:23.519598+00:00"
+      "last_checked": "2026-12-08T23:45:14.593261+00:00"
     },
     "110527044555541_1454127850218774": {
       "status": "SIN_IDENTIFICAR",
       "title": "Article: Sraffa’s Subtle yet Pivotal Role in the Evolution of Austrian Economics, by Alexandru Pătruți &",
-      "last_checked": "2026-12-08T22:25:39.892525+00:00"
+      "last_checked": "2026-12-08T23:45:30.494556+00:00"
     },
     "110527044555541_1454115840219975": {
       "status": "OBRA_VERIFICADA",
@@ -262,22 +262,22 @@
         "rescued_by_main": false
       },
       "edition_status": "POR_VERIFICAR",
-      "last_checked": "2026-12-08T22:25:56.588846+00:00"
+      "last_checked": "2026-12-08T23:45:46.492559+00:00"
     },
     "110527044555541_1454086240222935": {
       "status": "SIN_IDENTIFICAR",
       "title": "¿A quién le interesa la economía?",
-      "last_checked": "2026-12-08T22:26:12.677256+00:00"
+      "last_checked": "2026-12-08T23:46:02.437238+00:00"
     },
     "110527044555541_1454084376889788": {
       "status": "SIN_IDENTIFICAR",
       "title": "Por si te lo has perdido, mira la última sesión en: https://www.youtube.com/watch?v=upE4pj2MQRM",
-      "last_checked": "2026-12-08T22:26:29.517721+00:00"
+      "last_checked": "2026-12-08T23:46:18.707372+00:00"
     },
     "110527044555541_1454031173561775": {
       "status": "SIN_IDENTIFICAR",
       "title": "Las ponencias se pueden ver en diferido en el siguiente enlace:",
-      "last_checked": "2026-12-08T22:26:46.274004+00:00"
+      "last_checked": "2026-12-08T23:46:35.027725+00:00"
     },
     "110527044555541_1454030226895203": {
       "status": "SIN_IDENTIFICAR",
@@ -297,10 +297,20 @@
     "110527044555541_1455158546782371": {
       "status": "SIN_IDENTIFICAR",
       "title": "Les invitamos a sintonizar la siguiente ponencia.",
-      "last_checked": "2026-12-08T22:24:50.991422+00:00"
+      "last_checked": "2026-12-08T23:44:42.648972+00:00"
+    },
+    "110527044555541_1455414676756758": {
+      "status": "SIN_IDENTIFICAR",
+      "title": "🌆 Club de lectura: Ciudades inteligentes y escalamiento",
+      "last_checked": "2026-12-08T23:44:10.967489+00:00"
+    },
+    "110527044555541_1455407706757455": {
+      "status": "SIN_IDENTIFICAR",
+      "title": "Sigue el seminario del proglocode en:",
+      "last_checked": "2026-12-08T23:44:26.936906+00:00"
     }
   },
-  "last_run": "2026-12-08T22:27:18.886928+00:00",
+  "last_run": "2026-12-08T23:46:35.027841+00:00",
   "last_run_status": "OK",
   "last_run_error": "",
   "last_run_searched": 10,
