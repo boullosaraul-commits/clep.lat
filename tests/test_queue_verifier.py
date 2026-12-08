@@ -127,6 +127,15 @@ class QueueVerifierTests(unittest.TestCase):
             self.codes([row], policy="d" * 64),
         )
 
+    def test_published_policy_history_is_preserved_but_not_a_pending_approval(self):
+        row = self.prepared_row()
+        row.update(estado_editorial="PUBLICADO", post_nuevo_id="meta-post-1",
+                   meta_attempt_status="PUBLISHED", fecha_programada="2026-10-08", orden_dia="07:00")
+        self.assertNotIn("PREPARATION_POLICY_STALE", self.codes([row], policy="d"*64))
+        self.assertIn("PREPARATION_POLICY_STALE", self.warnings([row], policy="d"*64))
+        row["ficha_es"] += " alterado"
+        self.assertIn("PREPARATION_FINGERPRINT_MISMATCH", self.codes([row], policy="d"*64))
+
     def test_schedule_duplicate_is_detected(self):
         first = self.base_row(editorial_id="ED-STEP7-A", time="07:00")
         second = self.base_row(editorial_id="ED-STEP7-B", time="07:00")
