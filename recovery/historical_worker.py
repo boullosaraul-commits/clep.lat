@@ -22,6 +22,7 @@ EDITORIAL_DIR=ROOT/"scripts"/"editorial"
 for p in (RECOVERY_DIR,EDITORIAL_DIR):
     if str(p) not in sys.path:sys.path.insert(0,str(p))
 from matcher_v31 import evaluate, family
+from editorial_rules import recorded_post_id
 from renderizar_texto import render as render_text
 from generar_tarjeta_clep import render as render_card
 
@@ -308,8 +309,7 @@ def main():
     # A bounded search batch must not repeatedly consume the newest ten posts.
     queue_rows,_=load_queue()
     # Do not feed publications created by the current pipeline back into recovery.
-    created_ids={str(r.get("post_nuevo_id") or r.get("meta_post_id") or "")
-                 for r in queue_rows}
+    created_ids={recorded_post_id(r) for r in queue_rows}
     pending=[p for p in facebook_posts(page,token)
              if str(p.get("id","")) not in created_ids
              and seen.get(str(p.get("id","")),{}).get("status") not in {"QUEUED","MATCHED","ORIGINAL_RETIRADO"}]
