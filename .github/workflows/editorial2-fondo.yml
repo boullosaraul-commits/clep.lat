@@ -49,10 +49,12 @@ jobs:
           CLEP_FB_TOKEN: ${{ secrets.CLEP_FB_TOKEN }}
           CLEP_FB_PAGE_ID: ${{ secrets.CLEP_FB_PAGE_ID }}
         run: |
-          python editorial2/distribuir.py calendarizar --expediente "$PIEZA"
+          rc=0
+          python editorial2/distribuir.py calendarizar --expediente "$PIEZA" || rc=$?
           git add editorial2/distribucion.sqlite
-          git commit -m "editorial: conservar cita externa de Facebook"
+          git diff --cached --quiet || git commit -m "editorial: conservar resultado del intento de programación"
           git push
+          exit "$rc"
   esperar:
     needs: preparar
     runs-on: ubuntu-latest
