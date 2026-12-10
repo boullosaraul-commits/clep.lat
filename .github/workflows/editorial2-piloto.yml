@@ -15,6 +15,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: editorial/reingenieria-2
+          fetch-depth: 2
       - name: Validar revisión y reservar antes del envío
         env:
           CLEP_FB_TOKEN: ${{ secrets.CLEP_FB_TOKEN }}
@@ -23,7 +24,7 @@ jobs:
           test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
           test "$GITHUB_RUN_ATTEMPT" = 1
           python scripts/editorial/verificar_meta.py
-          if test "$GITHUB_EVENT_NAME" = push && test "$(git rev-parse HEAD^)" = b3fba28c7550331e0590294a7ce16c7c797c1bf4; then
+          if test "$GITHUB_EVENT_NAME" = push && test "$(git rev-parse HEAD^)" = d4596de65aa2b044dac0b347438f45b2e00c7ccf; then
             echo "Reserva previa confirmada. El intento 48611255557 falló antes de invocar POST /feed."
           else
             python editorial2/distribuir.py reservar
