@@ -52,7 +52,7 @@ def operar(folder, db, phase, page, token, actor):
         photo = upload_photo(page, token, "imagen.png", (folder / "imagen.png").read_bytes())
         photo_id = str(photo["id"])
         result = post_form(f"https://graph.facebook.com/{API}/{page}/feed", {
-            "message":message, "published":"true", "attached_media[0]":json.dumps({"media_fbid":photo_id}), "access_token":token})
+            "message":message, "published":"true", "attached_media[0]":json.dumps({"media_fbid":photo_id}), "access_token":token}, token)
         external = str(result["id"])
         if not re.fullmatch(re.escape(page) + r"_\d+", external):
             raise ValueError("Identificador de publicación ambiguo. Reconciliar.")
