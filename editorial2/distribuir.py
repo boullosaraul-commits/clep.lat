@@ -58,6 +58,12 @@ def operar(folder, db, phase, page, token, actor):
             policy = json.loads((ROOT.parent / "data/editorial/programacion.json").read_text())
             last = db.execute("SELECT max(fecha) FROM eventos WHERE estado='Verificada' AND canal='facebook'").fetchone()[0]
             when = max(now + timedelta(minutes=15), datetime.fromisoformat(last) + timedelta(minutes=policy["minimum_gap_minutes"] + 1))
+            requested = os.getenv("CLEP_FECHA_SOLICITADA")
+            if requested:
+                exact = datetime.fromisoformat(requested)
+                if exact.tzinfo is None or exact < when:
+                    raise ValueError("La fecha solicitada incumple el intervalo o antelación")
+                when = exact
             local = when.astimezone(ZoneInfo(policy["timezone"]))
             window = policy["ventana_diaria"]
             if not window["inicio"] <= local.strftime("%H:%M") <= window["fin"]:
