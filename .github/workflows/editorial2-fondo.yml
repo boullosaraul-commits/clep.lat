@@ -1,0 +1,92 @@
+name: Jornada CLEP · recomendación de fondo
+on:
+  push:
+    branches: [editorial/reingenieria-2]
+    paths: ['editorial2/jornada-2026-12-10.txt']
+permissions:
+  contents: write
+jobs:
+  preparar:
+    runs-on: ubuntu-latest
+    outputs:
+      pieza: ${{ steps.elegir.outputs.pieza }}
+    concurrency:
+      group: clep-editorial
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: editorial/reingenieria-2
+      - name: Seleccionar, componer y reservar
+        id: elegir
+        env:
+          CLEP_FB_TOKEN: ${{ secrets.CLEP_FB_TOKEN }}
+          CLEP_FB_PAGE_ID: ${{ secrets.CLEP_FB_PAGE_ID }}
+        run: |
+          test "$GITHUB_RUN_ATTEMPT" = 1
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          sudo apt-get update -qq && sudo apt-get install -y librsvg2-bin
+          pieza=$(python editorial2/seleccionar_fondo.py)
+          echo "pieza=$pieza" >> "$GITHUB_OUTPUT"
+          python editorial2/control.py validar
+          python editorial2/control.py panel
+          python editorial2/distribuir.py reservar --expediente "$pieza"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add "editorial2/expedientes/$pieza" editorial2/index.html editorial2/distribucion.sqlite
+          git commit -m "editorial: reservar recomendación de fondo seleccionada automáticamente"
+          git push
+      - name: Programar con el intervalo editorial
+        env:
+          PIEZA: ${{ steps.elegir.outputs.pieza }}
+          CLEP_FB_TOKEN: ${{ secrets.CLEP_FB_TOKEN }}
+          CLEP_FB_PAGE_ID: ${{ secrets.CLEP_FB_PAGE_ID }}
+        run: |
+          python editorial2/distribuir.py calendarizar --expediente "$PIEZA"
+          git add editorial2/distribucion.sqlite
+          git commit -m "editorial: conservar cita externa de Facebook"
+          git push
+  esperar:
+    needs: preparar
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: editorial/reingenieria-2
+      - name: Esperar vencimiento de la cita sin ocupar el grupo editorial
+        env:
+          PIEZA: ${{ needs.preparar.outputs.pieza }}
+        run: |
+          python - <<'PY'
+          import os,sqlite3,time
+          from datetime import datetime
+          date=sqlite3.connect('editorial2/distribucion.sqlite').execute('select fecha from citas where expediente=?',(os.environ['PIEZA'],)).fetchone()[0]
+          time.sleep(max(0,datetime.fromisoformat(date).timestamp()-time.time()+45))
+          PY
+  verificar:
+    needs: [preparar, esperar]
+    runs-on: ubuntu-latest
+    concurrency:
+      group: clep-editorial
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: editorial/reingenieria-2
+      - name: Leer publicación efectiva y conservar resultado
+        env:
+          PIEZA: ${{ needs.preparar.outputs.pieza }}
+          CLEP_FB_TOKEN: ${{ secrets.CLEP_FB_TOKEN }}
+          CLEP_FB_PAGE_ID: ${{ secrets.CLEP_FB_PAGE_ID }}
+        run: |
+          for n in 1 2 3 4 5; do
+            if python editorial2/distribuir.py confirmar-cita --expediente "$PIEZA"; then break; fi
+            test "$n" -lt 5 || exit 1
+            sleep 45
+          done
+          python -c "import sqlite3,json; print(json.dumps(sqlite3.connect('editorial2/distribucion.sqlite').execute('select expediente,estado,externo,enlace from distribucion').fetchall(),ensure_ascii=False))" > editorial2/resultado-facebook.json
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add editorial2/distribucion.sqlite editorial2/resultado-facebook.json
+          git commit -m "editorial: confirmar recomendación de fondo en Facebook"
+          git push
