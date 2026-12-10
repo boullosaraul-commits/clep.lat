@@ -1,0 +1,49 @@
+name: Publicar Ifigenia en Facebook
+on:
+  push:
+    branches: [editorial/reingenieria-2]
+    paths: ['editorial2/expedientes/ifigenia-1989/expediente.json']
+permissions:
+  contents: write
+concurrency:
+  group: clep-editorial
+  cancel-in-progress: false
+jobs:
+  distribuir:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: editorial/reingenieria-2
+      - name: Validar revisión y reservar antes del envío
+        env:
+          CLEP_FB_TOKEN: ${{ secrets.CLEP_FB_TOKEN }}
+          CLEP_FB_PAGE_ID: ${{ secrets.CLEP_FB_PAGE_ID }}
+        run: |
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          python scripts/editorial/verificar_meta.py
+          python editorial2/distribuir.py reservar
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add editorial2/distribucion.sqlite
+          git commit -m "editorial: reservar publicación de Ifigenia"
+          git push
+      - name: Enviar una vez y persistir identificación externa
+        env:
+          CLEP_FB_TOKEN: ${{ secrets.CLEP_FB_TOKEN }}
+          CLEP_FB_PAGE_ID: ${{ secrets.CLEP_FB_PAGE_ID }}
+        run: |
+          python editorial2/distribuir.py enviar
+          git add editorial2/distribucion.sqlite
+          git commit -m "editorial: registrar respuesta de Facebook"
+          git push
+      - name: Confirmar texto, página, estado y enlace
+        env:
+          CLEP_FB_TOKEN: ${{ secrets.CLEP_FB_TOKEN }}
+          CLEP_FB_PAGE_ID: ${{ secrets.CLEP_FB_PAGE_ID }}
+        run: |
+          python editorial2/distribuir.py verificar
+          python -c "import sqlite3,json; print(json.dumps(sqlite3.connect('editorial2/distribucion.sqlite').execute('select expediente,estado,externo,enlace from distribucion').fetchall(),ensure_ascii=False))" > editorial2/resultado-facebook.json
+          git add editorial2/distribucion.sqlite editorial2/resultado-facebook.json
+          git commit -m "editorial: conservar verificación externa de Ifigenia"
+          git push

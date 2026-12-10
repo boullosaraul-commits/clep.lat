@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 import json, sys, unittest
+from datetime import datetime, timezone
 from pathlib import Path
 
 ROOT=Path(__file__).resolve().parents[1]
@@ -138,7 +139,7 @@ class EditorialPriorityTests(unittest.TestCase):
            "relevance_score":"77",
            "relevance_reasons":"decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=macroeconomia-dinero,trabajo-distribucion-bienestar;anclas=monetary,economics",
            "language":"es","venue":"Example Series","source_name":"Example"}
-        score,decision,reasons=editorial_evaluate(r,self.cfg)
+        score,decision,reasons=editorial_evaluate(r,self.cfg,datetime(2026,10,7,tzinfo=timezone.utc))
         self.assertGreaterEqual(score,7)
         self.assertIn(decision,{"PUBLISHABLE","OUTSTANDING"})
         self.assertNotEqual(score,7.7)
@@ -148,7 +149,7 @@ class EditorialPriorityTests(unittest.TestCase):
            "published_at":"2026-10-01","access_url":"https://example.org/closed","oa_status":"POR_VERIFICAR",
            "access_status":"SOURCE_UNCHECKED","content_type":"paper",
            "relevance_score":"100","relevance_reasons":"disciplina=economia;areas=macroeconomia-dinero;anclas=economics"}
-        score,decision,_=editorial_evaluate(r,self.cfg)
+        score,decision,_=editorial_evaluate(r,self.cfg,datetime(2026,10,7,tzinfo=timezone.utc))
         self.assertEqual(score,0.0);self.assertEqual(decision,"INELIGIBLE")
 
     def test_source_oa_without_live_link_is_ineligible(self):
@@ -157,7 +158,7 @@ class EditorialPriorityTests(unittest.TestCase):
            "oa_status":"VERIFICADO_FUENTE","access_status":"SOURCE_OA_UNCHECKED","content_type":"book",
            "source_type":"doab_oai","relevance_score":"70",
            "relevance_reasons":"decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=macroeconomia-dinero;anclas=economics"}
-        score,decision,_=editorial_evaluate(r,self.cfg)
+        score,decision,_=editorial_evaluate(r,self.cfg,datetime(2026,10,7,tzinfo=timezone.utc))
         self.assertEqual((score,decision),(0.0,"INELIGIBLE"))
 
     def test_exact_novelty_date_required(self):
@@ -166,7 +167,7 @@ class EditorialPriorityTests(unittest.TestCase):
            "oa_status":"VERIFICADO_FUENTE","access_status":"PUBLIC_ACCESS_VERIFIED","content_type":"paper",
            "relevance_score":"70",
            "relevance_reasons":"decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=macroeconomia-dinero;anclas=economics"}
-        score,decision,_=editorial_evaluate(r,self.cfg)
+        score,decision,_=editorial_evaluate(r,self.cfg,datetime(2026,10,7,tzinfo=timezone.utc))
         self.assertEqual((score,decision),(0.0,"INELIGIBLE"))
 
     def test_bounded_recent_stream_can_supply_freshness(self):
@@ -176,7 +177,7 @@ class EditorialPriorityTests(unittest.TestCase):
            "access_status":"PUBLIC_ACCESS_VERIFIED","content_type":"report","source_type":"academic_oai",
            "relevance_score":"70",
            "relevance_reasons":"decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=macroeconomia-dinero,finanzas-sector-publico;anclas=economics,monetary"}
-        score,decision,reasons=editorial_evaluate(r,self.cfg)
+        score,decision,reasons=editorial_evaluate(r,self.cfg,datetime(2026,10,7,tzinfo=timezone.utc))
         self.assertGreater(score,0)
         self.assertIn("freshness=bounded_stream_detection",reasons)
 
@@ -189,7 +190,7 @@ class EditorialPriorityTests(unittest.TestCase):
            "language":"es","venue":"Latin American Political Economy",
            "relevance_score":"90",
            "relevance_reasons":"decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=macroeconomia-dinero,desarrollo-estructura,trabajo-distribucion-bienestar;anclas=economics,monetary"}
-        score,decision,_=editorial_evaluate(r,self.cfg)
+        score,decision,_=editorial_evaluate(r,self.cfg,datetime(2026,10,7,tzinfo=timezone.utc))
         self.assertGreaterEqual(score,9.0)
         self.assertEqual(decision,"OUTSTANDING")
 
@@ -201,7 +202,7 @@ class EditorialPriorityTests(unittest.TestCase):
            "language":"en","venue":"Cambridge Working Papers","source_name":"Example",
            "relevance_score":"80",
            "relevance_reasons":"decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=macroeconomia-dinero,finanzas-sector-publico;anclas=monetary,economics"}
-        score,decision,reasons=editorial_evaluate(r,self.cfg)
+        score,decision,reasons=editorial_evaluate(r,self.cfg,datetime(2026,10,7,tzinfo=timezone.utc))
         self.assertIn("H=2.0",reasons)
         self.assertIn("R=0.0",reasons)
         self.assertGreaterEqual(score,7.0)
@@ -214,7 +215,7 @@ class EditorialPriorityTests(unittest.TestCase):
            "language":"es","venue":"Example","source_name":"Example",
            "relevance_score":"70",
            "relevance_reasons":"decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=economia-politica-instituciones;anclas=economics"}
-        score,decision,reasons=editorial_evaluate(r,self.cfg)
+        score,decision,reasons=editorial_evaluate(r,self.cfg,datetime(2026,10,7,tzinfo=timezone.utc))
         self.assertIn("R=1.0",reasons)
         self.assertIn("H=0.0",reasons)
 
@@ -224,7 +225,7 @@ class EditorialPriorityTests(unittest.TestCase):
            "oa_status":"VERIFICADO_FUENTE","access_status":"PUBLIC_ACCESS_VERIFIED","content_type":"book",
            "relevance_score":"20",
            "relevance_reasons":"decision=REVISION_EDITORIAL;disciplina=economia;areas=macroeconomia-dinero;anclas=monetary"}
-        score,decision,_=editorial_evaluate(r,self.cfg)
+        score,decision,_=editorial_evaluate(r,self.cfg,datetime(2026,10,7,tzinfo=timezone.utc))
         self.assertEqual(score,0.0)
         self.assertEqual(decision,"THEMATIC_REVIEW")
 
