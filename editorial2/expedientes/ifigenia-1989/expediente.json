@@ -1,0 +1,36 @@
+{
+  "id": "ifigenia-1989",
+  "version": 1,
+  "obra": "obra-ifigenia-crisis",
+  "edicion": "isbn-9683608256",
+  "serie": "Recomendaciones CLEP",
+  "via": "manual",
+  "canales": [
+    "facebook"
+  ],
+  "estado": "Bloqueada",
+  "evidencia": [
+    {
+      "url": "https://ru.iiec.unam.mx/2418/1/AlgunosEfectosDeLaCrisis.pdf",
+      "sha256": "f92e3ec942875c15c75fed9410ca4fae9696bad80fd5b0bc322bef268a07dd7c",
+      "localizador": "IV, punto 8 c, p. 98 impresa, p. 97 PDF",
+      "verificado": "2026-12-10"
+    }
+  ],
+  "archivos": {
+    "summary_es.txt": "e447a2f70cc641d30bc00da56980989788e139417101c3701a57a32aedcc36da",
+    "editorial_text.txt": "791d52958864456f27410a44f72dce20adb067524c551c80c0781ed79ecb0e4a",
+    "imagen.png": "2e5a082c1003ef63e102d0b71a36e0b881e0fe4f4257496c303c29a507289cd9",
+    "origen.json": "c7865418746a7cada26a9ea13cfd9d234820fec540bf8cdcb8850073bd28639e"
+  },
+  "bloqueos": [
+    {
+      "requisito": "derechos de difusión de la cubierta",
+      "evidencia": "Selección editorial manual aprobada el 10-12-2026. ISBN 968-36-0825-6. Fuente primaria: introducción y consideraciones finales, p. 98 impresa (página PDF 97). Síntesis editorial propia, no resumen original. PDF accesible; licencia de reutilización de cubierta no verificada. Rama de preparación: no fusionar hasta integrar la imagen cuadrada, preservar la síntesis en el renderizador y superar los controles editoriales. No usar una imagen sustitutiva sin revisión.",
+      "responsable": "editor de CLEP",
+      "accion": "documentar autorización o fundamento de uso"
+    }
+  ],
+  "intentos": [],
+  "publicaciones": []
+}
