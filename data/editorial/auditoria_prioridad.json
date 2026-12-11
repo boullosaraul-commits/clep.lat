@@ -1,65 +1,65 @@
 {
-  "generated_at": "2026-12-10T01:30:35+00:00",
-  "records": 9517,
-  "academic_records": 7902,
+  "generated_at": "2026-12-11T04:25:11+00:00",
+  "records": 9638,
+  "academic_records": 8027,
   "missing_editorial_score": 0,
   "buckets": {
-    "0_4_9": 7877,
+    "0_4_9": 8002,
     "5_6_9": 25
   },
   "decisions": {
-    "INELIGIBLE": 675,
-    "THEMATIC_REJECTED": 5833,
-    "THEMATIC_REVIEW": 1369,
+    "INELIGIBLE": 692,
+    "THEMATIC_REJECTED": 5924,
+    "THEMATIC_REVIEW": 1386,
     "REVIEW": 25
   },
   "by_source": {
     "academic_oai": {
-      "0_4_9": 4604,
+      "0_4_9": 4616,
       "5_6_9": 24
     },
     "crossref_academic": {
-      "0_4_9": 822
+      "0_4_9": 842
     },
     "doab_oai": {
-      "0_4_9": 1998
+      "0_4_9": 2087
     },
     "nep_report": {
-      "0_4_9": 453,
+      "0_4_9": 457,
       "5_6_9": 1
     }
   },
   "by_type": {
     "book": {
-      "0_4_9": 1998
+      "0_4_9": 2087
     },
     "chapter": {
-      "0_4_9": 539
+      "0_4_9": 552
     },
     "edition_translation": {
       "0_4_9": 85
     },
     "paper": {
-      "0_4_9": 4035,
+      "0_4_9": 4039,
       "5_6_9": 25
     },
     "report": {
-      "0_4_9": 1188
+      "0_4_9": 1205
     },
     "special_issue": {
       "0_4_9": 3
     },
     "thesis": {
-      "0_4_9": 29
+      "0_4_9": 31
     }
   },
   "source_funnel": {
     "cepal-oai-publications": {
-      "discovered": 657,
-      "thematic_rejected": 244,
+      "discovered": 667,
+      "thematic_rejected": 247,
       "thematic_review": 270,
       "access_verified": 185,
-      "thematic_auto": 143
+      "thematic_auto": 150
     },
     "clacso-repository-oai": {
       "discovered": 306,
@@ -71,10 +71,10 @@
       "thematic_rescue": 1
     },
     "crossref-academic-novelties": {
-      "discovered": 822,
-      "thematic_rejected": 451,
-      "thematic_review": 252,
-      "thematic_auto": 118,
+      "discovered": 842,
+      "thematic_rejected": 462,
+      "thematic_review": 257,
+      "thematic_auto": 122,
       "access_verified": 3,
       "oa_evidence": 2,
       "thematic_rescue": 1
@@ -83,22 +83,23 @@
       "discovered": 3650,
       "thematic_rejected": 3036,
       "thematic_review": 448,
-      "access_verified": 753,
+      "access_verified": 754,
       "thematic_auto": 166
     },
     "dialnet-theses-oai": {
-      "discovered": 15,
-      "thematic_rejected": 14,
+      "discovered": 17,
+      "thematic_rejected": 15,
       "access_verified": 2,
-      "thematic_review": 1
+      "thematic_review": 1,
+      "thematic_auto": 1
     },
     "doab-economics": {
-      "discovered": 1998,
-      "thematic_rejected": 1715,
-      "oa_evidence": 1998,
+      "discovered": 2087,
+      "thematic_rejected": 1789,
+      "oa_evidence": 2087,
       "access_verified": 29,
-      "thematic_auto": 89,
-      "thematic_review": 190,
+      "thematic_auto": 94,
+      "thematic_review": 200,
       "thematic_rescue": 4
     },
     "nep-dev": {
@@ -135,8 +136,8 @@
       "thematic_auto": 3
     },
     "nep-hpe": {
-      "discovered": 6,
-      "thematic_rejected": 3,
+      "discovered": 7,
+      "thematic_rejected": 4,
       "thematic_review": 2,
       "thematic_auto": 1,
       "access_verified": 1,
@@ -198,11 +199,11 @@
       "thematic_auto": 6
     },
     "nep-pub": {
-      "discovered": 8,
-      "thematic_review": 2,
+      "discovered": 11,
+      "thematic_review": 4,
       "access_verified": 2,
       "oa_evidence": 2,
-      "thematic_rejected": 5,
+      "thematic_rejected": 6,
       "thematic_auto": 1
     },
     "nep-tid": {
@@ -215,8 +216,8 @@
     }
   },
   "health": {
-    "oa_pending": 6698,
-    "repec_metadata_pending": 1610,
+    "oa_pending": 6822,
+    "repec_metadata_pending": 1606,
     "publishable": 0,
     "pluralist_rescues_total": 9
   },
