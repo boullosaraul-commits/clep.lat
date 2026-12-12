@@ -1,0 +1,43 @@
+{
+  "id": "fondo-cand-42d3b7dc7dd3c5bf",
+  "version": 1,
+  "obra": "fb863b6cf60f39730807ef05",
+  "edicion": "https://dialnet.unirioja.es/servlet/articulo?codigo=10912510",
+  "serie": "Recomendaciones CLEP",
+  "via": "automatica-fondo",
+  "estado": "Aprobada",
+  "canales": [
+    "facebook"
+  ],
+  "archivos": {
+    "editorial_text.txt": "c957d30874b36832e79a390a8d39af4c46d19955892cbebb8d469fadb2147eed",
+    "summary_es.txt": "5962989801e731d0f34e1d918d0c231b95f5b18f80cb6331a4938be1859b7e68",
+    "imagen.svg": "f279cd3e7752de2955d97b7bd336056cc9eec66ce6716cac0447c73a0cbbaf11",
+    "imagen.png": "0fc0a994d09ebcebb399fcea4db00d847714261b42708c49955383fb5029654d",
+    "origen.json": "32a4379043224b81dcdd06d5b7e84c29b556ff674ad97bb152ee2b28fd420176"
+  },
+  "bloqueos": [],
+  "evidencia": [
+    {
+      "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=10912510",
+      "localizador": "Resumen",
+      "citas": [
+        "This is part of a broader qualitative research project",
+        "The analysis allows us to relativize and particularize the category of temporera"
+      ]
+    }
+  ],
+  "aprobacion": {
+    "actor": "Política de fondo CLEP: selección temática, síntesis revisada y huella de fuente",
+    "derechos": "Composición tipográfica CLEP y síntesis editorial revisada",
+    "archivos": {
+      "editorial_text.txt": "c957d30874b36832e79a390a8d39af4c46d19955892cbebb8d469fadb2147eed",
+      "summary_es.txt": "5962989801e731d0f34e1d918d0c231b95f5b18f80cb6331a4938be1859b7e68",
+      "imagen.svg": "f279cd3e7752de2955d97b7bd336056cc9eec66ce6716cac0447c73a0cbbaf11",
+      "imagen.png": "0fc0a994d09ebcebb399fcea4db00d847714261b42708c49955383fb5029654d",
+      "origen.json": "32a4379043224b81dcdd06d5b7e84c29b556ff674ad97bb152ee2b28fd420176"
+    }
+  },
+  "intentos": [],
+  "publicaciones": []
+}

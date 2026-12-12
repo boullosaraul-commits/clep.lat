@@ -39,11 +39,14 @@ def parse_age(raw,now):
     try:
         d=datetime.fromisoformat(raw.replace("Z","+00:00"))
         if d.tzinfo is None:d=d.replace(tzinfo=timezone.utc)
-        return max(0,(now-d.astimezone(timezone.utc)).days)
+        days = (now.date() - d.astimezone(timezone.utc).date()).days
+        return days if days >= 0 else None
     except Exception:
         m=re.match(r"(\d{4})-(\d{2})-(\d{2})",raw)
         if not m:return None
-        try:return max(0,(now.date()-datetime.strptime(m.group(0),"%Y-%m-%d").date()).days)
+        try:
+            days = (now.date()-datetime.strptime(m.group(0),"%Y-%m-%d").date()).days
+            return days if days >= 0 else None
         except Exception:return None
 
 def freshness(r,cfg,now):
@@ -84,6 +87,13 @@ def editorial_value(r,cfg,text):
     # El primer punto corresponde al carácter académico sustantivo ya verificado.
     if kind in ev["substantive_types"]:pts+=1.0
     if any(has(text,t) for t in ev["training_research_terms"]):pts+=1.0
+    # Un modelo construido por los autores junto con un resultado condicional
+    # identificable permite utilizar la obra para la enseñanza de teoría.
+    summary = norm(r.get("summary") or "")
+    model = re.search(r"\b(?:we (?:develop|construct|build)|desarrollamos|construimos)\b[^.!?]{0,100}\bmodel(?:o)?\b", summary)
+    implication = re.search(r"\b(?:we (?:show|find)|mostramos|encontramos)\b[^.!?]{0,180}\b(?:depend\w*|when|under|cuando|bajo)\b", summary)
+    if model and implication:
+        pts += 1.0
     if kind in ev["special_utility_types"] or any(has(text,t) for t in ev["special_utility_terms"]):pts+=1.0
     return min(float(cfg["weights"]["editorial_value_max"]),pts)
 

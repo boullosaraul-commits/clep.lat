@@ -388,7 +388,8 @@ def _verify_preparation(
             "preparation_fingerprint",
         )
     stored_policy = _clean(row.get("editorial_policy_fingerprint"))
-    if stored_policy and current_policy_fp and stored_policy != current_policy_fp:
+    historical = _publication_state(row) in {"PUBLICADO", "PUBLISHED"} and bool(_post_id(row))
+    if not historical and stored_policy and current_policy_fp and stored_policy != current_policy_fp:
         _add(
             issues,
             "PREPARATION_POLICY_STALE",
