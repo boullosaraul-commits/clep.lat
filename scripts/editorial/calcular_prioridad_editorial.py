@@ -49,6 +49,10 @@ def parse_age(raw,now):
 def freshness(r,cfg,now):
     d=parse_age(r.get("published_at"),now)
     if d is not None:return d,"publication_date"
+    # Dialnet OAI datestamps describe catalog updates, not publication dates.
+    # A newly harvested old article is not a novelty without an exact date.
+    if r.get("source_id") == "dialnet-articles-oai":
+        return None,"none"
     allowed=set(cfg["eligibility"].get("detected_at_freshness_sources",[]))
     if r.get("source_type") in allowed:
         d=parse_age(r.get("detected_at"),now)

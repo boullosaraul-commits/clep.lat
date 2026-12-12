@@ -389,12 +389,16 @@ def _verify_preparation(
         )
     stored_policy = _clean(row.get("editorial_policy_fingerprint"))
     if stored_policy and current_policy_fp and stored_policy != current_policy_fp:
+        # Preserve the actual policy fingerprint of a confirmed publication.
+        # Changes to policy must still block all unpublished preparations.
+        final = _publication_state(row) in {"PUBLICADO", "ORIGINAL_RETIRADO", "PUBLISHED", "RETIRED"} and bool(_post_id(row))
         _add(
             issues,
             "PREPARATION_POLICY_STALE",
             line,
             "la preparación fue producida con una política editorial distinta de la vigente",
             "editorial_policy_fingerprint",
+            SEVERITY_WARNING if final else SEVERITY_ERROR,
         )
 
 

@@ -40,6 +40,13 @@ def verify_public_url(url,pdf_required=False):
         except Exception:pass
     return False,"",""
 
+def verify_candidate_url(url,pdf_required,alternate=""):
+    """Retry the already recorded official landing, never a guessed URL."""
+    result=verify_public_url(url,pdf_required)
+    if not result[0] and alternate and alternate!=url:
+        return verify_public_url(alternate,False)
+    return result
+
 def needs_check(r):
     kind=r.get("content_type") or ""
     if kind and kind not in ACADEMIC:return None
@@ -90,13 +97,15 @@ def main():
     jobs=[]
     for i,r in enumerate(rows):
         spec=needs_check(r)
-        if spec:jobs.append((i,*spec,preverification_score(r,cfg,now)))
-    jobs.sort(key=lambda x:(-x[3], rows[x[0]].get("candidate_id") or ""))
+        if spec:
+            alternate=(r.get("source_url") or "").strip() if r.get("source_type") in {"doab_oai","doab_rest"} and r.get("oa_status") in {"VERIFICADO","VERIFICADO_FUENTE","OA_VERIFICADO"} else ""
+            jobs.append((i,*spec,alternate,preverification_score(r,cfg,now)))
+    jobs.sort(key=lambda x:(-x[4], rows[x[0]].get("candidate_id") or ""))
     selected=jobs[:limit]
     access_yes=oa_yes=failed=0
 
     with ThreadPoolExecutor(max_workers=workers) as ex:
-        futs={ex.submit(verify_public_url,url,pdf):i for i,url,pdf,_ in selected}
+        futs={ex.submit(verify_candidate_url,url,pdf,alternate):i for i,url,pdf,alternate,_ in selected}
         for fut in as_completed(futs):
             i=futs[fut];r=rows[i]
             try:ok,final,_=fut.result()
@@ -122,7 +131,7 @@ def main():
 
     with P.open("w",encoding="utf-8",newline="") as f:
         w=csv.DictWriter(f,fieldnames=fields);w.writeheader();w.writerows(rows)
-    scores=[x[3] for x in selected]
+    scores=[x[4] for x in selected]
     rng=(f"{min(scores):.1f}-{max(scores):.1f}" if scores else "n/a")
     print(f"Verificación acceso priorizada P+V+A+R+H: candidatos={len(jobs)}; intentados={len(selected)}; potencial={rng}; vivos={access_yes}; fallidos={failed}; OA+acceso={oa_yes}; pendientes={max(0,len(jobs)-len(selected))}")
 

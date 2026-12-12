@@ -22,6 +22,7 @@ EDITORIAL_DIR=ROOT/"scripts"/"editorial"
 for p in (RECOVERY_DIR,EDITORIAL_DIR):
     if str(p) not in sys.path:sys.path.insert(0,str(p))
 from matcher_v31 import evaluate, family
+from editorial_rules import recorded_post_id
 from renderizar_texto import render as render_text
 from generar_tarjeta_clep import render as render_card
 
@@ -76,9 +77,17 @@ def parse_authors(s):
     return ""
 
 def plausible_title(s):
-    for raw in (s or "").splitlines():
-        line=raw.strip(" \t-–—•")
-        if 8<=len(line)<=300 and not line.lower().startswith(("http://","https://","autor:","autores:","author:")):
+    """Prefer a labelled bibliographic title; never use a CLEP series header."""
+    lines=[raw.strip(" \t-–—•") for raw in (s or "").splitlines()]
+    for line in lines:
+        m=re.match(r"^(?:t[ií]tulo|title)\s*:\s*(.+)$",line,re.I)
+        if m and 8<=len(m.group(1))<=300:
+            return clean(m.group(1))
+    for line in lines:
+        if re.search(r"·\s*CLEP\s*$",line,re.I) or re.match(
+            r"^(?:recomendaciones clep|fotos de la publicaci[oó]n|les invitamos|por si te lo has perdido|el contenido no est[aá] disponible|inscripciones|las ponencias|pueden ver las ponencias)",line,re.I):
+            continue
+        if 8<=len(line)<=300 and not line.lower().startswith(("http://","https://","autor:","autores:","author:","editores:","fuente:","doi:","isbn:")):
             return clean(line)
     return ""
 
@@ -296,10 +305,19 @@ def main():
     token=os.environ["CLEP_FB_TOKEN"];page=os.environ["CLEP_FB_PAGE_ID"]
     state=load_state();seen=state.setdefault("posts",{})
     searched=queued=0
-    for post in facebook_posts(page,token):
+    # First visit unseen posts; retry previously visited cases oldest-first.
+    # A bounded search batch must not repeatedly consume the newest ten posts.
+    queue_rows,_=load_queue()
+    # Do not feed publications created by the current pipeline back into recovery.
+    created_ids={recorded_post_id(r) for r in queue_rows}
+    pending=[p for p in facebook_posts(page,token)
+             if str(p.get("id","")) not in created_ids
+             and seen.get(str(p.get("id","")),{}).get("status") not in {"QUEUED","MATCHED","ORIGINAL_RETIRADO"}]
+    pending.sort(key=lambda p:(seen.get(str(p.get("id","")),{}).get("last_checked",""),
+                               str(p.get("id",""))))
+    for post in pending:
         if searched>=limit:break
-        pid=str(post.get("id",""));old=seen.get(pid,{})
-        if old.get("status") in {"QUEUED","ORIGINAL_RETIRADO"}:continue
+        pid=str(post.get("id",""))
         hist=historical_meta(post)
         if not hist["title"]:
             seen[pid]={"status":"NEEDS_ATTACHMENT_METADATA","last_checked":datetime.now(timezone.utc).isoformat()}

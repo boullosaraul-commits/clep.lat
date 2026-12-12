@@ -103,6 +103,11 @@ def _post_id(row: Mapping[str, object]) -> str:
     return _clean(row.get("meta_post_id") or row.get("post_nuevo_id"))
 
 
+def recorded_post_id(row: Mapping[str, object]) -> str:
+    """Read-only accessor for recorded Meta IDs (canonical and legacy)."""
+    return _post_id(row)
+
+
 def _post_text(row: Mapping[str, object]) -> str:
     return _clean(row.get("post_text") or row.get("ficha_es"))
 

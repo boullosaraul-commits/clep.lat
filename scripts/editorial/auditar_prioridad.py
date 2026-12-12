@@ -35,6 +35,18 @@ def sample(rows,predicate,n=25):
     xs.sort(key=lambda r:(-score_of(r),r.get("candidate_id") or ""))
     return [compact(r) for r in xs[:n]]
 
+def review_detail(r):
+    item=compact(r)
+    threshold=float(json.loads((ROOT/"data/editorial/prioridad_editorial.json").read_text(encoding="utf-8"))["thresholds"]["publishable"])
+    item.update({
+        "gap_to_publishable":round(max(0.0,threshold-score_of(r)),1),
+        "access_url":r.get("access_url"),"source_url":r.get("source_url"),
+        "publication_year":r.get("publication_year"),"published_at":r.get("published_at"),
+        "detected_at":r.get("detected_at"),"authors":r.get("authors"),
+        "oa_pending":r.get("oa_status") not in {"VERIFICADO","VERIFICADO_FUENTE","OA_VERIFICADO"},
+    })
+    return item
+
 def main():
     with P.open(encoding="utf-8",newline="") as f:rows=list(csv.DictReader(f))
     bins=Counter();decisions=Counter();sources=defaultdict(Counter);types=defaultdict(Counter);missing=0
@@ -70,6 +82,7 @@ def main():
       "publishable":sum(1 for r in academic_rows if r.get("editorial_decision") in {"PUBLISHABLE","OUTSTANDING"}),
       "pluralist_rescues_total":sum(1 for r in academic_rows if "pluralismo_rescate=si" in (r.get("relevance_reasons") or ""))
     }
+    reviews=sorted((r for r in academic_rows if r.get("editorial_decision")=="REVIEW"),key=lambda r:(-score_of(r),r.get("candidate_id") or ""))
     out={
       "generated_at":datetime.now(timezone.utc).isoformat(timespec="seconds"),
       "records":len(rows),"academic_records":len(academic_rows),"missing_editorial_score":missing,
@@ -77,7 +90,8 @@ def main():
       "by_source":{k:dict(v) for k,v in sorted(sources.items())},
       "by_type":{k:dict(v) for k,v in sorted(types.items())},
       "source_funnel":{k:dict(v) for k,v in sorted(funnel.items())},
-      "health":health,"calibration_sample":calibration,"top_candidates":top
+      "health":health,"calibration_sample":calibration,"top_candidates":top,
+      "review_all":[review_detail(r) for r in reviews]
     }
     OUT.parent.mkdir(parents=True,exist_ok=True)
     OUT.write_text(json.dumps(out,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
