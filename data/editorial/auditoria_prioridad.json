@@ -1,50 +1,50 @@
 {
-  "generated_at": "2026-12-11T04:25:11+00:00",
-  "records": 9638,
-  "academic_records": 8027,
+  "generated_at": "2026-12-12T04:13:03+00:00",
+  "records": 9855,
+  "academic_records": 8249,
   "missing_editorial_score": 0,
   "buckets": {
-    "0_4_9": 8002,
+    "0_4_9": 8224,
     "5_6_9": 25
   },
   "decisions": {
-    "INELIGIBLE": 692,
-    "THEMATIC_REJECTED": 5924,
-    "THEMATIC_REVIEW": 1386,
+    "INELIGIBLE": 696,
+    "THEMATIC_REJECTED": 6121,
+    "THEMATIC_REVIEW": 1407,
     "REVIEW": 25
   },
   "by_source": {
     "academic_oai": {
-      "0_4_9": 4616,
+      "0_4_9": 4817,
       "5_6_9": 24
     },
     "crossref_academic": {
-      "0_4_9": 842
+      "0_4_9": 851
     },
     "doab_oai": {
-      "0_4_9": 2087
+      "0_4_9": 2094
     },
     "nep_report": {
-      "0_4_9": 457,
+      "0_4_9": 462,
       "5_6_9": 1
     }
   },
   "by_type": {
     "book": {
-      "0_4_9": 2087
+      "0_4_9": 2094
     },
     "chapter": {
-      "0_4_9": 552
+      "0_4_9": 559
     },
     "edition_translation": {
-      "0_4_9": 85
+      "0_4_9": 86
     },
     "paper": {
-      "0_4_9": 4039,
+      "0_4_9": 4244,
       "5_6_9": 25
     },
     "report": {
-      "0_4_9": 1205
+      "0_4_9": 1207
     },
     "special_issue": {
       "0_4_9": 3
@@ -55,8 +55,8 @@
   },
   "source_funnel": {
     "cepal-oai-publications": {
-      "discovered": 667,
-      "thematic_rejected": 247,
+      "discovered": 668,
+      "thematic_rejected": 248,
       "thematic_review": 270,
       "access_verified": 185,
       "thematic_auto": 150
@@ -71,20 +71,20 @@
       "thematic_rescue": 1
     },
     "crossref-academic-novelties": {
-      "discovered": 842,
-      "thematic_rejected": 462,
-      "thematic_review": 257,
-      "thematic_auto": 122,
+      "discovered": 851,
+      "thematic_rejected": 468,
+      "thematic_review": 259,
+      "thematic_auto": 123,
       "access_verified": 3,
       "oa_evidence": 2,
       "thematic_rescue": 1
     },
     "dialnet-articles-oai": {
-      "discovered": 3650,
-      "thematic_rejected": 3036,
-      "thematic_review": 448,
-      "access_verified": 754,
-      "thematic_auto": 166
+      "discovered": 3850,
+      "thematic_rejected": 3215,
+      "thematic_review": 467,
+      "access_verified": 761,
+      "thematic_auto": 168
     },
     "dialnet-theses-oai": {
       "discovered": 17,
@@ -94,9 +94,9 @@
       "thematic_auto": 1
     },
     "doab-economics": {
-      "discovered": 2087,
-      "thematic_rejected": 1789,
-      "oa_evidence": 2087,
+      "discovered": 2094,
+      "thematic_rejected": 1796,
+      "oa_evidence": 2094,
       "access_verified": 29,
       "thematic_auto": 94,
       "thematic_review": 200,
@@ -144,8 +144,8 @@
       "oa_evidence": 1
     },
     "nep-inv": {
-      "discovered": 50,
-      "thematic_rejected": 29,
+      "discovered": 51,
+      "thematic_rejected": 30,
       "access_verified": 16,
       "oa_evidence": 16,
       "thematic_review": 11,
@@ -199,12 +199,12 @@
       "thematic_auto": 6
     },
     "nep-pub": {
-      "discovered": 11,
+      "discovered": 15,
       "thematic_review": 4,
       "access_verified": 2,
       "oa_evidence": 2,
-      "thematic_rejected": 6,
-      "thematic_auto": 1
+      "thematic_rejected": 9,
+      "thematic_auto": 2
     },
     "nep-tid": {
       "discovered": 20,
@@ -216,8 +216,8 @@
     }
   },
   "health": {
-    "oa_pending": 6822,
-    "repec_metadata_pending": 1606,
+    "oa_pending": 7037,
+    "repec_metadata_pending": 1601,
     "publishable": 0,
     "pluralist_rescues_total": 9
   },
@@ -787,6 +787,19 @@
         "oa_status": "POR_VERIFICAR"
       },
       {
+        "candidate_id": "CAND-0080180DE94DB842",
+        "title": "La influencia de los grupos parlamentarios en los proyectos de ley de naturaleza penal: La reforma penal del año 2010",
+        "source": "dialnet-articles-oai",
+        "type": "paper",
+        "score": "0.0",
+        "decision": "THEMATIC_REJECTED",
+        "components": "pertinencia_temática=no_aprobada",
+        "relevance_score": "0",
+        "relevance_reasons": "decision=ARCHIVADO;disciplina=no_confirmada;areas=ninguna;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna",
+        "access_status": "SOURCE_UNCHECKED",
+        "oa_status": "POR_VERIFICAR"
+      },
+      {
         "candidate_id": "CAND-0084337067C53713",
         "title": "Regional Disparities in Life Insurance Sector Development in India",
         "source": "crossref-academic-novelties",
@@ -915,19 +928,6 @@
         "relevance_reasons": "decision=ARCHIVADO;disciplina=economia;areas=finanzas-sector-publico;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna;finanzas-sector-publico=fiscal,fiscal",
         "access_status": "SOURCE_UNCHECKED",
         "oa_status": "POR_VERIFICAR"
-      },
-      {
-        "candidate_id": "CAND-00FC80E14FB329B1",
-        "title": "Volume 4.1: The School of Chrysippus: Zeno of Tarsus and Diogenes of Babylon",
-        "source": "doab-economics",
-        "type": "book",
-        "score": "0.0",
-        "decision": "THEMATIC_REJECTED",
-        "components": "pertinencia_temática=no_aprobada",
-        "relevance_score": "0",
-        "relevance_reasons": "decision=ARCHIVADO;disciplina=no_confirmada;areas=ninguna;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna;exclusiones=linguistics,literary studies,archaeology",
-        "access_status": "SOURCE_OA_UNCHECKED",
-        "oa_status": "VERIFICADO_FUENTE"
       }
     ],
     "borderline": [
