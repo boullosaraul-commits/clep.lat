@@ -76,17 +76,26 @@ def parse_authors(s):
     return ""
 
 def plausible_title(s):
-    for raw in (s or "").splitlines():
-        line=raw.strip(" \t-–—•")
-        if 8<=len(line)<=300 and not line.lower().startswith(("http://","https://","autor:","autores:","author:")):
-            return clean(line)
+    lines=[clean(x.strip(" \t-–—•")) for x in (s or "").splitlines()]
+    # A labelled title takes precedence over section headings and announcements.
+    for line in lines:
+        m=re.match(r"^(?:t[ií]tulo|title)\s*:\s*(.+)$",line,re.I)
+        if m and 8<=len(m.group(1))<=300:return m.group(1)
+    for line in lines:
+        if not 8<=len(line)<=300:continue
+        if line.lower().startswith(("http://","https://","autor:","autores:","author:","editor:","editores:","les invitamos","participa","inscripciones","fotos de la publicación","el contenido no está disponible","por si te lo has perdido")):continue
+        if re.match(r"^(?:PAPER|LIBRO|INFORME|CAP[IÍ]TULO|TESIS) ABIERTO\s*[·|—-]\s*CLEP$",line,re.I):continue
+        if re.match(r"^(?:DATOS|RECOMENDACIONES)\s*[·|—-]\s*CLEP$",line,re.I):continue
+        return line
     return ""
 
 def attachment_text(post):
     out=[]
-    for a in ((post.get("attachments") or {}).get("data") or []):
+    def visit(a):
         for k in ("title","description"):
-            if a.get(k): out.append(str(a[k]))
+            if a.get(k):out.append(str(a[k]))
+        for child in ((a.get("subattachments") or {}).get("data") or []):visit(child)
+    for a in ((post.get("attachments") or {}).get("data") or []):visit(a)
     return "\n".join(out)
 
 def historical_meta(post):
@@ -104,7 +113,7 @@ def historical_meta(post):
     }
 
 def facebook_posts(page,token):
-    fields="id,message,created_time,permalink_url,attachments{type,title,description,url}"
+    fields="id,message,created_time,permalink_url,attachments{type,title,description,url,subattachments{type,title,description,url}}"
     qs=urllib.parse.urlencode({"fields":fields,"limit":100,"access_token":token})
     url=f"https://graph.facebook.com/{API}/{page}/posts?{qs}"
     while url:
@@ -290,16 +299,52 @@ def enqueue(post,hist,hit,oa):
         w=csv.DictWriter(f,fieldnames=fields);w.writeheader();w.writerows(rows)
     return True
 
+def historical_scope(post, known_ids, cutoff):
+    pid=str(post.get("id",""))
+    created=(post.get("created_time") or "")[:10]
+    return bool(pid and created and created<cutoff and pid not in known_ids)
+
+def historical_order(post, seen):
+    return (seen.get(str(post.get("id","")),{}).get("last_checked") or "",
+            post.get("created_time") or "",str(post.get("id","")))
+
+def inventory_snapshot(posts, known_ids, seen, cutoff):
+    """Read-only reconstruction; not a substitute for the frozen October dump."""
+    result=[]
+    for post in posts:
+        if not historical_scope(post,known_ids,cutoff):continue
+        pid=str(post["id"])
+        hist=historical_meta(post)
+        result.append({"post_id":pid,"created_at":post.get("created_time",""),
+                       "permalink":post.get("permalink_url",""),
+                       "has_message":bool((post.get("message") or "").strip()),
+                       "has_attachments":bool(((post.get("attachments") or {}).get("data") or [])),
+                       "title":hist["title"],"status":seen.get(pid,{}).get("status","NOT_REVIEWED")})
+    return result
+
 def main():
     cfg=json.loads(CONFIG.read_text(encoding="utf-8"))["historical_recovery"]
     limit=int(cfg.get("daily_search_batch",10))
     token=os.environ["CLEP_FB_TOKEN"];page=os.environ["CLEP_FB_PAGE_ID"]
     state=load_state();seen=state.setdefault("posts",{})
     searched=queued=0
-    for post in facebook_posts(page,token):
+    queue,_=load_queue()
+    known_ids={r.get(k) for r in queue for k in ("post_nuevo_id","post_original_id") if r.get(k)}
+    # Historical campaign starts on 2026-10-02: do not recycle today's output.
+    cutoff=cfg.get("inventory_cutoff_exclusive","2026-10-02")
+    posts=list(facebook_posts(page,token))
+    inventory=inventory_snapshot(posts,known_ids,seen,cutoff)
+    if "--audit-only" in sys.argv:
+        out=Path(os.getenv("CLEP_HISTORICAL_AUDIT_PATH","historical_inventory_audit.json"))
+        out.write_text(json.dumps({"cutoff_exclusive":cutoff,"scope":"live reconstruction, not frozen snapshot","records":inventory},ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+        print(f"Historical inventory (live reconstruction): {len(inventory)} posts; no writes to Meta or queue.")
+        return
+    eligible=[p for p in posts if historical_scope(p,known_ids,cutoff)
+              and seen.get(str(p.get("id","")),{}).get("status") not in {"QUEUED","ORIGINAL_RETIRADO","MATCHED"}]
+    eligible.sort(key=lambda p:historical_order(p,seen))
+    for post in eligible:
         if searched>=limit:break
         pid=str(post.get("id",""));old=seen.get(pid,{})
-        if old.get("status") in {"QUEUED","ORIGINAL_RETIRADO"}:continue
         hist=historical_meta(post)
         if not hist["title"]:
             seen[pid]={"status":"NEEDS_ATTACHMENT_METADATA","last_checked":datetime.now(timezone.utc).isoformat()}
@@ -347,6 +392,7 @@ if __name__=="__main__":
     try:
         main()
     except Exception as e:
+        if "--audit-only" in sys.argv:raise
         try:
             state=load_state()
             state["last_run"]=datetime.now(timezone.utc).isoformat()

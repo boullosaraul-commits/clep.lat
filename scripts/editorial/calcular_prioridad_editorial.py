@@ -39,11 +39,11 @@ def parse_age(raw,now):
     try:
         d=datetime.fromisoformat(raw.replace("Z","+00:00"))
         if d.tzinfo is None:d=d.replace(tzinfo=timezone.utc)
-        return max(0,(now-d.astimezone(timezone.utc)).days)
+        return (now-d.astimezone(timezone.utc)).days
     except Exception:
         m=re.match(r"(\d{4})-(\d{2})-(\d{2})",raw)
         if not m:return None
-        try:return max(0,(now.date()-datetime.strptime(m.group(0),"%Y-%m-%d").date()).days)
+        try:return (now.date()-datetime.strptime(m.group(0),"%Y-%m-%d").date()).days
         except Exception:return None
 
 def freshness(r,cfg,now):
@@ -51,6 +51,14 @@ def freshness(r,cfg,now):
     if d is not None:return d,"publication_date"
     allowed=set(cfg["eligibility"].get("detected_at_freshness_sources",[]))
     if r.get("source_type") in allowed:
+        if r.get("source_id") in {"dialnet-articles-oai","dialnet-theses-oai"}:
+            return None,"dialnet_publication_date_required"
+        # A recent OAI modification/detection does not make an old work new.
+        # Year-only metadata can be used only when compatible with the window.
+        y=year(r)
+        from datetime import timedelta
+        earliest=(now-timedelta(days=int(cfg["eligibility"]["max_age_days"]))).year
+        if not earliest<=y<=now.year:return None,"publication_year_outside_window"
         d=parse_age(r.get("detected_at"),now)
         if d is not None:return d,"bounded_stream_detection"
     return None,"none"
@@ -83,12 +91,12 @@ def editorial_value(r,cfg,text):
     ev=cfg["editorial_value"];pts=0.0;kind=r.get("content_type") or ""
     # El primer punto corresponde al carácter académico sustantivo ya verificado.
     if kind in ev["substantive_types"]:pts+=1.0
-    if any(has(text,t) for t in ev["training_research_terms"]):pts+=1.0
+    if any(has(text,t) for t in ev["training_research_terms"]+ev["research_data_synthesis_terms"]):pts+=1.0
     if kind in ev["special_utility_types"] or any(has(text,t) for t in ev["special_utility_terms"]):pts+=1.0
     return min(float(cfg["weights"]["editorial_value_max"]),pts)
 
 def recency_from_days(d):
-    if d is None:return 0.0
+    if d is None or d<0:return 0.0
     if d<=7:return 1.0
     if d<=21:return 0.5
     return 0.0
@@ -131,12 +139,13 @@ def evaluate(r,cfg,now=None):
     approved,thematic_decision=thematic_approved(r)
     if not approved:return 0.0,thematic_decision,"pertinencia_temática=no_aprobada"
     d,freshness_basis=freshness(r,cfg,now)
-    eligible=(bool((r.get("title") or "").strip()) and bool(year(r))
-              and bool((r.get("access_url") or "").strip()) and access_verified(r)
-              and identified_responsibility(r)
-              and d is not None and d<=int(cfg["eligibility"]["max_age_days"]))
-    if not eligible:
-        return 0.0,"INELIGIBLE","eligibilidad=fallida"
+    checks={"title":bool((r.get("title") or "").strip()),"publication_year":bool(year(r)),
+            "access_url":bool((r.get("access_url") or "").strip()),"verified_access":access_verified(r),
+            "identified_responsibility":identified_responsibility(r),
+            "freshness":d is not None and 0<=d<=int(cfg["eligibility"]["max_age_days"])}
+    failed=[k for k,v in checks.items() if not v]
+    if failed:
+        return 0.0,"INELIGIBLE","eligibilidad=fallida;requisitos="+",".join(failed)+";freshness="+freshness_basis
     text=norm(" ".join([r.get("title",""),r.get("summary",""),r.get("notes",""),r.get("venue",""),r.get("source_name","")]))
     p,areas=pertinence_component(r,cfg)
     v=editorial_value(r,cfg,text);a=recency_from_days(d);o=access_value(r,cfg)

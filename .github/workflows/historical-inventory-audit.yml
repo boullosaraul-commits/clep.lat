@@ -1,0 +1,28 @@
+name: Historical inventory audit
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  inventory:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Reconstruct live historical inventory (read only)
+        env:
+          CLEP_FB_TOKEN: ${{ secrets.CLEP_FB_TOKEN }}
+          CLEP_FB_PAGE_ID: ${{ secrets.CLEP_FB_PAGE_ID }}
+          META_GRAPH_VERSION: "v26.0"
+        run: python recovery/historical_worker.py --audit-only
+      - uses: actions/upload-artifact@v4
+        with:
+          name: historical-inventory-audit
+          path: historical_inventory_audit.json
+          retention-days: 14
