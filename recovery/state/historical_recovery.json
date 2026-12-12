@@ -302,7 +302,7 @@
     "110527044555541_1455414676756758": {
       "status": "SIN_IDENTIFICAR",
       "title": "🌆 Club de lectura: Ciudades inteligentes y escalamiento",
-      "last_checked": "2026-12-11T06:07:20.546340+00:00"
+      "last_checked": "2026-12-12T04:15:56.673249+00:00"
     },
     "110527044555541_1455407706757455": {
       "status": "SIN_IDENTIFICAR",
@@ -312,12 +312,12 @@
     "110527044555541_1456550676643158": {
       "status": "SIN_IDENTIFICAR",
       "title": "📺 ¡PONENCIA DISPONIBLE EN YOUTUBE! | PURIQ",
-      "last_checked": "2026-12-11T06:06:16.173166+00:00"
+      "last_checked": "2026-12-12T04:14:51.706919+00:00"
     },
     "110527044555541_1456550573309835": {
       "status": "SIN_IDENTIFICAR",
       "title": "📺 ¡YA DISPONIBLE EN YOUTUBE!",
-      "last_checked": "2026-12-11T06:06:31.634014+00:00"
+      "last_checked": "2026-12-12T04:15:07.865362+00:00"
     },
     "110527044555541_1456549923309900": {
       "status": "OBRA_VERIFICADA",
@@ -336,35 +336,40 @@
         "rescued_by_main": false
       },
       "edition_status": "POR_VERIFICAR",
-      "last_checked": "2026-12-11T06:06:47.208422+00:00"
+      "last_checked": "2026-12-12T04:15:24.207516+00:00"
     },
     "110527044555541_1455434596754766": {
       "status": "SIN_IDENTIFICAR",
       "title": "🤖📚 Economía del Comportamiento aplicada a la Inteligencia Artificial",
-      "last_checked": "2026-12-11T06:07:02.830874+00:00"
+      "last_checked": "2026-12-12T04:15:40.639828+00:00"
     },
     "110527044555541_1457590293205863": {
       "status": "SIN_IDENTIFICAR",
       "title": "🏅📚 ¡Participa en la segunda edición del Premio Ifigenia Martínez 2026!",
-      "last_checked": "2026-12-11T06:05:00.009413+00:00"
+      "last_checked": "2026-12-12T04:13:45.392220+00:00"
     },
     "110527044555541_1457348416563384": {
       "status": "SIN_IDENTIFICAR",
       "title": "Recomendaciones CLEP · Una economía del rebusque: género, tiempo y recursos de temporeras en Ñuble",
-      "last_checked": "2026-12-11T06:05:23.257991+00:00"
+      "last_checked": "2026-12-12T04:14:01.811061+00:00"
     },
     "110527044555541_1457350639896495": {
       "status": "SIN_IDENTIFICAR",
       "title": "El contenido no está disponible en este momento",
-      "last_checked": "2026-12-11T06:05:39.290104+00:00"
+      "last_checked": "2026-12-12T04:14:19.084675+00:00"
     },
     "110527044555541_1457349496563276": {
       "status": "SIN_IDENTIFICAR",
       "title": "'The Handbook of Large-Size Economies Development' is the first work to systematically study the development of large-size economies.",
-      "last_checked": "2026-12-11T06:05:55.157028+00:00"
+      "last_checked": "2026-12-12T04:14:35.472105+00:00"
+    },
+    "110527044555541_1458729353091957": {
+      "status": "SIN_IDENTIFICAR",
+      "title": "¿Cómo explica Keynes la relación entre el dinero, la banca, la inversión y la actividad económica?",
+      "last_checked": "2026-12-12T04:13:28.861472+00:00"
     }
   },
-  "last_run": "2026-12-11T06:07:36.371470+00:00",
+  "last_run": "2026-12-12T04:15:56.673316+00:00",
   "last_run_status": "OK",
   "last_run_error": "",
   "last_run_searched": 10,
