@@ -1,0 +1,41 @@
+{
+  "id": "ifigenia-1989",
+  "version": 2,
+  "obra": "obra-ifigenia-crisis",
+  "edicion": "isbn-9683608256",
+  "serie": "Recomendaciones CLEP",
+  "via": "manual",
+  "canales": [
+    "facebook"
+  ],
+  "estado": "Aprobada",
+  "evidencia": [
+    {
+      "url": "https://ru.iiec.unam.mx/2418/1/AlgunosEfectosDeLaCrisis.pdf",
+      "sha256": "f92e3ec942875c15c75fed9410ca4fae9696bad80fd5b0bc322bef268a07dd7c",
+      "localizador": "IV, punto 8 c, p. 98 impresa, p. 97 PDF",
+      "verificado": "2026-12-10"
+    }
+  ],
+  "archivos": {
+    "summary_es.txt": "e447a2f70cc641d30bc00da56980989788e139417101c3701a57a32aedcc36da",
+    "editorial_text.txt": "791d52958864456f27410a44f72dce20adb067524c551c80c0781ed79ecb0e4a",
+    "imagen.png": "d1c2ddcee0ea7b9d8585929ca093b984e5dcb7c3fcfea01d44077525fbf4565b",
+    "origen.json": "c7865418746a7cada26a9ea13cfd9d234820fec540bf8cdcb8850073bd28639e"
+  },
+  "bloqueos": [],
+  "intentos": [],
+  "publicaciones": [],
+  "aprobacion": {
+    "actor": "Raúl Alberto Rivera Boullosa",
+    "fecha": "2026-12-10",
+    "derechos": "Composición tipográfica original CLEP con cifras de la p. 98. Autorización del editor para Facebook.",
+    "declaracion": "Apruebo la composición tipográfica mostrada, con las cifras de la p. 98.",
+    "archivos": {
+      "summary_es.txt": "e447a2f70cc641d30bc00da56980989788e139417101c3701a57a32aedcc36da",
+      "editorial_text.txt": "791d52958864456f27410a44f72dce20adb067524c551c80c0781ed79ecb0e4a",
+      "imagen.png": "d1c2ddcee0ea7b9d8585929ca093b984e5dcb7c3fcfea01d44077525fbf4565b",
+      "origen.json": "c7865418746a7cada26a9ea13cfd9d234820fec540bf8cdcb8850073bd28639e"
+    }
+  }
+}

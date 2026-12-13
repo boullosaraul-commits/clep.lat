@@ -1,0 +1,17 @@
+decision,id,titulo,fuente,acceso,puntaje,evidencia
+,CAND-F55D905255C3C506,,nep-hpe,,,
+,CAND-E80263000A96CF65,,nep-mon,,,
+,CAND-F982AEAF2BAC4180,,nep-mac,,,
+,CAND-82546AFA002D9AE2,,nep-mon,,,
+INELIGIBLE,CAND-1C9FF6E093887157,Trazabilidad de los procesos de distribución mediante la aplicación de IoT y big data en empresas logísticas en México,dialnet-articles-oai,PUBLIC_ACCESS_VERIFIED,0.0,eligibilidad=fallida
+INELIGIBLE,CAND-4194532BA7C708B1,"SDG 9. Industry, innovation and infrastructure. Progress in Latin America and the Caribbean up to 2026",cepal-oai-publications,PUBLIC_ACCESS_VERIFIED,0.0,eligibilidad=fallida
+INELIGIBLE,CAND-F1016B372EE3F6E1,Dijital İletişimde De-Influencing,doab-economics,SOURCE_OA_UNCHECKED,0.0,eligibilidad=fallida
+INELIGIBLE,CAND-B5555C604C435031,"In bed with the banks? Organised capitalism, institutional bricoleurs, and the role of agency in German financial market reform",nep-hme,,0.0,eligibilidad=fallida
+THEMATIC_REJECTED,CAND-571E6DF3D717F5E6,La cantera molera de Xudran en Abaurrea Alta (Navarra),dialnet-articles-oai,SOURCE_UNCHECKED,0.0,pertinencia_temática=no_aprobada
+THEMATIC_REJECTED,CAND-8E5D1AEC4EB2CF65,Voices of displacement: Testimony based multimodal pedagogies.,doab-economics,SOURCE_OA_UNCHECKED,0.0,pertinencia_temática=no_aprobada
+THEMATIC_REJECTED,CAND-8E0A056576934887,Defects,doab-economics,SOURCE_OA_UNCHECKED,0.0,pertinencia_temática=no_aprobada
+THEMATIC_REJECTED,CAND-B49B0A15D6E93013,Effects of a 4-Week Respiratory Muscle Training Proposal for Semi-Professional Athletes,dialnet-articles-oai,SOURCE_UNCHECKED,0.0,pertinencia_temática=no_aprobada
+THEMATIC_REVIEW,CAND-0DE2FCBF269D85A0,Healers and politics in African history,doab-economics,SOURCE_OA_UNCHECKED,0.0,pertinencia_temática=no_aprobada
+THEMATIC_REVIEW,CAND-CE627068B078C7BF,What Is Surveillance Capitalism?,crossref-academic-novelties,,0.0,pertinencia_temática=no_aprobada
+THEMATIC_REVIEW,CAND-A5038C999EB35A40,Análisis sistémico y modelación estructural de la crisis fiscal regional y nacional en Bolivia: propuesta de resiliencia y diversificación desde la Universidad Evangélica Boliviana — ES: sistémico y modelación estructural de la crisis fiscal regional y nacional en Bolivia: propuesta de resiliencia y diversificación desde la Universidad Evangélica Boliviana,dialnet-articles-oai,PUBLIC_ACCESS_VERIFIED,0.0,pertinencia_temática=no_aprobada
+THEMATIC_REVIEW,CAND-F480C4E93165C3CE,Educational Interventions to Enhance Learning Engagement: The Mediating Role of AI-Acceptance in Chinese Language Teaching for Foreign Students — ES: Intervenciones educativas para mejorar la participación en el aprendizaje: El papel de mediación de la AI-Aceptancia en la enseñanza del idioma chino para los estudiantes extranjeros,dialnet-articles-oai,PUBLIC_ACCESS_VERIFIED,0.0,pertinencia_temática=no_aprobada

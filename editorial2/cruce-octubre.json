@@ -1,0 +1,69 @@
+{
+  "nota": "Reconstrucción por fecha UTC e identificador a partir de la lectura actual. Igualdad de cardinalidad con la extracción de octubre. La identidad fila por fila con el volcado original queda sin probar.",
+  "universo_visible": 2028,
+  "intersecciones": {
+    "maestro_2_oct": {
+      "maestro_2_oct": 1974,
+      "recuperacion": 9,
+      "sin_identificar": 9,
+      "obra_verificada": 0,
+      "cola_publicada": 0,
+      "sin_mensaje": 1048,
+      "sin_mensaje_con_adjunto": 1040
+    },
+    "recuperacion": {
+      "maestro_2_oct": 9,
+      "recuperacion": 60,
+      "sin_identificar": 57,
+      "obra_verificada": 3,
+      "cola_publicada": 24,
+      "sin_mensaje": 5,
+      "sin_mensaje_con_adjunto": 5
+    },
+    "sin_identificar": {
+      "maestro_2_oct": 9,
+      "recuperacion": 57,
+      "sin_identificar": 57,
+      "obra_verificada": 0,
+      "cola_publicada": 24,
+      "sin_mensaje": 5,
+      "sin_mensaje_con_adjunto": 5
+    },
+    "obra_verificada": {
+      "maestro_2_oct": 0,
+      "recuperacion": 3,
+      "sin_identificar": 0,
+      "obra_verificada": 3,
+      "cola_publicada": 0,
+      "sin_mensaje": 0,
+      "sin_mensaje_con_adjunto": 0
+    },
+    "cola_publicada": {
+      "maestro_2_oct": 0,
+      "recuperacion": 24,
+      "sin_identificar": 24,
+      "obra_verificada": 0,
+      "cola_publicada": 24,
+      "sin_mensaje": 0,
+      "sin_mensaje_con_adjunto": 0
+    },
+    "sin_mensaje": {
+      "maestro_2_oct": 1048,
+      "recuperacion": 5,
+      "sin_identificar": 5,
+      "obra_verificada": 0,
+      "cola_publicada": 0,
+      "sin_mensaje": 1048,
+      "sin_mensaje_con_adjunto": 1040
+    },
+    "sin_mensaje_con_adjunto": {
+      "maestro_2_oct": 1040,
+      "recuperacion": 5,
+      "sin_identificar": 5,
+      "obra_verificada": 0,
+      "cola_publicada": 0,
+      "sin_mensaje": 1040,
+      "sin_mensaje_con_adjunto": 1040
+    }
+  }
+}

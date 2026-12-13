@@ -1,0 +1,20 @@
+name: Comprobar expediente CLEP
+on:
+  push:
+    branches: [editorial/reingenieria-2]
+    paths: ['.github/workflows/editorial2-comprobar.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  expediente:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python editorial2/control.py validar
+      - run: python -m unittest discover -s editorial2
+      - name: Consultar identidad de la página en Meta
+        env:
+          CLEP_FB_TOKEN: ${{ secrets.CLEP_FB_TOKEN }}
+          CLEP_FB_PAGE_ID: ${{ secrets.CLEP_FB_PAGE_ID }}
+        run: python scripts/editorial/verificar_meta.py

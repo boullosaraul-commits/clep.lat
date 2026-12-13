@@ -1,0 +1,27 @@
+name: Contrastar inventario con Meta
+on:
+  push:
+    branches: [editorial/reingenieria-2]
+    paths: ['editorial2/cruzar_archivo.py']
+permissions:
+  contents: write
+jobs:
+  conciliar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: editorial/reingenieria-2
+      - name: Consultar IDs y adjuntos
+        env:
+          CLEP_FB_TOKEN: ${{ secrets.CLEP_FB_TOKEN }}
+          CLEP_FB_PAGE_ID: ${{ secrets.CLEP_FB_PAGE_ID }}
+        run: python editorial2/cruzar_archivo.py
+      - name: Conservar cruce de identificadores
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add editorial2/inventario-meta.json
+          git commit -m "archivo: conservar intersecciones con Meta"
+          git pull --rebase origin editorial/reingenieria-2
+          git push

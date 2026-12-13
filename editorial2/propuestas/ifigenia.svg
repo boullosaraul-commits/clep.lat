@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1080" viewBox="0 0 1080 1080">
+<rect width="1080" height="1080" fill="#f8f5eb"/><g fill="#173e36" font-family="DejaVu Sans">
+<text x="74" y="110" font-size="35">RECOMENDACIONES CLEP</text>
+<path d="M74 149H1006" stroke="#173e36" stroke-width="3"/>
+<g font-family="DejaVu Serif" font-size="55"><text x="74" y="274">Algunos efectos de la crisis</text><text x="74" y="348">en la distribución del ingreso</text><text x="74" y="422">en México</text></g>
+<text x="74" y="517" font-size="37">Ifigenia Martínez Hernández</text>
+<text x="74" y="633" font-size="30">Participación en el PIB mexicano</text>
+<g font-size="30"><text x="605" y="705">1982</text><text x="837" y="705">1986</text></g>
+<path d="M74 729H1006" stroke="#829c80" stroke-width="2"/>
+<g font-size="39"><text x="74" y="797">Trabajo</text><text x="600" y="797">35.9 %</text><text x="830" y="797">28.9 %</text>
+<text x="74" y="868">Capital</text><text x="600" y="868">43.1 %</text><text x="830" y="868">54.0 %</text></g>
+<text x="74" y="960" font-size="25">Fuente: Martínez Hernández, UNAM, 1989, p. 98.</text>
+<text x="74" y="1020" font-size="28" font-weight="bold">clep.lat</text></g></svg>

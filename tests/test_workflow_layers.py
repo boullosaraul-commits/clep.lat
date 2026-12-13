@@ -24,6 +24,10 @@ LAYERS = {
     },
     "meta": {
         "meta-smoke-test.yml",
+        "editorial2-comprobar.yml",
+        "editorial2-piloto.yml",
+        "editorial2-fondo.yml",
+        "editorial2-archivo.yml",
         "facebook-publish.yml",
     },
     "mixed": {
