@@ -1,34 +1,34 @@
 {
-  "generated_at": "2026-12-14T02:33:06+00:00",
-  "records": 9960,
-  "academic_records": 8364,
+  "generated_at": "2026-12-15T08:40:40+00:00",
+  "records": 10085,
+  "academic_records": 8383,
   "missing_editorial_score": 0,
   "buckets": {
-    "0_4_9": 8338,
-    "5_6_9": 25,
-    "7_8_9": 1
+    "0_4_9": 8355,
+    "5_6_9": 26,
+    "7_8_9": 2
   },
   "decisions": {
-    "INELIGIBLE": 698,
-    "THEMATIC_REJECTED": 6220,
-    "THEMATIC_REVIEW": 1420,
-    "REVIEW": 25,
-    "PUBLISHABLE": 1
+    "INELIGIBLE": 702,
+    "THEMATIC_REJECTED": 6227,
+    "THEMATIC_REVIEW": 1426,
+    "REVIEW": 26,
+    "PUBLISHABLE": 2
   },
   "by_source": {
     "academic_oai": {
-      "0_4_9": 4916,
-      "5_6_9": 24,
-      "7_8_9": 1
+      "0_4_9": 4914,
+      "5_6_9": 25,
+      "7_8_9": 2
     },
     "crossref_academic": {
-      "0_4_9": 856
+      "0_4_9": 870
     },
     "doab_oai": {
       "0_4_9": 2094
     },
     "nep_report": {
-      "0_4_9": 472,
+      "0_4_9": 477,
       "5_6_9": 1
     }
   },
@@ -37,18 +37,18 @@
       "0_4_9": 2094
     },
     "chapter": {
-      "0_4_9": 560
+      "0_4_9": 564
     },
     "edition_translation": {
       "0_4_9": 88
     },
     "paper": {
-      "0_4_9": 4352,
-      "5_6_9": 25,
-      "7_8_9": 1
+      "0_4_9": 4355,
+      "5_6_9": 26,
+      "7_8_9": 2
     },
     "report": {
-      "0_4_9": 1210
+      "0_4_9": 1220
     },
     "special_issue": {
       "0_4_9": 3
@@ -75,10 +75,10 @@
       "thematic_rescue": 1
     },
     "crossref-academic-novelties": {
-      "discovered": 856,
-      "thematic_rejected": 471,
-      "thematic_review": 261,
-      "thematic_auto": 123,
+      "discovered": 870,
+      "thematic_rejected": 477,
+      "thematic_review": 264,
+      "thematic_auto": 128,
       "access_verified": 3,
       "oa_evidence": 2,
       "thematic_rescue": 1
@@ -87,9 +87,9 @@
       "discovered": 3950,
       "thematic_rejected": 3305,
       "thematic_review": 475,
-      "access_verified": 766,
+      "access_verified": 770,
       "thematic_auto": 170,
-      "publishable": 1
+      "publishable": 2
     },
     "dialnet-theses-oai": {
       "discovered": 17,
@@ -164,10 +164,10 @@
       "thematic_review": 1
     },
     "nep-lma": {
-      "discovered": 56,
-      "thematic_rejected": 26,
-      "thematic_auto": 10,
-      "thematic_review": 20,
+      "discovered": 61,
+      "thematic_rejected": 27,
+      "thematic_auto": 11,
+      "thematic_review": 23,
       "access_verified": 2,
       "oa_evidence": 2
     },
@@ -221,9 +221,9 @@
     }
   },
   "health": {
-    "oa_pending": 7147,
-    "repec_metadata_pending": 1591,
-    "publishable": 1,
+    "oa_pending": 7162,
+    "repec_metadata_pending": 1697,
+    "publishable": 2,
     "pluralist_rescues_total": 9
   },
   "calibration_sample": {
@@ -396,6 +396,19 @@
         "components": "editorial_decision=REVIEW;P=3.0;V=2.0;A=0.5;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=economia-politica-instituciones,internacional-latinoamerica;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
         "relevance_score": "38",
         "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=economia-politica-instituciones,internacional-latinoamerica;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna;economia-politica-instituciones=institutions,instituciones;internacional-latinoamerica=peru,perú",
+        "access_status": "PUBLIC_ACCESS_VERIFIED",
+        "oa_status": "POR_VERIFICAR"
+      },
+      {
+        "candidate_id": "CAND-1C364496C1699568",
+        "title": "La inestabilidad como norma: Por qué las constituciones latinoamericanas no perduran",
+        "source": "dialnet-articles-oai",
+        "type": "paper",
+        "score": "6.0",
+        "decision": "REVIEW",
+        "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=1.0;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=economia-politica-instituciones,internacional-latinoamerica;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
+        "relevance_score": "30",
+        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=economia-politica-instituciones,internacional-latinoamerica;anclas=economic;pluralismo_rescate=no;senales_pluralistas=ninguna;economia-politica-instituciones=institutions;internacional-latinoamerica=latin america,latin american",
         "access_status": "PUBLIC_ACCESS_VERIFIED",
         "oa_status": "POR_VERIFICAR"
       },
@@ -1002,6 +1015,19 @@
         "oa_status": "POR_VERIFICAR"
       },
       {
+        "candidate_id": "CAND-1C364496C1699568",
+        "title": "La inestabilidad como norma: Por qué las constituciones latinoamericanas no perduran",
+        "source": "dialnet-articles-oai",
+        "type": "paper",
+        "score": "6.0",
+        "decision": "REVIEW",
+        "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=1.0;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=economia-politica-instituciones,internacional-latinoamerica;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
+        "relevance_score": "30",
+        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=economia-politica-instituciones,internacional-latinoamerica;anclas=economic;pluralismo_rescate=no;senales_pluralistas=ninguna;economia-politica-instituciones=institutions;internacional-latinoamerica=latin america,latin american",
+        "access_status": "PUBLIC_ACCESS_VERIFIED",
+        "oa_status": "POR_VERIFICAR"
+      },
+      {
         "candidate_id": "CAND-43948BCC486176BE",
         "title": "Optimal monetary and exchange rate frameworks for commodity-exposed economies",
         "source": "nep-mon",
@@ -1247,19 +1273,6 @@
         "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,economia-politica-instituciones;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=américa latina;economia-politica-instituciones=poder",
         "access_status": "PUBLIC_ACCESS_VERIFIED",
         "oa_status": "POR_VERIFICAR"
-      },
-      {
-        "candidate_id": "CAND-F26BFF3EBBDC7D02",
-        "title": "Sandbox regulatorio y fintech en Perú: ¿innovación financiera o barrera invisible?",
-        "source": "dialnet-articles-oai",
-        "type": "paper",
-        "score": "5.5",
-        "decision": "REVIEW",
-        "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=0.5;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=internacional-latinoamerica,finanzas-sector-publico;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
-        "relevance_score": "31",
-        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,finanzas-sector-publico;anclas=finance,financial;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=colombia,peru,perú;finanzas-sector-publico=finance,financial,banking",
-        "access_status": "PUBLIC_ACCESS_VERIFIED",
-        "oa_status": "POR_VERIFICAR"
       }
     ]
   },
@@ -1274,6 +1287,19 @@
       "components": "editorial_decision=PUBLISHABLE;P=3.0;V=1.0;A=1.0;O=0.0;R=1.0;H=1.0;freshness=bounded_stream_detection;areas=economia-politica-instituciones,historia-pensamiento-metodologia,internacional-latinoamerica;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=political economy",
       "relevance_score": "43",
       "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=economia-politica-instituciones,historia-pensamiento-metodologia,internacional-latinoamerica;anclas=economy,political economy;pluralismo_rescate=no;senales_pluralistas=political economy;economia-politica-instituciones=political economy,power;historia-pensamiento-metodologia=political economy;internacional-latinoamerica=latin america",
+      "access_status": "PUBLIC_ACCESS_VERIFIED",
+      "oa_status": "POR_VERIFICAR"
+    },
+    {
+      "candidate_id": "CAND-14BF4E075C4A1B65",
+      "title": "Palabras del director N. 50",
+      "source": "dialnet-articles-oai",
+      "type": "paper",
+      "score": "7.0",
+      "decision": "PUBLISHABLE",
+      "components": "editorial_decision=PUBLISHABLE;P=3.0;V=1.0;A=1.0;O=0.0;R=1.0;H=1.0;freshness=bounded_stream_detection;areas=economia-politica-instituciones,historia-pensamiento-metodologia,internacional-latinoamerica;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=political economy",
+      "relevance_score": "43",
+      "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=economia-politica-instituciones,historia-pensamiento-metodologia,internacional-latinoamerica;anclas=economics,economy,political economy;pluralismo_rescate=no;senales_pluralistas=political economy;economia-politica-instituciones=political economy;historia-pensamiento-metodologia=political economy;internacional-latinoamerica=latin american",
       "access_status": "PUBLIC_ACCESS_VERIFIED",
       "oa_status": "POR_VERIFICAR"
     },
@@ -1356,6 +1382,19 @@
       "oa_status": "VERIFICADO_FUENTE"
     },
     {
+      "candidate_id": "CAND-1C364496C1699568",
+      "title": "La inestabilidad como norma: Por qué las constituciones latinoamericanas no perduran",
+      "source": "dialnet-articles-oai",
+      "type": "paper",
+      "score": "6.0",
+      "decision": "REVIEW",
+      "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=1.0;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=economia-politica-instituciones,internacional-latinoamerica;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
+      "relevance_score": "30",
+      "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=economia-politica-instituciones,internacional-latinoamerica;anclas=economic;pluralismo_rescate=no;senales_pluralistas=ninguna;economia-politica-instituciones=institutions;internacional-latinoamerica=latin america,latin american",
+      "access_status": "PUBLIC_ACCESS_VERIFIED",
+      "oa_status": "POR_VERIFICAR"
+    },
+    {
       "candidate_id": "CAND-2005ED3FBEC65041",
       "title": "Empoderamiento y brecha de género en una localidad agrícola en la Huasteca Veracruzana, México",
       "source": "dialnet-articles-oai",
@@ -1391,32 +1430,6 @@
       "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=0.5;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=macroeconomia-dinero,internacional-latinoamerica,trabajo-distribucion-bienestar;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
       "relevance_score": "43",
       "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=macroeconomia-dinero,internacional-latinoamerica,trabajo-distribucion-bienestar;anclas=economic,macroeconomic;pluralismo_rescate=no;senales_pluralistas=ninguna;macroeconomia-dinero=macroeconomic;internacional-latinoamerica=colombia;trabajo-distribucion-bienestar=unemployment",
-      "access_status": "PUBLIC_ACCESS_VERIFIED",
-      "oa_status": "POR_VERIFICAR"
-    },
-    {
-      "candidate_id": "CAND-34760F75010FC4C4",
-      "title": "US media hegemony: the creation and normalization of latin american stereotypes — ES: Hegemonía de los medios estadounidenses: la creación y normalización de estereotipos latinos americanos",
-      "source": "dialnet-articles-oai",
-      "type": "paper",
-      "score": "5.5",
-      "decision": "REVIEW",
-      "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=0.5;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=internacional-latinoamerica,economia-politica-instituciones;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
-      "relevance_score": "34",
-      "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,economia-politica-instituciones;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=latin american;economia-politica-instituciones=power",
-      "access_status": "PUBLIC_ACCESS_VERIFIED",
-      "oa_status": "POR_VERIFICAR"
-    },
-    {
-      "candidate_id": "CAND-86FBFF14F6B15806",
-      "title": "Madurez digital en empresas de base tecnológica en Sinaloa, México: un análisis sectorial",
-      "source": "dialnet-articles-oai",
-      "type": "paper",
-      "score": "5.5",
-      "decision": "REVIEW",
-      "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=0.5;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=internacional-latinoamerica,trabajo-distribucion-bienestar;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
-      "relevance_score": "32",
-      "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,trabajo-distribucion-bienestar;anclas=economy;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=méxico;trabajo-distribucion-bienestar=labor,employment",
       "access_status": "PUBLIC_ACCESS_VERIFIED",
       "oa_status": "POR_VERIFICAR"
     }
