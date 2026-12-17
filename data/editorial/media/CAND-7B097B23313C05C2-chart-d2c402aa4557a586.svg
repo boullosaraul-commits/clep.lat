@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1500" viewBox="0 0 1200 1500">
+<rect width="1200" height="1500" fill="#f5f2e9"/>
+<rect width="1200" height="24" fill="#075e62"/>
+<style>
+.k{font-family:Arial,Helvetica,sans-serif;font-size:34px;font-weight:700;letter-spacing:2px;fill:#111}
+.t{font-family:Georgia,'Times New Roman',serif;font-size:60px;font-weight:700;fill:#111}
+.s{font-family:Arial,Helvetica,sans-serif;font-size:31px;fill:#444}
+.axis{font-family:Arial,Helvetica,sans-serif;font-size:34px;fill:#444}
+.latest{font-family:Arial,Helvetica,sans-serif;font-size:38px;font-weight:700;fill:#111}
+.brand{font-family:Arial,Helvetica,sans-serif;font-size:32px;font-weight:700;fill:#111}
+</style>
+<text x="100" y="145" class="k">Recomendaciones CLEP</text>
+<text x="100" y="240" class="t">GDP growth (annual %)</text>
+<text x="100" y="305" class="s">Mexico· %</text>
+<line x1="190" y1="1125.0" x2="1080" y2="1125.0" stroke="#ccc" stroke-width="1"/><text x="168" y="1135.0" text-anchor="end" class="axis">-10.08</text><line x1="190" y1="946.2" x2="1080" y2="946.2" stroke="#ccc" stroke-width="1"/><text x="168" y="956.2" text-anchor="end" class="axis">-5.62</text><line x1="190" y1="767.5" x2="1080" y2="767.5" stroke="#ccc" stroke-width="1"/><text x="168" y="777.5" text-anchor="end" class="axis">-1.15</text><line x1="190" y1="588.8" x2="1080" y2="588.8" stroke="#ccc" stroke-width="1"/><text x="168" y="598.8" text-anchor="end" class="axis">3.31</text><line x1="190" y1="410.0" x2="1080" y2="410.0" stroke="#ccc" stroke-width="1"/><text x="168" y="420.0" text-anchor="end" class="axis">7.78</text>
+<path d="M 190.0 642.4 L 317.1 737.1 L 444.3 1055.8 L 571.4 479.2 L 698.6 572.8 L 825.7 596.3 L 952.9 662.9 L 1080.0 701.4" fill="none" stroke="#075e62" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="190.0" cy="642.4" r="7" fill="#111"/><circle cx="317.1" cy="737.1" r="7" fill="#111"/><circle cx="444.3" cy="1055.8" r="7" fill="#111"/><circle cx="571.4" cy="479.2" r="7" fill="#111"/><circle cx="698.6" cy="572.8" r="7" fill="#111"/><circle cx="825.7" cy="596.3" r="7" fill="#111"/><circle cx="952.9" cy="662.9" r="7" fill="#111"/><circle cx="1080.0" cy="701.4" r="7" fill="#111"/>
+<text x="190.0" y="1225" text-anchor="middle" class="axis">2018</text><text x="698.6" y="1225" text-anchor="middle" class="axis">2022</text><text x="1080.0" y="1225" text-anchor="middle" class="axis">2025</text>
+<text x="100" y="1310" class="latest">Último periodo: 2025 · 0.497028 %</text>
+<text x="100" y="1380" class="s">Fuente: World Bank — World Development Indicators · consulta 2026-12-17</text>
+<text x="100" y="1450" class="brand">CLEP · Economía pluralista</text>
+</svg>
