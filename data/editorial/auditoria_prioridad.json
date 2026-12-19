@@ -1,54 +1,54 @@
 {
-  "generated_at": "2026-12-18T16:48:58+00:00",
-  "records": 10722,
-  "academic_records": 9020,
+  "generated_at": "2026-12-19T15:56:00+00:00",
+  "records": 10908,
+  "academic_records": 9215,
   "missing_editorial_score": 0,
   "buckets": {
-    "0_4_9": 9001,
-    "5_6_9": 15,
+    "0_4_9": 9197,
+    "5_6_9": 14,
     "7_8_9": 4
   },
   "decisions": {
-    "INELIGIBLE": 772,
-    "THEMATIC_REJECTED": 6691,
-    "THEMATIC_REVIEW": 1538,
-    "REVIEW": 15,
+    "INELIGIBLE": 794,
+    "THEMATIC_REJECTED": 6829,
+    "THEMATIC_REVIEW": 1574,
+    "REVIEW": 14,
     "PUBLISHABLE": 4
   },
   "by_source": {
     "academic_oai": {
-      "0_4_9": 5236,
-      "5_6_9": 14,
+      "0_4_9": 5342,
+      "5_6_9": 13,
       "7_8_9": 4
     },
     "crossref_academic": {
-      "0_4_9": 915
+      "0_4_9": 921
     },
     "doab_oai": {
-      "0_4_9": 2337
+      "0_4_9": 2412
     },
     "nep_report": {
-      "0_4_9": 513,
+      "0_4_9": 522,
       "5_6_9": 1
     }
   },
   "by_type": {
     "book": {
-      "0_4_9": 2337
+      "0_4_9": 2412
     },
     "chapter": {
-      "0_4_9": 583
+      "0_4_9": 587
     },
     "edition_translation": {
-      "0_4_9": 91
+      "0_4_9": 96
     },
     "paper": {
-      "0_4_9": 4697,
-      "5_6_9": 15,
+      "0_4_9": 4802,
+      "5_6_9": 14,
       "7_8_9": 4
     },
     "report": {
-      "0_4_9": 1258
+      "0_4_9": 1265
     },
     "special_issue": {
       "0_4_9": 4
@@ -59,11 +59,11 @@
   },
   "source_funnel": {
     "cepal-oai-publications": {
-      "discovered": 681,
+      "discovered": 686,
       "thematic_rejected": 250,
-      "thematic_review": 276,
+      "thematic_review": 279,
       "access_verified": 185,
-      "thematic_auto": 155
+      "thematic_auto": 157
     },
     "clacso-repository-oai": {
       "discovered": 306,
@@ -75,20 +75,20 @@
       "thematic_rescue": 1
     },
     "crossref-academic-novelties": {
-      "discovered": 915,
-      "thematic_rejected": 497,
-      "thematic_review": 279,
-      "thematic_auto": 138,
+      "discovered": 921,
+      "thematic_rejected": 499,
+      "thematic_review": 282,
+      "thematic_auto": 139,
       "access_verified": 4,
       "oa_evidence": 3,
       "thematic_rescue": 1
     },
     "dialnet-articles-oai": {
-      "discovered": 4250,
-      "thematic_rejected": 3553,
-      "thematic_review": 514,
+      "discovered": 4350,
+      "thematic_rejected": 3632,
+      "thematic_review": 530,
       "access_verified": 797,
-      "thematic_auto": 183,
+      "thematic_auto": 188,
       "publishable": 4
     },
     "dialnet-theses-oai": {
@@ -99,12 +99,12 @@
       "thematic_auto": 1
     },
     "doab-economics": {
-      "discovered": 2337,
-      "thematic_rejected": 1977,
-      "oa_evidence": 2337,
+      "discovered": 2412,
+      "thematic_rejected": 2031,
+      "oa_evidence": 2412,
       "access_verified": 30,
-      "thematic_auto": 120,
-      "thematic_review": 236,
+      "thematic_auto": 130,
+      "thematic_review": 247,
       "thematic_rescue": 4
     },
     "nep-dev": {
@@ -164,10 +164,10 @@
       "thematic_review": 1
     },
     "nep-lma": {
-      "discovered": 92,
-      "thematic_rejected": 37,
-      "thematic_auto": 16,
-      "thematic_review": 39,
+      "discovered": 101,
+      "thematic_rejected": 40,
+      "thematic_auto": 19,
+      "thematic_review": 42,
       "access_verified": 2,
       "oa_evidence": 2
     },
@@ -221,8 +221,8 @@
     }
   },
   "health": {
-    "oa_pending": 7770,
-    "repec_metadata_pending": 1695,
+    "oa_pending": 7965,
+    "repec_metadata_pending": 1686,
     "publishable": 4,
     "pluralist_rescues_total": 9
   },
@@ -435,19 +435,6 @@
         "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=1.0;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=economia-politica-instituciones,trabajo-distribucion-bienestar,finanzas-sector-publico;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
         "relevance_score": "42",
         "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=economia-politica-instituciones,trabajo-distribucion-bienestar,finanzas-sector-publico;anclas=financial,inequality;pluralismo_rescate=no;senales_pluralistas=ninguna;economia-politica-instituciones=power;trabajo-distribucion-bienestar=inequality;finanzas-sector-publico=financial",
-        "access_status": "PUBLIC_ACCESS_VERIFIED",
-        "oa_status": "POR_VERIFICAR"
-      },
-      {
-        "candidate_id": "CAND-291713EEF4CE09ED",
-        "title": "Pobreza, estigma y dolor socioemocional: acciones municipales relacionadas con la escolarización de niños en situación de marginalidad en Londrina, Brasil",
-        "source": "dialnet-articles-oai",
-        "type": "paper",
-        "score": "5.5",
-        "decision": "REVIEW",
-        "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=0.5;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=internacional-latinoamerica,trabajo-distribucion-bienestar;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
-        "relevance_score": "36",
-        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,trabajo-distribucion-bienestar;anclas=inequality;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=brazil,brasil;trabajo-distribucion-bienestar=inequality,poverty,welfare,pobreza",
         "access_status": "PUBLIC_ACCESS_VERIFIED",
         "oa_status": "POR_VERIFICAR"
       },
@@ -950,19 +937,6 @@
         "oa_status": "POR_VERIFICAR"
       },
       {
-        "candidate_id": "CAND-291713EEF4CE09ED",
-        "title": "Pobreza, estigma y dolor socioemocional: acciones municipales relacionadas con la escolarización de niños en situación de marginalidad en Londrina, Brasil",
-        "source": "dialnet-articles-oai",
-        "type": "paper",
-        "score": "5.5",
-        "decision": "REVIEW",
-        "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=0.5;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=internacional-latinoamerica,trabajo-distribucion-bienestar;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
-        "relevance_score": "36",
-        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,trabajo-distribucion-bienestar;anclas=inequality;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=brazil,brasil;trabajo-distribucion-bienestar=inequality,poverty,welfare,pobreza",
-        "access_status": "PUBLIC_ACCESS_VERIFIED",
-        "oa_status": "POR_VERIFICAR"
-      },
-      {
         "candidate_id": "CAND-3B5F3044F9D771DD",
         "title": "Investigación científica y tecnológica en el campo de las TIC: ¿conocimientos técnicos, contextuales o transversales?",
         "source": "dialnet-articles-oai",
@@ -1187,19 +1161,6 @@
       "oa_status": "POR_VERIFICAR"
     },
     {
-      "candidate_id": "CAND-291713EEF4CE09ED",
-      "title": "Pobreza, estigma y dolor socioemocional: acciones municipales relacionadas con la escolarización de niños en situación de marginalidad en Londrina, Brasil",
-      "source": "dialnet-articles-oai",
-      "type": "paper",
-      "score": "5.5",
-      "decision": "REVIEW",
-      "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=0.5;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=internacional-latinoamerica,trabajo-distribucion-bienestar;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
-      "relevance_score": "36",
-      "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,trabajo-distribucion-bienestar;anclas=inequality;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=brazil,brasil;trabajo-distribucion-bienestar=inequality,poverty,welfare,pobreza",
-      "access_status": "PUBLIC_ACCESS_VERIFIED",
-      "oa_status": "POR_VERIFICAR"
-    },
-    {
       "candidate_id": "CAND-5F33291239DC364D",
       "title": "De \"átomos para la paz\" a los reactores de potencia: tecnología y política nuclear en la Argentina (1955-1976)",
       "source": "dialnet-articles-oai",
@@ -1209,6 +1170,19 @@
       "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=0.5;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=internacional-latinoamerica,economia-politica-instituciones;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
       "relevance_score": "31",
       "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,economia-politica-instituciones;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=mexico,argentina,brazil;economia-politica-instituciones=power",
+      "access_status": "PUBLIC_ACCESS_VERIFIED",
+      "oa_status": "POR_VERIFICAR"
+    },
+    {
+      "candidate_id": "CAND-3B5F3044F9D771DD",
+      "title": "Investigación científica y tecnológica en el campo de las TIC: ¿conocimientos técnicos, contextuales o transversales?",
+      "source": "dialnet-articles-oai",
+      "type": "paper",
+      "score": "5.5",
+      "decision": "REVIEW",
+      "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=0.5;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=desarrollo-estructura,internacional-latinoamerica,trabajo-distribucion-bienestar;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
+      "relevance_score": "39",
+      "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=desarrollo-estructura,internacional-latinoamerica,trabajo-distribucion-bienestar;anclas=económico,desarrollo económico,trabajo;pluralismo_rescate=no;senales_pluralistas=ninguna;desarrollo-estructura=desarrollo económico;internacional-latinoamerica=argentina;trabajo-distribucion-bienestar=trabajo",
       "access_status": "PUBLIC_ACCESS_VERIFIED",
       "oa_status": "POR_VERIFICAR"
     }
