@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-19T15:56:00+00:00",
-  "records": 10908,
-  "academic_records": 9215,
+  "generated_at": "2026-12-20T16:10:07+00:00",
+  "records": 10913,
+  "academic_records": 9221,
   "missing_editorial_score": 0,
   "buckets": {
-    "0_4_9": 9197,
-    "5_6_9": 14,
-    "7_8_9": 4
+    "0_4_9": 9203,
+    "5_6_9": 16,
+    "7_8_9": 2
   },
   "decisions": {
-    "INELIGIBLE": 794,
-    "THEMATIC_REJECTED": 6829,
-    "THEMATIC_REVIEW": 1574,
-    "REVIEW": 14,
-    "PUBLISHABLE": 4
+    "INELIGIBLE": 795,
+    "THEMATIC_REJECTED": 6830,
+    "THEMATIC_REVIEW": 1578,
+    "REVIEW": 16,
+    "PUBLISHABLE": 2
   },
   "by_source": {
     "academic_oai": {
       "0_4_9": 5342,
-      "5_6_9": 13,
-      "7_8_9": 4
+      "5_6_9": 15,
+      "7_8_9": 2
     },
     "crossref_academic": {
       "0_4_9": 921
@@ -28,7 +28,7 @@
       "0_4_9": 2412
     },
     "nep_report": {
-      "0_4_9": 522,
+      "0_4_9": 528,
       "5_6_9": 1
     }
   },
@@ -43,9 +43,9 @@
       "0_4_9": 96
     },
     "paper": {
-      "0_4_9": 4802,
-      "5_6_9": 14,
-      "7_8_9": 4
+      "0_4_9": 4808,
+      "5_6_9": 16,
+      "7_8_9": 2
     },
     "report": {
       "0_4_9": 1265
@@ -89,7 +89,7 @@
       "thematic_review": 530,
       "access_verified": 797,
       "thematic_auto": 188,
-      "publishable": 4
+      "publishable": 2
     },
     "dialnet-theses-oai": {
       "discovered": 17,
@@ -124,12 +124,12 @@
       "thematic_review": 7
     },
     "nep-his": {
-      "discovered": 54,
-      "thematic_auto": 13,
-      "thematic_rejected": 27,
+      "discovered": 60,
+      "thematic_auto": 14,
+      "thematic_rejected": 28,
       "access_verified": 14,
       "oa_evidence": 14,
-      "thematic_review": 14
+      "thematic_review": 18
     },
     "nep-hme": {
       "discovered": 12,
@@ -221,9 +221,9 @@
     }
   },
   "health": {
-    "oa_pending": 7965,
-    "repec_metadata_pending": 1686,
-    "publishable": 4,
+    "oa_pending": 7971,
+    "repec_metadata_pending": 1685,
+    "publishable": 2,
     "pluralist_rescues_total": 9
   },
   "calibration_sample": {
@@ -846,6 +846,32 @@
     ],
     "borderline": [
       {
+        "candidate_id": "CAND-14BF4E075C4A1B65",
+        "title": "Palabras del director N. 50",
+        "source": "dialnet-articles-oai",
+        "type": "paper",
+        "score": "6.5",
+        "decision": "REVIEW",
+        "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=0.5;O=0.0;R=1.0;H=1.0;freshness=bounded_stream_detection;areas=economia-politica-instituciones,historia-pensamiento-metodologia,internacional-latinoamerica;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=political economy",
+        "relevance_score": "43",
+        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=economia-politica-instituciones,historia-pensamiento-metodologia,internacional-latinoamerica;anclas=economics,economy,political economy;pluralismo_rescate=no;senales_pluralistas=political economy;economia-politica-instituciones=political economy;historia-pensamiento-metodologia=political economy;internacional-latinoamerica=latin american",
+        "access_status": "PUBLIC_ACCESS_VERIFIED",
+        "oa_status": "POR_VERIFICAR"
+      },
+      {
+        "candidate_id": "CAND-F983A9C61B4BC469",
+        "title": "Presentación N. 49: N. 49",
+        "source": "dialnet-articles-oai",
+        "type": "paper",
+        "score": "6.5",
+        "decision": "REVIEW",
+        "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=0.5;O=0.0;R=1.0;H=1.0;freshness=bounded_stream_detection;areas=economia-politica-instituciones,historia-pensamiento-metodologia,internacional-latinoamerica;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=political economy",
+        "relevance_score": "43",
+        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=economia-politica-instituciones,historia-pensamiento-metodologia,internacional-latinoamerica;anclas=economy,political economy;pluralismo_rescate=no;senales_pluralistas=political economy;economia-politica-instituciones=political economy,power;historia-pensamiento-metodologia=political economy;internacional-latinoamerica=latin america",
+        "access_status": "PUBLIC_ACCESS_VERIFIED",
+        "oa_status": "POR_VERIFICAR"
+      },
+      {
         "candidate_id": "CAND-1C364496C1699568",
         "title": "La inestabilidad como norma: Por qué las constituciones latinoamericanas no perduran",
         "source": "dialnet-articles-oai",
@@ -1031,32 +1057,6 @@
   },
   "top_candidates": [
     {
-      "candidate_id": "CAND-F983A9C61B4BC469",
-      "title": "Presentación N. 49: N. 49",
-      "source": "dialnet-articles-oai",
-      "type": "paper",
-      "score": "7.0",
-      "decision": "PUBLISHABLE",
-      "components": "editorial_decision=PUBLISHABLE;P=3.0;V=1.0;A=1.0;O=0.0;R=1.0;H=1.0;freshness=bounded_stream_detection;areas=economia-politica-instituciones,historia-pensamiento-metodologia,internacional-latinoamerica;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=political economy",
-      "relevance_score": "43",
-      "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=economia-politica-instituciones,historia-pensamiento-metodologia,internacional-latinoamerica;anclas=economy,political economy;pluralismo_rescate=no;senales_pluralistas=political economy;economia-politica-instituciones=political economy,power;historia-pensamiento-metodologia=political economy;internacional-latinoamerica=latin america",
-      "access_status": "PUBLIC_ACCESS_VERIFIED",
-      "oa_status": "POR_VERIFICAR"
-    },
-    {
-      "candidate_id": "CAND-14BF4E075C4A1B65",
-      "title": "Palabras del director N. 50",
-      "source": "dialnet-articles-oai",
-      "type": "paper",
-      "score": "7.0",
-      "decision": "PUBLISHABLE",
-      "components": "editorial_decision=PUBLISHABLE;P=3.0;V=1.0;A=1.0;O=0.0;R=1.0;H=1.0;freshness=bounded_stream_detection;areas=economia-politica-instituciones,historia-pensamiento-metodologia,internacional-latinoamerica;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=political economy",
-      "relevance_score": "43",
-      "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=economia-politica-instituciones,historia-pensamiento-metodologia,internacional-latinoamerica;anclas=economics,economy,political economy;pluralismo_rescate=no;senales_pluralistas=political economy;economia-politica-instituciones=political economy;historia-pensamiento-metodologia=political economy;internacional-latinoamerica=latin american",
-      "access_status": "PUBLIC_ACCESS_VERIFIED",
-      "oa_status": "POR_VERIFICAR"
-    },
-    {
       "candidate_id": "CAND-A35F3F1B49A86C83",
       "title": "Correlation between appendicular skeletal muscle mass and quality of life and psychological well-being in non-institutionalized older adults in Chile — ES: Correlación entre la masa muscular esquelética y la calidad de vida y el bienestar psicológico en adultos mayores no institucionalizados en Chile",
       "source": "dialnet-articles-oai",
@@ -1079,6 +1079,32 @@
       "components": "editorial_decision=PUBLISHABLE;P=3.0;V=2.0;A=1.0;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=internacional-latinoamerica,desarrollo-estructura;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
       "relevance_score": "33",
       "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,desarrollo-estructura;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=argentina;desarrollo-estructura=structural transformation",
+      "access_status": "PUBLIC_ACCESS_VERIFIED",
+      "oa_status": "POR_VERIFICAR"
+    },
+    {
+      "candidate_id": "CAND-F983A9C61B4BC469",
+      "title": "Presentación N. 49: N. 49",
+      "source": "dialnet-articles-oai",
+      "type": "paper",
+      "score": "6.5",
+      "decision": "REVIEW",
+      "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=0.5;O=0.0;R=1.0;H=1.0;freshness=bounded_stream_detection;areas=economia-politica-instituciones,historia-pensamiento-metodologia,internacional-latinoamerica;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=political economy",
+      "relevance_score": "43",
+      "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=economia-politica-instituciones,historia-pensamiento-metodologia,internacional-latinoamerica;anclas=economy,political economy;pluralismo_rescate=no;senales_pluralistas=political economy;economia-politica-instituciones=political economy,power;historia-pensamiento-metodologia=political economy;internacional-latinoamerica=latin america",
+      "access_status": "PUBLIC_ACCESS_VERIFIED",
+      "oa_status": "POR_VERIFICAR"
+    },
+    {
+      "candidate_id": "CAND-14BF4E075C4A1B65",
+      "title": "Palabras del director N. 50",
+      "source": "dialnet-articles-oai",
+      "type": "paper",
+      "score": "6.5",
+      "decision": "REVIEW",
+      "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=0.5;O=0.0;R=1.0;H=1.0;freshness=bounded_stream_detection;areas=economia-politica-instituciones,historia-pensamiento-metodologia,internacional-latinoamerica;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=political economy",
+      "relevance_score": "43",
+      "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=economia-politica-instituciones,historia-pensamiento-metodologia,internacional-latinoamerica;anclas=economics,economy,political economy;pluralismo_rescate=no;senales_pluralistas=political economy;economia-politica-instituciones=political economy;historia-pensamiento-metodologia=political economy;internacional-latinoamerica=latin american",
       "access_status": "PUBLIC_ACCESS_VERIFIED",
       "oa_status": "POR_VERIFICAR"
     },
