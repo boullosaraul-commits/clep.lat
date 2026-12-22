@@ -1,54 +1,54 @@
 {
-  "generated_at": "2026-12-21T20:16:26+00:00",
-  "records": 11064,
-  "academic_records": 9267,
+  "generated_at": "2026-12-22T18:03:46+00:00",
+  "records": 11262,
+  "academic_records": 9404,
   "missing_editorial_score": 0,
   "buckets": {
-    "0_4_9": 9253,
-    "5_6_9": 12,
+    "0_4_9": 9387,
+    "5_6_9": 15,
     "7_8_9": 2
   },
   "decisions": {
-    "INELIGIBLE": 812,
-    "THEMATIC_REJECTED": 6857,
-    "THEMATIC_REVIEW": 1584,
-    "REVIEW": 12,
+    "INELIGIBLE": 816,
+    "THEMATIC_REJECTED": 6963,
+    "THEMATIC_REVIEW": 1608,
+    "REVIEW": 15,
     "PUBLISHABLE": 2
   },
   "by_source": {
     "academic_oai": {
-      "0_4_9": 5346,
-      "5_6_9": 11,
+      "0_4_9": 5451,
+      "5_6_9": 14,
       "7_8_9": 2
     },
     "crossref_academic": {
-      "0_4_9": 946
+      "0_4_9": 968
     },
     "doab_oai": {
-      "0_4_9": 2424
+      "0_4_9": 2426
     },
     "nep_report": {
-      "0_4_9": 537,
+      "0_4_9": 542,
       "5_6_9": 1
     }
   },
   "by_type": {
     "book": {
-      "0_4_9": 2424
+      "0_4_9": 2426
     },
     "chapter": {
-      "0_4_9": 605
+      "0_4_9": 624
     },
     "edition_translation": {
       "0_4_9": 96
     },
     "paper": {
-      "0_4_9": 4821,
-      "5_6_9": 12,
+      "0_4_9": 4923,
+      "5_6_9": 15,
       "7_8_9": 2
     },
     "report": {
-      "0_4_9": 1272
+      "0_4_9": 1283
     },
     "special_issue": {
       "0_4_9": 4
@@ -59,11 +59,11 @@
   },
   "source_funnel": {
     "cepal-oai-publications": {
-      "discovered": 686,
-      "thematic_rejected": 250,
-      "thematic_review": 279,
+      "discovered": 694,
+      "thematic_rejected": 252,
+      "thematic_review": 282,
       "access_verified": 185,
-      "thematic_auto": 157
+      "thematic_auto": 160
     },
     "clacso-repository-oai": {
       "discovered": 306,
@@ -75,20 +75,20 @@
       "thematic_rescue": 1
     },
     "crossref-academic-novelties": {
-      "discovered": 946,
-      "thematic_rejected": 511,
-      "thematic_review": 285,
+      "discovered": 968,
+      "thematic_rejected": 525,
+      "thematic_review": 293,
       "thematic_auto": 149,
       "access_verified": 4,
       "oa_evidence": 3,
       "thematic_rescue": 1
     },
     "dialnet-articles-oai": {
-      "discovered": 4350,
-      "thematic_rejected": 3632,
-      "thematic_review": 530,
-      "access_verified": 798,
-      "thematic_auto": 188,
+      "discovered": 4450,
+      "thematic_rejected": 3719,
+      "thematic_review": 540,
+      "access_verified": 805,
+      "thematic_auto": 191,
       "publishable": 2
     },
     "dialnet-theses-oai": {
@@ -99,10 +99,10 @@
       "thematic_auto": 1
     },
     "doab-economics": {
-      "discovered": 2424,
-      "thematic_rejected": 2042,
-      "oa_evidence": 2424,
-      "access_verified": 30,
+      "discovered": 2426,
+      "thematic_rejected": 2044,
+      "oa_evidence": 2426,
+      "access_verified": 32,
       "thematic_auto": 131,
       "thematic_review": 247,
       "thematic_rescue": 4
@@ -124,12 +124,12 @@
       "thematic_review": 7
     },
     "nep-his": {
-      "discovered": 69,
-      "thematic_auto": 16,
+      "discovered": 73,
+      "thematic_auto": 17,
       "thematic_rejected": 32,
       "access_verified": 14,
       "oa_evidence": 14,
-      "thematic_review": 21
+      "thematic_review": 24
     },
     "nep-hme": {
       "discovered": 12,
@@ -157,8 +157,8 @@
       "thematic_auto": 10
     },
     "nep-lam": {
-      "discovered": 2,
-      "thematic_rejected": 1,
+      "discovered": 3,
+      "thematic_rejected": 2,
       "access_verified": 2,
       "oa_evidence": 2,
       "thematic_review": 1
@@ -221,8 +221,8 @@
     }
   },
   "health": {
-    "oa_pending": 8016,
-    "repec_metadata_pending": 1790,
+    "oa_pending": 8144,
+    "repec_metadata_pending": 1851,
     "publishable": 2,
     "pluralist_rescues_total": 9
   },
@@ -374,19 +374,6 @@
         "oa_status": "POR_VERIFICAR"
       },
       {
-        "candidate_id": "CAND-1C364496C1699568",
-        "title": "La inestabilidad como norma: Por qué las constituciones latinoamericanas no perduran",
-        "source": "dialnet-articles-oai",
-        "type": "paper",
-        "score": "6.0",
-        "decision": "REVIEW",
-        "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=1.0;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=economia-politica-instituciones,internacional-latinoamerica;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
-        "relevance_score": "30",
-        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=economia-politica-instituciones,internacional-latinoamerica;anclas=economic;pluralismo_rescate=no;senales_pluralistas=ninguna;economia-politica-instituciones=institutions;internacional-latinoamerica=latin america,latin american",
-        "access_status": "PUBLIC_ACCESS_VERIFIED",
-        "oa_status": "POR_VERIFICAR"
-      },
-      {
         "candidate_id": "CAND-2A40F80DAB649017",
         "title": "Breve historia del hiperpresidencialismo en Colombia: entre el presidencialismo de mayorías y el presidencialismo pluralista",
         "source": "dialnet-articles-oai",
@@ -413,6 +400,19 @@
         "oa_status": "POR_VERIFICAR"
       },
       {
+        "candidate_id": "CAND-4808F12660036DDB",
+        "title": "Capital de trabajo y la rentabilidad de las micro y pequeñas compañías, Zona 7, Ecuador",
+        "source": "dialnet-articles-oai",
+        "type": "paper",
+        "score": "6.0",
+        "decision": "REVIEW",
+        "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=1.0;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=trabajo-distribucion-bienestar,finanzas-sector-publico;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
+        "relevance_score": "31",
+        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=trabajo-distribucion-bienestar,finanzas-sector-publico;anclas=financial,trabajo;pluralismo_rescate=no;senales_pluralistas=ninguna;trabajo-distribucion-bienestar=trabajo;finanzas-sector-publico=financial",
+        "access_status": "PUBLIC_ACCESS_VERIFIED",
+        "oa_status": "POR_VERIFICAR"
+      },
+      {
         "candidate_id": "CAND-4A85D8DD7A2991C5",
         "title": "Política y cultura clásica en el Plan Perú (1810) de Manuel Lorenzo de Vidaurre",
         "source": "dialnet-articles-oai",
@@ -435,6 +435,45 @@
         "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=1.0;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=economia-politica-instituciones,trabajo-distribucion-bienestar,finanzas-sector-publico;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
         "relevance_score": "42",
         "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=economia-politica-instituciones,trabajo-distribucion-bienestar,finanzas-sector-publico;anclas=financial,inequality;pluralismo_rescate=no;senales_pluralistas=ninguna;economia-politica-instituciones=power;trabajo-distribucion-bienestar=inequality;finanzas-sector-publico=financial",
+        "access_status": "PUBLIC_ACCESS_VERIFIED",
+        "oa_status": "POR_VERIFICAR"
+      },
+      {
+        "candidate_id": "CAND-B3DBD1DDDD80B43D",
+        "title": "Inserción sociolaboral de egresados de doctorado con perfil investigador en el norte de México",
+        "source": "dialnet-articles-oai",
+        "type": "paper",
+        "score": "6.0",
+        "decision": "REVIEW",
+        "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=1.0;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=internacional-latinoamerica,trabajo-distribucion-bienestar;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
+        "relevance_score": "32",
+        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,trabajo-distribucion-bienestar;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=mexico,méxico;trabajo-distribucion-bienestar=labor",
+        "access_status": "PUBLIC_ACCESS_VERIFIED",
+        "oa_status": "POR_VERIFICAR"
+      },
+      {
+        "candidate_id": "CAND-E5B77B09DC53B357",
+        "title": "Art Déco en Argentina",
+        "source": "dialnet-articles-oai",
+        "type": "paper",
+        "score": "6.0",
+        "decision": "REVIEW",
+        "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=1.0;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=internacional-latinoamerica,desarrollo-estructura;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
+        "relevance_score": "33",
+        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,desarrollo-estructura;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=argentina;desarrollo-estructura=industrialization",
+        "access_status": "PUBLIC_ACCESS_VERIFIED",
+        "oa_status": "POR_VERIFICAR"
+      },
+      {
+        "candidate_id": "CAND-1C364496C1699568",
+        "title": "La inestabilidad como norma: Por qué las constituciones latinoamericanas no perduran",
+        "source": "dialnet-articles-oai",
+        "type": "paper",
+        "score": "5.5",
+        "decision": "REVIEW",
+        "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=0.5;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=economia-politica-instituciones,internacional-latinoamerica;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
+        "relevance_score": "30",
+        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=economia-politica-instituciones,internacional-latinoamerica;anclas=economic;pluralismo_rescate=no;senales_pluralistas=ninguna;economia-politica-instituciones=institutions;internacional-latinoamerica=latin america,latin american",
         "access_status": "PUBLIC_ACCESS_VERIFIED",
         "oa_status": "POR_VERIFICAR"
       },
@@ -833,19 +872,6 @@
         "oa_status": "POR_VERIFICAR"
       },
       {
-        "candidate_id": "CAND-1C364496C1699568",
-        "title": "La inestabilidad como norma: Por qué las constituciones latinoamericanas no perduran",
-        "source": "dialnet-articles-oai",
-        "type": "paper",
-        "score": "6.0",
-        "decision": "REVIEW",
-        "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=1.0;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=economia-politica-instituciones,internacional-latinoamerica;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
-        "relevance_score": "30",
-        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=economia-politica-instituciones,internacional-latinoamerica;anclas=economic;pluralismo_rescate=no;senales_pluralistas=ninguna;economia-politica-instituciones=institutions;internacional-latinoamerica=latin america,latin american",
-        "access_status": "PUBLIC_ACCESS_VERIFIED",
-        "oa_status": "POR_VERIFICAR"
-      },
-      {
         "candidate_id": "CAND-2A40F80DAB649017",
         "title": "Breve historia del hiperpresidencialismo en Colombia: entre el presidencialismo de mayorías y el presidencialismo pluralista",
         "source": "dialnet-articles-oai",
@@ -885,6 +911,19 @@
         "oa_status": "VERIFICADO_FUENTE"
       },
       {
+        "candidate_id": "CAND-4808F12660036DDB",
+        "title": "Capital de trabajo y la rentabilidad de las micro y pequeñas compañías, Zona 7, Ecuador",
+        "source": "dialnet-articles-oai",
+        "type": "paper",
+        "score": "6.0",
+        "decision": "REVIEW",
+        "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=1.0;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=trabajo-distribucion-bienestar,finanzas-sector-publico;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
+        "relevance_score": "31",
+        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=trabajo-distribucion-bienestar,finanzas-sector-publico;anclas=financial,trabajo;pluralismo_rescate=no;senales_pluralistas=ninguna;trabajo-distribucion-bienestar=trabajo;finanzas-sector-publico=financial",
+        "access_status": "PUBLIC_ACCESS_VERIFIED",
+        "oa_status": "POR_VERIFICAR"
+      },
+      {
         "candidate_id": "CAND-4A85D8DD7A2991C5",
         "title": "Política y cultura clásica en el Plan Perú (1810) de Manuel Lorenzo de Vidaurre",
         "source": "dialnet-articles-oai",
@@ -907,6 +946,45 @@
         "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=1.0;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=economia-politica-instituciones,trabajo-distribucion-bienestar,finanzas-sector-publico;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
         "relevance_score": "42",
         "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=economia-politica-instituciones,trabajo-distribucion-bienestar,finanzas-sector-publico;anclas=financial,inequality;pluralismo_rescate=no;senales_pluralistas=ninguna;economia-politica-instituciones=power;trabajo-distribucion-bienestar=inequality;finanzas-sector-publico=financial",
+        "access_status": "PUBLIC_ACCESS_VERIFIED",
+        "oa_status": "POR_VERIFICAR"
+      },
+      {
+        "candidate_id": "CAND-B3DBD1DDDD80B43D",
+        "title": "Inserción sociolaboral de egresados de doctorado con perfil investigador en el norte de México",
+        "source": "dialnet-articles-oai",
+        "type": "paper",
+        "score": "6.0",
+        "decision": "REVIEW",
+        "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=1.0;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=internacional-latinoamerica,trabajo-distribucion-bienestar;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
+        "relevance_score": "32",
+        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,trabajo-distribucion-bienestar;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=mexico,méxico;trabajo-distribucion-bienestar=labor",
+        "access_status": "PUBLIC_ACCESS_VERIFIED",
+        "oa_status": "POR_VERIFICAR"
+      },
+      {
+        "candidate_id": "CAND-E5B77B09DC53B357",
+        "title": "Art Déco en Argentina",
+        "source": "dialnet-articles-oai",
+        "type": "paper",
+        "score": "6.0",
+        "decision": "REVIEW",
+        "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=1.0;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=internacional-latinoamerica,desarrollo-estructura;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
+        "relevance_score": "33",
+        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,desarrollo-estructura;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=argentina;desarrollo-estructura=industrialization",
+        "access_status": "PUBLIC_ACCESS_VERIFIED",
+        "oa_status": "POR_VERIFICAR"
+      },
+      {
+        "candidate_id": "CAND-1C364496C1699568",
+        "title": "La inestabilidad como norma: Por qué las constituciones latinoamericanas no perduran",
+        "source": "dialnet-articles-oai",
+        "type": "paper",
+        "score": "5.5",
+        "decision": "REVIEW",
+        "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=0.5;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=economia-politica-instituciones,internacional-latinoamerica;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
+        "relevance_score": "30",
+        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=economia-politica-instituciones,internacional-latinoamerica;anclas=economic;pluralismo_rescate=no;senales_pluralistas=ninguna;economia-politica-instituciones=institutions;internacional-latinoamerica=latin america,latin american",
         "access_status": "PUBLIC_ACCESS_VERIFIED",
         "oa_status": "POR_VERIFICAR"
       },
@@ -1031,15 +1109,15 @@
       "oa_status": "VERIFICADO_FUENTE"
     },
     {
-      "candidate_id": "CAND-1C364496C1699568",
-      "title": "La inestabilidad como norma: Por qué las constituciones latinoamericanas no perduran",
+      "candidate_id": "CAND-E5B77B09DC53B357",
+      "title": "Art Déco en Argentina",
       "source": "dialnet-articles-oai",
       "type": "paper",
       "score": "6.0",
       "decision": "REVIEW",
-      "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=1.0;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=economia-politica-instituciones,internacional-latinoamerica;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
-      "relevance_score": "30",
-      "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=economia-politica-instituciones,internacional-latinoamerica;anclas=economic;pluralismo_rescate=no;senales_pluralistas=ninguna;economia-politica-instituciones=institutions;internacional-latinoamerica=latin america,latin american",
+      "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=1.0;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=internacional-latinoamerica,desarrollo-estructura;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
+      "relevance_score": "33",
+      "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,desarrollo-estructura;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=argentina;desarrollo-estructura=industrialization",
       "access_status": "PUBLIC_ACCESS_VERIFIED",
       "oa_status": "POR_VERIFICAR"
     },
@@ -1096,28 +1174,28 @@
       "oa_status": "POR_VERIFICAR"
     },
     {
-      "candidate_id": "CAND-C0A345B5E4636297",
-      "title": "El discurso de la cotidianeidad y los sentimientos en textos epistolares y de escribanía de la colonia en chile",
+      "candidate_id": "CAND-B3DBD1DDDD80B43D",
+      "title": "Inserción sociolaboral de egresados de doctorado con perfil investigador en el norte de México",
       "source": "dialnet-articles-oai",
       "type": "paper",
-      "score": "5.5",
+      "score": "6.0",
       "decision": "REVIEW",
-      "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=0.5;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=internacional-latinoamerica,economia-politica-instituciones;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
-      "relevance_score": "31",
-      "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,economia-politica-instituciones;anclas=económica;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=chile;economia-politica-instituciones=poder",
+      "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=1.0;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=internacional-latinoamerica,trabajo-distribucion-bienestar;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
+      "relevance_score": "32",
+      "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,trabajo-distribucion-bienestar;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=mexico,méxico;trabajo-distribucion-bienestar=labor",
       "access_status": "PUBLIC_ACCESS_VERIFIED",
       "oa_status": "POR_VERIFICAR"
     },
     {
-      "candidate_id": "CAND-447472EC33EC2FB3",
-      "title": "Chocolate museums in Mexico: Organizational management and their contribution to cultural tourism — ES: Museos de chocolate en México: Gestión organizacional y su contribución al turismo cultural",
+      "candidate_id": "CAND-4808F12660036DDB",
+      "title": "Capital de trabajo y la rentabilidad de las micro y pequeñas compañías, Zona 7, Ecuador",
       "source": "dialnet-articles-oai",
       "type": "paper",
-      "score": "5.5",
+      "score": "6.0",
       "decision": "REVIEW",
-      "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=0.5;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=internacional-latinoamerica,economia-politica-instituciones;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
-      "relevance_score": "34",
-      "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,economia-politica-instituciones;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=mexico,méxico;economia-politica-instituciones=institutions",
+      "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=1.0;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=trabajo-distribucion-bienestar,finanzas-sector-publico;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
+      "relevance_score": "31",
+      "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=trabajo-distribucion-bienestar,finanzas-sector-publico;anclas=financial,trabajo;pluralismo_rescate=no;senales_pluralistas=ninguna;trabajo-distribucion-bienestar=trabajo;finanzas-sector-publico=financial",
       "access_status": "PUBLIC_ACCESS_VERIFIED",
       "oa_status": "POR_VERIFICAR"
     }
