@@ -1,54 +1,54 @@
 {
-  "generated_at": "2026-12-22T18:03:46+00:00",
-  "records": 11262,
-  "academic_records": 9404,
+  "generated_at": "2026-12-23T17:59:45+00:00",
+  "records": 11459,
+  "academic_records": 9593,
   "missing_editorial_score": 0,
   "buckets": {
-    "0_4_9": 9387,
+    "0_4_9": 9573,
     "5_6_9": 15,
-    "7_8_9": 2
+    "7_8_9": 5
   },
   "decisions": {
-    "INELIGIBLE": 816,
-    "THEMATIC_REJECTED": 6963,
-    "THEMATIC_REVIEW": 1608,
+    "INELIGIBLE": 828,
+    "THEMATIC_REJECTED": 7109,
+    "THEMATIC_REVIEW": 1636,
     "REVIEW": 15,
-    "PUBLISHABLE": 2
+    "PUBLISHABLE": 5
   },
   "by_source": {
     "academic_oai": {
-      "0_4_9": 5451,
+      "0_4_9": 5554,
       "5_6_9": 14,
-      "7_8_9": 2
+      "7_8_9": 5
     },
     "crossref_academic": {
-      "0_4_9": 968
+      "0_4_9": 994
     },
     "doab_oai": {
-      "0_4_9": 2426
+      "0_4_9": 2474
     },
     "nep_report": {
-      "0_4_9": 542,
+      "0_4_9": 551,
       "5_6_9": 1
     }
   },
   "by_type": {
     "book": {
-      "0_4_9": 2426
+      "0_4_9": 2474
     },
     "chapter": {
-      "0_4_9": 624
+      "0_4_9": 648
     },
     "edition_translation": {
-      "0_4_9": 96
+      "0_4_9": 99
     },
     "paper": {
-      "0_4_9": 4923,
+      "0_4_9": 5027,
       "5_6_9": 15,
-      "7_8_9": 2
+      "7_8_9": 5
     },
     "report": {
-      "0_4_9": 1283
+      "0_4_9": 1290
     },
     "special_issue": {
       "0_4_9": 4
@@ -59,9 +59,9 @@
   },
   "source_funnel": {
     "cepal-oai-publications": {
-      "discovered": 694,
-      "thematic_rejected": 252,
-      "thematic_review": 282,
+      "discovered": 700,
+      "thematic_rejected": 256,
+      "thematic_review": 284,
       "access_verified": 185,
       "thematic_auto": 160
     },
@@ -75,21 +75,21 @@
       "thematic_rescue": 1
     },
     "crossref-academic-novelties": {
-      "discovered": 968,
-      "thematic_rejected": 525,
-      "thematic_review": 293,
-      "thematic_auto": 149,
+      "discovered": 994,
+      "thematic_rejected": 543,
+      "thematic_review": 295,
+      "thematic_auto": 155,
       "access_verified": 4,
       "oa_evidence": 3,
       "thematic_rescue": 1
     },
     "dialnet-articles-oai": {
-      "discovered": 4450,
-      "thematic_rejected": 3719,
-      "thematic_review": 540,
-      "access_verified": 805,
-      "thematic_auto": 191,
-      "publishable": 2
+      "discovered": 4550,
+      "thematic_rejected": 3795,
+      "thematic_review": 557,
+      "access_verified": 813,
+      "thematic_auto": 198,
+      "publishable": 5
     },
     "dialnet-theses-oai": {
       "discovered": 17,
@@ -99,12 +99,12 @@
       "thematic_auto": 1
     },
     "doab-economics": {
-      "discovered": 2426,
-      "thematic_rejected": 2044,
-      "oa_evidence": 2426,
+      "discovered": 2474,
+      "thematic_rejected": 2086,
+      "oa_evidence": 2474,
       "access_verified": 32,
-      "thematic_auto": 131,
-      "thematic_review": 247,
+      "thematic_auto": 132,
+      "thematic_review": 252,
       "thematic_rescue": 4
     },
     "nep-dev": {
@@ -116,17 +116,17 @@
       "thematic_auto": 4
     },
     "nep-ecm": {
-      "discovered": 35,
-      "thematic_rejected": 26,
+      "discovered": 40,
+      "thematic_rejected": 30,
       "access_verified": 12,
       "oa_evidence": 12,
       "thematic_auto": 2,
-      "thematic_review": 7
+      "thematic_review": 8
     },
     "nep-his": {
-      "discovered": 73,
+      "discovered": 75,
       "thematic_auto": 17,
-      "thematic_rejected": 32,
+      "thematic_rejected": 34,
       "access_verified": 14,
       "oa_evidence": 14,
       "thematic_review": 24
@@ -157,11 +157,12 @@
       "thematic_auto": 10
     },
     "nep-lam": {
-      "discovered": 3,
+      "discovered": 5,
       "thematic_rejected": 2,
       "access_verified": 2,
       "oa_evidence": 2,
-      "thematic_review": 1
+      "thematic_review": 2,
+      "thematic_auto": 1
     },
     "nep-lma": {
       "discovered": 101,
@@ -221,9 +222,9 @@
     }
   },
   "health": {
-    "oa_pending": 8144,
-    "repec_metadata_pending": 1851,
-    "publishable": 2,
+    "oa_pending": 8325,
+    "repec_metadata_pending": 1859,
+    "publishable": 5,
     "pluralist_rescues_total": 9
   },
   "calibration_sample": {
@@ -357,6 +358,32 @@
         "components": "editorial_decision=PUBLISHABLE;P=3.0;V=2.0;A=1.0;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=internacional-latinoamerica,desarrollo-estructura;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
         "relevance_score": "33",
         "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,desarrollo-estructura;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=argentina;desarrollo-estructura=structural transformation",
+        "access_status": "PUBLIC_ACCESS_VERIFIED",
+        "oa_status": "POR_VERIFICAR"
+      },
+      {
+        "candidate_id": "CAND-378A063046B57974",
+        "title": "La evasión fiscal y su efecto en la recaudación municipal en América Latina: una revisión sistemática",
+        "source": "dialnet-articles-oai",
+        "type": "paper",
+        "score": "7.0",
+        "decision": "PUBLISHABLE",
+        "components": "editorial_decision=PUBLISHABLE;P=3.0;V=2.0;A=1.0;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=internacional-latinoamerica,finanzas-sector-publico;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
+        "relevance_score": "35",
+        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,finanzas-sector-publico;anclas=economy;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=latin america,américa latina;finanzas-sector-publico=fiscal,fiscal",
+        "access_status": "PUBLIC_ACCESS_VERIFIED",
+        "oa_status": "POR_VERIFICAR"
+      },
+      {
+        "candidate_id": "CAND-887684D3D8D7C66E",
+        "title": "Precarización, temporalidad y brechas generacionales del Cono Sur: Los casos de Chile y Uruguay (2010-2018).",
+        "source": "dialnet-articles-oai",
+        "type": "paper",
+        "score": "7.0",
+        "decision": "PUBLISHABLE",
+        "components": "editorial_decision=PUBLISHABLE;P=3.0;V=2.0;A=1.0;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=internacional-latinoamerica,trabajo-distribucion-bienestar;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
+        "relevance_score": "32",
+        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,trabajo-distribucion-bienestar;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=chile;trabajo-distribucion-bienestar=labor,employment,wage",
         "access_status": "PUBLIC_ACCESS_VERIFIED",
         "oa_status": "POR_VERIFICAR"
       },
@@ -1044,6 +1071,19 @@
   },
   "top_candidates": [
     {
+      "candidate_id": "CAND-3EBAB55E244FF154",
+      "title": "El impacto de Netflix en el turismo audiovisual: El Eternauta y Cien años de soledad",
+      "source": "dialnet-articles-oai",
+      "type": "paper",
+      "score": "8.0",
+      "decision": "PUBLISHABLE",
+      "components": "editorial_decision=PUBLISHABLE;P=3.0;V=2.0;A=1.0;O=0.0;R=1.0;H=1.0;freshness=bounded_stream_detection;areas=economia-politica-instituciones,historia-pensamiento-metodologia,internacional-latinoamerica,trabajo-distribucion-bienestar;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=political economy",
+      "relevance_score": "53",
+      "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=economia-politica-instituciones,historia-pensamiento-metodologia,internacional-latinoamerica,trabajo-distribucion-bienestar;anclas=economic,economy,political economy;pluralismo_rescate=no;senales_pluralistas=political economy;economia-politica-instituciones=political economy;historia-pensamiento-metodologia=political economy;internacional-latinoamerica=argentina,colombia;trabajo-distribucion-bienestar=employment",
+      "access_status": "PUBLIC_ACCESS_VERIFIED",
+      "oa_status": "POR_VERIFICAR"
+    },
+    {
       "candidate_id": "CAND-A35F3F1B49A86C83",
       "title": "Correlation between appendicular skeletal muscle mass and quality of life and psychological well-being in non-institutionalized older adults in Chile — ES: Correlación entre la masa muscular esquelética y la calidad de vida y el bienestar psicológico en adultos mayores no institucionalizados en Chile",
       "source": "dialnet-articles-oai",
@@ -1066,6 +1106,32 @@
       "components": "editorial_decision=PUBLISHABLE;P=3.0;V=2.0;A=1.0;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=internacional-latinoamerica,desarrollo-estructura;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
       "relevance_score": "33",
       "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,desarrollo-estructura;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=argentina;desarrollo-estructura=structural transformation",
+      "access_status": "PUBLIC_ACCESS_VERIFIED",
+      "oa_status": "POR_VERIFICAR"
+    },
+    {
+      "candidate_id": "CAND-378A063046B57974",
+      "title": "La evasión fiscal y su efecto en la recaudación municipal en América Latina: una revisión sistemática",
+      "source": "dialnet-articles-oai",
+      "type": "paper",
+      "score": "7.0",
+      "decision": "PUBLISHABLE",
+      "components": "editorial_decision=PUBLISHABLE;P=3.0;V=2.0;A=1.0;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=internacional-latinoamerica,finanzas-sector-publico;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
+      "relevance_score": "35",
+      "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,finanzas-sector-publico;anclas=economy;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=latin america,américa latina;finanzas-sector-publico=fiscal,fiscal",
+      "access_status": "PUBLIC_ACCESS_VERIFIED",
+      "oa_status": "POR_VERIFICAR"
+    },
+    {
+      "candidate_id": "CAND-887684D3D8D7C66E",
+      "title": "Precarización, temporalidad y brechas generacionales del Cono Sur: Los casos de Chile y Uruguay (2010-2018).",
+      "source": "dialnet-articles-oai",
+      "type": "paper",
+      "score": "7.0",
+      "decision": "PUBLISHABLE",
+      "components": "editorial_decision=PUBLISHABLE;P=3.0;V=2.0;A=1.0;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=internacional-latinoamerica,trabajo-distribucion-bienestar;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
+      "relevance_score": "32",
+      "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,trabajo-distribucion-bienestar;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=chile;trabajo-distribucion-bienestar=labor,employment,wage",
       "access_status": "PUBLIC_ACCESS_VERIFIED",
       "oa_status": "POR_VERIFICAR"
     },
@@ -1157,45 +1223,6 @@
       "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=1.0;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=internacional-latinoamerica,trabajo-distribucion-bienestar;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
       "relevance_score": "32",
       "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,trabajo-distribucion-bienestar;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=perú;trabajo-distribucion-bienestar=employment",
-      "access_status": "PUBLIC_ACCESS_VERIFIED",
-      "oa_status": "POR_VERIFICAR"
-    },
-    {
-      "candidate_id": "CAND-7031B5FD0139CA98",
-      "title": "Músicas brasileiras e misoginia: uma interpretação analítico-comportamental das produções mais ouvidas em 2024",
-      "source": "dialnet-articles-oai",
-      "type": "paper",
-      "score": "6.0",
-      "decision": "REVIEW",
-      "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=1.0;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=economia-politica-instituciones,trabajo-distribucion-bienestar,finanzas-sector-publico;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
-      "relevance_score": "42",
-      "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=economia-politica-instituciones,trabajo-distribucion-bienestar,finanzas-sector-publico;anclas=financial,inequality;pluralismo_rescate=no;senales_pluralistas=ninguna;economia-politica-instituciones=power;trabajo-distribucion-bienestar=inequality;finanzas-sector-publico=financial",
-      "access_status": "PUBLIC_ACCESS_VERIFIED",
-      "oa_status": "POR_VERIFICAR"
-    },
-    {
-      "candidate_id": "CAND-B3DBD1DDDD80B43D",
-      "title": "Inserción sociolaboral de egresados de doctorado con perfil investigador en el norte de México",
-      "source": "dialnet-articles-oai",
-      "type": "paper",
-      "score": "6.0",
-      "decision": "REVIEW",
-      "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=1.0;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=internacional-latinoamerica,trabajo-distribucion-bienestar;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
-      "relevance_score": "32",
-      "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,trabajo-distribucion-bienestar;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=mexico,méxico;trabajo-distribucion-bienestar=labor",
-      "access_status": "PUBLIC_ACCESS_VERIFIED",
-      "oa_status": "POR_VERIFICAR"
-    },
-    {
-      "candidate_id": "CAND-4808F12660036DDB",
-      "title": "Capital de trabajo y la rentabilidad de las micro y pequeñas compañías, Zona 7, Ecuador",
-      "source": "dialnet-articles-oai",
-      "type": "paper",
-      "score": "6.0",
-      "decision": "REVIEW",
-      "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=1.0;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=trabajo-distribucion-bienestar,finanzas-sector-publico;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
-      "relevance_score": "31",
-      "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=trabajo-distribucion-bienestar,finanzas-sector-publico;anclas=financial,trabajo;pluralismo_rescate=no;senales_pluralistas=ninguna;trabajo-distribucion-bienestar=trabajo;finanzas-sector-publico=financial",
       "access_status": "PUBLIC_ACCESS_VERIFIED",
       "oa_status": "POR_VERIFICAR"
     }
