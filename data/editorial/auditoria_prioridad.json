@@ -1,60 +1,60 @@
 {
-  "generated_at": "2026-12-24T17:47:46+00:00",
-  "records": 11659,
-  "academic_records": 9802,
+  "generated_at": "2026-12-25T17:47:35+00:00",
+  "records": 11876,
+  "academic_records": 10022,
   "missing_editorial_score": 0,
   "buckets": {
-    "0_4_9": 9781,
-    "5_6_9": 18,
-    "7_8_9": 3
+    "0_4_9": 9994,
+    "5_6_9": 22,
+    "7_8_9": 6
   },
   "decisions": {
-    "INELIGIBLE": 845,
-    "THEMATIC_REJECTED": 7269,
-    "THEMATIC_REVIEW": 1667,
-    "REVIEW": 18,
-    "PUBLISHABLE": 3
+    "INELIGIBLE": 848,
+    "THEMATIC_REJECTED": 7461,
+    "THEMATIC_REVIEW": 1685,
+    "REVIEW": 22,
+    "PUBLISHABLE": 6
   },
   "by_source": {
     "academic_oai": {
-      "0_4_9": 5656,
-      "5_6_9": 17,
-      "7_8_9": 3
+      "0_4_9": 5849,
+      "5_6_9": 21,
+      "7_8_9": 6
     },
     "crossref_academic": {
-      "0_4_9": 1000
+      "0_4_9": 1010
     },
     "doab_oai": {
-      "0_4_9": 2565
+      "0_4_9": 2567
     },
     "nep_report": {
-      "0_4_9": 560,
+      "0_4_9": 568,
       "5_6_9": 1
     }
   },
   "by_type": {
     "book": {
-      "0_4_9": 2565
+      "0_4_9": 2567
     },
     "chapter": {
-      "0_4_9": 651
+      "0_4_9": 659
     },
     "edition_translation": {
-      "0_4_9": 99
+      "0_4_9": 102
     },
     "paper": {
-      "0_4_9": 5134,
-      "5_6_9": 18,
-      "7_8_9": 3
+      "0_4_9": 5331,
+      "5_6_9": 22,
+      "7_8_9": 6
     },
     "report": {
-      "0_4_9": 1296
+      "0_4_9": 1298
     },
     "special_issue": {
       "0_4_9": 4
     },
     "thesis": {
-      "0_4_9": 32
+      "0_4_9": 33
     }
   },
   "source_funnel": {
@@ -75,21 +75,21 @@
       "thematic_rescue": 1
     },
     "crossref-academic-novelties": {
-      "discovered": 1000,
-      "thematic_rejected": 545,
-      "thematic_review": 296,
-      "thematic_auto": 158,
+      "discovered": 1010,
+      "thematic_rejected": 549,
+      "thematic_review": 297,
+      "thematic_auto": 162,
       "access_verified": 4,
       "oa_evidence": 3,
-      "thematic_rescue": 1
+      "thematic_rescue": 2
     },
     "dialnet-articles-oai": {
-      "discovered": 4650,
-      "thematic_rejected": 3886,
-      "thematic_review": 564,
-      "access_verified": 816,
-      "thematic_auto": 200,
-      "publishable": 3
+      "discovered": 4850,
+      "thematic_rejected": 4066,
+      "thematic_review": 579,
+      "access_verified": 837,
+      "thematic_auto": 205,
+      "publishable": 6
     },
     "dialnet-theses-oai": {
       "discovered": 17,
@@ -99,12 +99,12 @@
       "thematic_auto": 1
     },
     "doab-economics": {
-      "discovered": 2565,
-      "thematic_rejected": 2147,
-      "oa_evidence": 2565,
+      "discovered": 2567,
+      "thematic_rejected": 2148,
+      "oa_evidence": 2567,
       "access_verified": 32,
       "thematic_auto": 144,
-      "thematic_review": 270,
+      "thematic_review": 271,
       "thematic_rescue": 4
     },
     "nep-dev": {
@@ -116,12 +116,12 @@
       "thematic_auto": 4
     },
     "nep-ecm": {
-      "discovered": 49,
-      "thematic_rejected": 36,
+      "discovered": 57,
+      "thematic_rejected": 43,
       "access_verified": 12,
       "oa_evidence": 12,
       "thematic_auto": 2,
-      "thematic_review": 11
+      "thematic_review": 12
     },
     "nep-his": {
       "discovered": 75,
@@ -222,10 +222,10 @@
     }
   },
   "health": {
-    "oa_pending": 8531,
-    "repec_metadata_pending": 1850,
-    "publishable": 3,
-    "pluralist_rescues_total": 9
+    "oa_pending": 8730,
+    "repec_metadata_pending": 1847,
+    "publishable": 6,
+    "pluralist_rescues_total": 10
   },
   "calibration_sample": {
     "pluralist_rescues": [
@@ -280,6 +280,19 @@
         "relevance_reasons": "decision=REVISION_EDITORIAL;disciplina=economia;areas=historia-pensamiento-metodologia;anclas=economics;pluralismo_rescate=si;senales_pluralistas=feminist economics;historia-pensamiento-metodologia=feminist economics",
         "access_status": "PUBLIC_ACCESS_VERIFIED",
         "oa_status": "VERIFICADO_FUENTE"
+      },
+      {
+        "candidate_id": "CAND-545C9ECD5904065B",
+        "title": "Financialisation from a Marxian perspective",
+        "source": "crossref-academic-novelties",
+        "type": "chapter",
+        "score": "0.0",
+        "decision": "INELIGIBLE",
+        "components": "eligibilidad=fallida",
+        "relevance_score": "17",
+        "relevance_reasons": "decision=REVISION_EDITORIAL;disciplina=economia;areas=historia-pensamiento-metodologia;anclas=ninguna;pluralismo_rescate=si;senales_pluralistas=marxian,financialisation;historia-pensamiento-metodologia=marxian,financialisation",
+        "access_status": "",
+        "oa_status": "POR_VERIFICAR"
       },
       {
         "candidate_id": "CAND-57B3A75D5F358044",
@@ -362,6 +375,19 @@
         "oa_status": "POR_VERIFICAR"
       },
       {
+        "candidate_id": "CAND-612C9B763C8EC179",
+        "title": "La enseñanza superior en Publicidad en tiempos de la IA generativa: un cambio de paradigma",
+        "source": "dialnet-articles-oai",
+        "type": "paper",
+        "score": "7.0",
+        "decision": "PUBLISHABLE",
+        "components": "editorial_decision=PUBLISHABLE;P=3.0;V=2.0;A=1.0;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=economia-politica-instituciones,internacional-latinoamerica;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
+        "relevance_score": "30",
+        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=economia-politica-instituciones,internacional-latinoamerica;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna;economia-politica-instituciones=institutions;internacional-latinoamerica=brazil",
+        "access_status": "PUBLIC_ACCESS_VERIFIED",
+        "oa_status": "POR_VERIFICAR"
+      },
+      {
         "candidate_id": "CAND-887684D3D8D7C66E",
         "title": "Precarización, temporalidad y brechas generacionales del Cono Sur: Los casos de Chile y Uruguay (2010-2018).",
         "source": "dialnet-articles-oai",
@@ -371,6 +397,19 @@
         "components": "editorial_decision=PUBLISHABLE;P=3.0;V=2.0;A=1.0;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=internacional-latinoamerica,trabajo-distribucion-bienestar;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
         "relevance_score": "32",
         "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,trabajo-distribucion-bienestar;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=chile;trabajo-distribucion-bienestar=labor,employment,wage",
+        "access_status": "PUBLIC_ACCESS_VERIFIED",
+        "oa_status": "POR_VERIFICAR"
+      },
+      {
+        "candidate_id": "CAND-CAC9BDEBDB4FC95A",
+        "title": "El (no)lugar que ocupan las teóricas clásicas en la enseñanza de la Sociología, las Ciencias Políticas, la Antropología y la Metodología en los estudios de grado de Ciencias Sociales y afines en las Instituciones Federales de Educación Superior (IFES) de Brasil",
+        "source": "dialnet-articles-oai",
+        "type": "paper",
+        "score": "7.0",
+        "decision": "PUBLISHABLE",
+        "components": "editorial_decision=PUBLISHABLE;P=3.0;V=2.0;A=1.0;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=economia-politica-instituciones,internacional-latinoamerica;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
+        "relevance_score": "38",
+        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=economia-politica-instituciones,internacional-latinoamerica;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna;economia-politica-instituciones=institutions,instituciones;internacional-latinoamerica=brazil,brasil",
         "access_status": "PUBLIC_ACCESS_VERIFIED",
         "oa_status": "POR_VERIFICAR"
       },
@@ -401,6 +440,19 @@
         "oa_status": "POR_VERIFICAR"
       },
       {
+        "candidate_id": "CAND-2EE929173F3008F1",
+        "title": "¿Mater-ialismo o Alter-ialismo? Un interrogante en la filosofía política de León Rozitchner",
+        "source": "dialnet-articles-oai",
+        "type": "paper",
+        "score": "6.0",
+        "decision": "REVIEW",
+        "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=1.0;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=economia-politica-instituciones,produccion-reproduccion-sectorial;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
+        "relevance_score": "32",
+        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=economia-politica-instituciones,produccion-reproduccion-sectorial;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna;economia-politica-instituciones=marx;produccion-reproduccion-sectorial=production system",
+        "access_status": "PUBLIC_ACCESS_VERIFIED",
+        "oa_status": "POR_VERIFICAR"
+      },
+      {
         "candidate_id": "CAND-4808F12660036DDB",
         "title": "Capital de trabajo y la rentabilidad de las micro y pequeñas compañías, Zona 7, Ecuador",
         "source": "dialnet-articles-oai",
@@ -414,6 +466,19 @@
         "oa_status": "POR_VERIFICAR"
       },
       {
+        "candidate_id": "CAND-4A7B14C83732EE3F",
+        "title": "A 10 años de Vaca Muerta: Análisis del régimen fiscal petrolero y la apropiación de la renta petrolera en argentina y la región",
+        "source": "dialnet-articles-oai",
+        "type": "paper",
+        "score": "6.0",
+        "decision": "REVIEW",
+        "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=1.0;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=internacional-latinoamerica,finanzas-sector-publico;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
+        "relevance_score": "35",
+        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,finanzas-sector-publico;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=argentina;finanzas-sector-publico=fiscal,fiscal",
+        "access_status": "PUBLIC_ACCESS_VERIFIED",
+        "oa_status": "POR_VERIFICAR"
+      },
+      {
         "candidate_id": "CAND-7B0E029C8F472A78",
         "title": "Colegios de élite en Antofagasta: Caracterización y clasificación de la educación de élites regionales en chile",
         "source": "dialnet-articles-oai",
@@ -423,6 +488,19 @@
         "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=1.0;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=internacional-latinoamerica,trabajo-distribucion-bienestar;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
         "relevance_score": "32",
         "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,trabajo-distribucion-bienestar;anclas=desigualdad;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=chile;trabajo-distribucion-bienestar=desigualdad",
+        "access_status": "PUBLIC_ACCESS_VERIFIED",
+        "oa_status": "POR_VERIFICAR"
+      },
+      {
+        "candidate_id": "CAND-844DAE39DFCCB5B9",
+        "title": "Na luta por uma vida melhor: percepções sobre os efeitos do programa de assistência estudantil",
+        "source": "dialnet-articles-oai",
+        "type": "paper",
+        "score": "6.0",
+        "decision": "REVIEW",
+        "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=1.0;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=economia-politica-instituciones,internacional-latinoamerica,trabajo-distribucion-bienestar,finanzas-sector-publico;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
+        "relevance_score": "52",
+        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=economia-politica-instituciones,internacional-latinoamerica,trabajo-distribucion-bienestar,finanzas-sector-publico;anclas=economic,financial,inequality;pluralismo_rescate=no;senales_pluralistas=ninguna;economia-politica-instituciones=institutions;internacional-latinoamerica=brazil;trabajo-distribucion-bienestar=inequality;finanzas-sector-publico=financial",
         "access_status": "PUBLIC_ACCESS_VERIFIED",
         "oa_status": "POR_VERIFICAR"
       },
@@ -580,6 +658,19 @@
         "decision": "THEMATIC_REJECTED",
         "components": "pertinencia_temática=no_aprobada",
         "relevance_score": "3",
+        "relevance_reasons": "decision=ARCHIVADO;disciplina=no_confirmada;areas=ninguna;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna",
+        "access_status": "SOURCE_UNCHECKED",
+        "oa_status": "POR_VERIFICAR"
+      },
+      {
+        "candidate_id": "CAND-00119CA61D279D87",
+        "title": "Salud mental e infancia refugiada",
+        "source": "dialnet-articles-oai",
+        "type": "paper",
+        "score": "0.0",
+        "decision": "THEMATIC_REJECTED",
+        "components": "pertinencia_temática=no_aprobada",
+        "relevance_score": "0",
         "relevance_reasons": "decision=ARCHIVADO;disciplina=no_confirmada;areas=ninguna;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna",
         "access_status": "SOURCE_UNCHECKED",
         "oa_status": "POR_VERIFICAR"
@@ -869,19 +960,6 @@
         "relevance_reasons": "decision=ARCHIVADO;disciplina=no_confirmada;areas=ninguna;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna",
         "access_status": "SOURCE_UNCHECKED",
         "oa_status": "POR_VERIFICAR"
-      },
-      {
-        "candidate_id": "CAND-00DE3747F13D7C69",
-        "title": "Gegenwärtige Schieflagen",
-        "source": "doab-economics",
-        "type": "book",
-        "score": "0.0",
-        "decision": "THEMATIC_REJECTED",
-        "components": "pertinencia_temática=no_aprobada",
-        "relevance_score": "3",
-        "relevance_reasons": "decision=ARCHIVADO;disciplina=no_confirmada;areas=ninguna;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna",
-        "access_status": "SOURCE_OA_UNCHECKED",
-        "oa_status": "VERIFICADO_FUENTE"
       }
     ],
     "borderline": [
@@ -938,6 +1016,19 @@
         "oa_status": "POR_VERIFICAR"
       },
       {
+        "candidate_id": "CAND-2EE929173F3008F1",
+        "title": "¿Mater-ialismo o Alter-ialismo? Un interrogante en la filosofía política de León Rozitchner",
+        "source": "dialnet-articles-oai",
+        "type": "paper",
+        "score": "6.0",
+        "decision": "REVIEW",
+        "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=1.0;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=economia-politica-instituciones,produccion-reproduccion-sectorial;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
+        "relevance_score": "32",
+        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=economia-politica-instituciones,produccion-reproduccion-sectorial;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna;economia-politica-instituciones=marx;produccion-reproduccion-sectorial=production system",
+        "access_status": "PUBLIC_ACCESS_VERIFIED",
+        "oa_status": "POR_VERIFICAR"
+      },
+      {
         "candidate_id": "CAND-43948BCC486176BE",
         "title": "Optimal monetary and exchange rate frameworks for commodity-exposed economies",
         "source": "nep-mon",
@@ -964,6 +1055,32 @@
         "oa_status": "POR_VERIFICAR"
       },
       {
+        "candidate_id": "CAND-4A7B14C83732EE3F",
+        "title": "A 10 años de Vaca Muerta: Análisis del régimen fiscal petrolero y la apropiación de la renta petrolera en argentina y la región",
+        "source": "dialnet-articles-oai",
+        "type": "paper",
+        "score": "6.0",
+        "decision": "REVIEW",
+        "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=1.0;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=internacional-latinoamerica,finanzas-sector-publico;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
+        "relevance_score": "35",
+        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,finanzas-sector-publico;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=argentina;finanzas-sector-publico=fiscal,fiscal",
+        "access_status": "PUBLIC_ACCESS_VERIFIED",
+        "oa_status": "POR_VERIFICAR"
+      },
+      {
+        "candidate_id": "CAND-69FB975A7EBFF638",
+        "title": "La construcción mediática del turismo cinematográfico (2010-2024): análisis longitudinal de cobertura, actores y marcos promocionales en España",
+        "source": "dialnet-articles-oai",
+        "type": "paper",
+        "score": "6.0",
+        "decision": "REVIEW",
+        "components": "editorial_decision=REVIEW;P=3.0;V=2.0;A=1.0;O=0.0;R=0.0;H=0.0;freshness=bounded_stream_detection;areas=economia-politica-instituciones,internacional-latinoamerica;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
+        "relevance_score": "30",
+        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=economia-politica-instituciones,internacional-latinoamerica;anclas=economic,trade;pluralismo_rescate=no;senales_pluralistas=ninguna;economia-politica-instituciones=institutions;internacional-latinoamerica=trade",
+        "access_status": "PUBLIC_ACCESS_VERIFIED",
+        "oa_status": "POR_VERIFICAR"
+      },
+      {
         "candidate_id": "CAND-7B0E029C8F472A78",
         "title": "Colegios de élite en Antofagasta: Caracterización y clasificación de la educación de élites regionales en chile",
         "source": "dialnet-articles-oai",
@@ -973,6 +1090,19 @@
         "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=1.0;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=internacional-latinoamerica,trabajo-distribucion-bienestar;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
         "relevance_score": "32",
         "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,trabajo-distribucion-bienestar;anclas=desigualdad;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=chile;trabajo-distribucion-bienestar=desigualdad",
+        "access_status": "PUBLIC_ACCESS_VERIFIED",
+        "oa_status": "POR_VERIFICAR"
+      },
+      {
+        "candidate_id": "CAND-844DAE39DFCCB5B9",
+        "title": "Na luta por uma vida melhor: percepções sobre os efeitos do programa de assistência estudantil",
+        "source": "dialnet-articles-oai",
+        "type": "paper",
+        "score": "6.0",
+        "decision": "REVIEW",
+        "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=1.0;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=economia-politica-instituciones,internacional-latinoamerica,trabajo-distribucion-bienestar,finanzas-sector-publico;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
+        "relevance_score": "52",
+        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=economia-politica-instituciones,internacional-latinoamerica,trabajo-distribucion-bienestar,finanzas-sector-publico;anclas=economic,financial,inequality;pluralismo_rescate=no;senales_pluralistas=ninguna;economia-politica-instituciones=institutions;internacional-latinoamerica=brazil;trabajo-distribucion-bienestar=inequality;finanzas-sector-publico=financial",
         "access_status": "PUBLIC_ACCESS_VERIFIED",
         "oa_status": "POR_VERIFICAR"
       },
@@ -1136,6 +1266,19 @@
       "oa_status": "POR_VERIFICAR"
     },
     {
+      "candidate_id": "CAND-76B3EF4728A0767F",
+      "title": "Otro pasado para Villa Elisa. Fábrica de memorias, una estrategia de transmisión intergeneracional de memorias obreras",
+      "source": "dialnet-articles-oai",
+      "type": "paper",
+      "score": "7.0",
+      "decision": "PUBLISHABLE",
+      "components": "editorial_decision=PUBLISHABLE;P=3.0;V=1.0;A=1.0;O=0.0;R=1.0;H=1.0;freshness=bounded_stream_detection;areas=economia-politica-instituciones,historia-pensamiento-metodologia;plural_explicit=ninguna;plural_concepts=financialization;plural_history=ninguna",
+      "relevance_score": "30",
+      "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=economia-politica-instituciones,historia-pensamiento-metodologia;anclas=economy;pluralismo_rescate=no;senales_pluralistas=financialization;economia-politica-instituciones=class;historia-pensamiento-metodologia=financialization",
+      "access_status": "PUBLIC_ACCESS_VERIFIED",
+      "oa_status": "POR_VERIFICAR"
+    },
+    {
       "candidate_id": "CAND-378A063046B57974",
       "title": "La evasión fiscal y su efecto en la recaudación municipal en América Latina: una revisión sistemática",
       "source": "dialnet-articles-oai",
@@ -1158,6 +1301,32 @@
       "components": "editorial_decision=PUBLISHABLE;P=3.0;V=2.0;A=1.0;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=internacional-latinoamerica,trabajo-distribucion-bienestar;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
       "relevance_score": "32",
       "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,trabajo-distribucion-bienestar;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=chile;trabajo-distribucion-bienestar=labor,employment,wage",
+      "access_status": "PUBLIC_ACCESS_VERIFIED",
+      "oa_status": "POR_VERIFICAR"
+    },
+    {
+      "candidate_id": "CAND-612C9B763C8EC179",
+      "title": "La enseñanza superior en Publicidad en tiempos de la IA generativa: un cambio de paradigma",
+      "source": "dialnet-articles-oai",
+      "type": "paper",
+      "score": "7.0",
+      "decision": "PUBLISHABLE",
+      "components": "editorial_decision=PUBLISHABLE;P=3.0;V=2.0;A=1.0;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=economia-politica-instituciones,internacional-latinoamerica;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
+      "relevance_score": "30",
+      "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=economia-politica-instituciones,internacional-latinoamerica;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna;economia-politica-instituciones=institutions;internacional-latinoamerica=brazil",
+      "access_status": "PUBLIC_ACCESS_VERIFIED",
+      "oa_status": "POR_VERIFICAR"
+    },
+    {
+      "candidate_id": "CAND-CAC9BDEBDB4FC95A",
+      "title": "El (no)lugar que ocupan las teóricas clásicas en la enseñanza de la Sociología, las Ciencias Políticas, la Antropología y la Metodología en los estudios de grado de Ciencias Sociales y afines en las Instituciones Federales de Educación Superior (IFES) de Brasil",
+      "source": "dialnet-articles-oai",
+      "type": "paper",
+      "score": "7.0",
+      "decision": "PUBLISHABLE",
+      "components": "editorial_decision=PUBLISHABLE;P=3.0;V=2.0;A=1.0;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=economia-politica-instituciones,internacional-latinoamerica;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
+      "relevance_score": "38",
+      "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=economia-politica-instituciones,internacional-latinoamerica;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna;economia-politica-instituciones=institutions,instituciones;internacional-latinoamerica=brazil,brasil",
       "access_status": "PUBLIC_ACCESS_VERIFIED",
       "oa_status": "POR_VERIFICAR"
     },
@@ -1236,45 +1405,6 @@
       "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=1.0;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=internacional-latinoamerica,trabajo-distribucion-bienestar;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
       "relevance_score": "32",
       "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,trabajo-distribucion-bienestar;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=mexico,méxico;trabajo-distribucion-bienestar=labor",
-      "access_status": "PUBLIC_ACCESS_VERIFIED",
-      "oa_status": "POR_VERIFICAR"
-    },
-    {
-      "candidate_id": "CAND-4808F12660036DDB",
-      "title": "Capital de trabajo y la rentabilidad de las micro y pequeñas compañías, Zona 7, Ecuador",
-      "source": "dialnet-articles-oai",
-      "type": "paper",
-      "score": "6.0",
-      "decision": "REVIEW",
-      "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=1.0;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=trabajo-distribucion-bienestar,finanzas-sector-publico;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
-      "relevance_score": "31",
-      "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=trabajo-distribucion-bienestar,finanzas-sector-publico;anclas=financial,trabajo;pluralismo_rescate=no;senales_pluralistas=ninguna;trabajo-distribucion-bienestar=trabajo;finanzas-sector-publico=financial",
-      "access_status": "PUBLIC_ACCESS_VERIFIED",
-      "oa_status": "POR_VERIFICAR"
-    },
-    {
-      "candidate_id": "CAND-7B0E029C8F472A78",
-      "title": "Colegios de élite en Antofagasta: Caracterización y clasificación de la educación de élites regionales en chile",
-      "source": "dialnet-articles-oai",
-      "type": "paper",
-      "score": "6.0",
-      "decision": "REVIEW",
-      "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=1.0;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=internacional-latinoamerica,trabajo-distribucion-bienestar;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
-      "relevance_score": "32",
-      "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,trabajo-distribucion-bienestar;anclas=desigualdad;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=chile;trabajo-distribucion-bienestar=desigualdad",
-      "access_status": "PUBLIC_ACCESS_VERIFIED",
-      "oa_status": "POR_VERIFICAR"
-    },
-    {
-      "candidate_id": "CAND-C0A345B5E4636297",
-      "title": "El discurso de la cotidianeidad y los sentimientos en textos epistolares y de escribanía de la colonia en chile",
-      "source": "dialnet-articles-oai",
-      "type": "paper",
-      "score": "5.5",
-      "decision": "REVIEW",
-      "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=0.5;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=internacional-latinoamerica,economia-politica-instituciones;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
-      "relevance_score": "31",
-      "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,economia-politica-instituciones;anclas=económica;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=chile;economia-politica-instituciones=poder",
       "access_status": "PUBLIC_ACCESS_VERIFIED",
       "oa_status": "POR_VERIFICAR"
     }
