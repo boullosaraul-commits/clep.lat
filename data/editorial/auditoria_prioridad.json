@@ -1,51 +1,51 @@
 {
-  "generated_at": "2026-12-26T16:56:45+00:00",
-  "records": 11876,
-  "academic_records": 10029,
+  "generated_at": "2026-12-27T17:27:24+00:00",
+  "records": 11889,
+  "academic_records": 10048,
   "missing_editorial_score": 0,
   "buckets": {
-    "0_4_9": 9998,
-    "5_6_9": 26,
-    "7_8_9": 5
+    "0_4_9": 10017,
+    "5_6_9": 28,
+    "7_8_9": 3
   },
   "decisions": {
-    "INELIGIBLE": 845,
-    "THEMATIC_REJECTED": 7468,
+    "INELIGIBLE": 847,
+    "THEMATIC_REJECTED": 7485,
     "THEMATIC_REVIEW": 1685,
-    "REVIEW": 26,
-    "PUBLISHABLE": 5
+    "REVIEW": 28,
+    "PUBLISHABLE": 3
   },
   "by_source": {
     "academic_oai": {
       "0_4_9": 5846,
-      "5_6_9": 25,
-      "7_8_9": 5
+      "5_6_9": 27,
+      "7_8_9": 3
     },
     "crossref_academic": {
-      "0_4_9": 1010
+      "0_4_9": 1011
     },
     "doab_oai": {
-      "0_4_9": 2567
+      "0_4_9": 2579
     },
     "nep_report": {
-      "0_4_9": 575,
+      "0_4_9": 581,
       "5_6_9": 1
     }
   },
   "by_type": {
     "book": {
-      "0_4_9": 2567
+      "0_4_9": 2579
     },
     "chapter": {
-      "0_4_9": 659
+      "0_4_9": 660
     },
     "edition_translation": {
       "0_4_9": 102
     },
     "paper": {
-      "0_4_9": 5335,
-      "5_6_9": 26,
-      "7_8_9": 5
+      "0_4_9": 5341,
+      "5_6_9": 28,
+      "7_8_9": 3
     },
     "report": {
       "0_4_9": 1298
@@ -75,10 +75,10 @@
       "thematic_rescue": 1
     },
     "crossref-academic-novelties": {
-      "discovered": 1010,
+      "discovered": 1011,
       "thematic_rejected": 549,
       "thematic_review": 297,
-      "thematic_auto": 162,
+      "thematic_auto": 163,
       "access_verified": 4,
       "oa_evidence": 3,
       "thematic_rescue": 2
@@ -89,7 +89,7 @@
       "thematic_review": 579,
       "access_verified": 846,
       "thematic_auto": 205,
-      "publishable": 5
+      "publishable": 3
     },
     "dialnet-theses-oai": {
       "discovered": 17,
@@ -99,9 +99,9 @@
       "thematic_auto": 1
     },
     "doab-economics": {
-      "discovered": 2567,
-      "thematic_rejected": 2148,
-      "oa_evidence": 2567,
+      "discovered": 2579,
+      "thematic_rejected": 2160,
+      "oa_evidence": 2579,
       "access_verified": 32,
       "thematic_auto": 144,
       "thematic_review": 271,
@@ -197,12 +197,13 @@
       "thematic_review": 32
     },
     "nep-pke": {
-      "discovered": 11,
+      "discovered": 14,
       "thematic_review": 2,
       "access_verified": 5,
       "oa_evidence": 5,
       "thematic_rescue": 2,
-      "thematic_auto": 7
+      "thematic_auto": 8,
+      "thematic_rejected": 2
     },
     "nep-pub": {
       "discovered": 15,
@@ -213,18 +214,18 @@
       "thematic_auto": 2
     },
     "nep-tid": {
-      "discovered": 23,
+      "discovered": 26,
       "thematic_auto": 6,
       "access_verified": 2,
       "oa_evidence": 2,
       "thematic_review": 2,
-      "thematic_rejected": 15
+      "thematic_rejected": 18
     }
   },
   "health": {
-    "oa_pending": 8728,
-    "repec_metadata_pending": 1840,
-    "publishable": 5,
+    "oa_pending": 8747,
+    "repec_metadata_pending": 1834,
+    "publishable": 3,
     "pluralist_rescues_total": 10
   },
   "calibration_sample": {
@@ -362,19 +363,6 @@
     ],
     "regional_nonplural": [
       {
-        "candidate_id": "CAND-378A063046B57974",
-        "title": "La evasión fiscal y su efecto en la recaudación municipal en América Latina: una revisión sistemática",
-        "source": "dialnet-articles-oai",
-        "type": "paper",
-        "score": "7.0",
-        "decision": "PUBLISHABLE",
-        "components": "editorial_decision=PUBLISHABLE;P=3.0;V=2.0;A=1.0;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=internacional-latinoamerica,finanzas-sector-publico;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
-        "relevance_score": "35",
-        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,finanzas-sector-publico;anclas=economy;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=latin america,américa latina;finanzas-sector-publico=fiscal,fiscal",
-        "access_status": "PUBLIC_ACCESS_VERIFIED",
-        "oa_status": "POR_VERIFICAR"
-      },
-      {
         "candidate_id": "CAND-612C9B763C8EC179",
         "title": "La enseñanza superior en Publicidad en tiempos de la IA generativa: un cambio de paradigma",
         "source": "dialnet-articles-oai",
@@ -384,19 +372,6 @@
         "components": "editorial_decision=PUBLISHABLE;P=3.0;V=2.0;A=1.0;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=economia-politica-instituciones,internacional-latinoamerica;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
         "relevance_score": "30",
         "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=economia-politica-instituciones,internacional-latinoamerica;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna;economia-politica-instituciones=institutions;internacional-latinoamerica=brazil",
-        "access_status": "PUBLIC_ACCESS_VERIFIED",
-        "oa_status": "POR_VERIFICAR"
-      },
-      {
-        "candidate_id": "CAND-887684D3D8D7C66E",
-        "title": "Precarización, temporalidad y brechas generacionales del Cono Sur: Los casos de Chile y Uruguay (2010-2018).",
-        "source": "dialnet-articles-oai",
-        "type": "paper",
-        "score": "7.0",
-        "decision": "PUBLISHABLE",
-        "components": "editorial_decision=PUBLISHABLE;P=3.0;V=2.0;A=1.0;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=internacional-latinoamerica,trabajo-distribucion-bienestar;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
-        "relevance_score": "32",
-        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,trabajo-distribucion-bienestar;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=chile;trabajo-distribucion-bienestar=labor,employment,wage",
         "access_status": "PUBLIC_ACCESS_VERIFIED",
         "oa_status": "POR_VERIFICAR"
       },
@@ -427,6 +402,32 @@
         "oa_status": "POR_VERIFICAR"
       },
       {
+        "candidate_id": "CAND-378A063046B57974",
+        "title": "La evasión fiscal y su efecto en la recaudación municipal en América Latina: una revisión sistemática",
+        "source": "dialnet-articles-oai",
+        "type": "paper",
+        "score": "6.5",
+        "decision": "REVIEW",
+        "components": "editorial_decision=REVIEW;P=3.0;V=2.0;A=0.5;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=internacional-latinoamerica,finanzas-sector-publico;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
+        "relevance_score": "35",
+        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,finanzas-sector-publico;anclas=economy;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=latin america,américa latina;finanzas-sector-publico=fiscal,fiscal",
+        "access_status": "PUBLIC_ACCESS_VERIFIED",
+        "oa_status": "POR_VERIFICAR"
+      },
+      {
+        "candidate_id": "CAND-887684D3D8D7C66E",
+        "title": "Precarización, temporalidad y brechas generacionales del Cono Sur: Los casos de Chile y Uruguay (2010-2018).",
+        "source": "dialnet-articles-oai",
+        "type": "paper",
+        "score": "6.5",
+        "decision": "REVIEW",
+        "components": "editorial_decision=REVIEW;P=3.0;V=2.0;A=0.5;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=internacional-latinoamerica,trabajo-distribucion-bienestar;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
+        "relevance_score": "32",
+        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,trabajo-distribucion-bienestar;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=chile;trabajo-distribucion-bienestar=labor,employment,wage",
+        "access_status": "PUBLIC_ACCESS_VERIFIED",
+        "oa_status": "POR_VERIFICAR"
+      },
+      {
         "candidate_id": "CAND-A35F3F1B49A86C83",
         "title": "Correlation between appendicular skeletal muscle mass and quality of life and psychological well-being in non-institutionalized older adults in Chile — ES: Correlación entre la masa muscular esquelética y la calidad de vida y el bienestar psicológico en adultos mayores no institucionalizados en Chile",
         "source": "dialnet-articles-oai",
@@ -449,19 +450,6 @@
         "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=1.0;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=economia-politica-instituciones,produccion-reproduccion-sectorial;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
         "relevance_score": "32",
         "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=economia-politica-instituciones,produccion-reproduccion-sectorial;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna;economia-politica-instituciones=marx;produccion-reproduccion-sectorial=production system",
-        "access_status": "PUBLIC_ACCESS_VERIFIED",
-        "oa_status": "POR_VERIFICAR"
-      },
-      {
-        "candidate_id": "CAND-4808F12660036DDB",
-        "title": "Capital de trabajo y la rentabilidad de las micro y pequeñas compañías, Zona 7, Ecuador",
-        "source": "dialnet-articles-oai",
-        "type": "paper",
-        "score": "6.0",
-        "decision": "REVIEW",
-        "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=1.0;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=trabajo-distribucion-bienestar,finanzas-sector-publico;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
-        "relevance_score": "31",
-        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=trabajo-distribucion-bienestar,finanzas-sector-publico;anclas=financial,trabajo;pluralismo_rescate=no;senales_pluralistas=ninguna;trabajo-distribucion-bienestar=trabajo;finanzas-sector-publico=financial",
         "access_status": "PUBLIC_ACCESS_VERIFIED",
         "oa_status": "POR_VERIFICAR"
       },
@@ -531,19 +519,6 @@
         "oa_status": "POR_VERIFICAR"
       },
       {
-        "candidate_id": "CAND-E4357C8219C3B492",
-        "title": "La guerra (in)justa de Estados Unidos contra Venezuela: hegemonía, petróleo y geopolítica en el siglo XXI",
-        "source": "dialnet-articles-oai",
-        "type": "paper",
-        "score": "6.0",
-        "decision": "REVIEW",
-        "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=1.0;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=economia-politica-instituciones,internacional-latinoamerica;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
-        "relevance_score": "30",
-        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=economia-politica-instituciones,internacional-latinoamerica;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna;economia-politica-instituciones=power;internacional-latinoamerica=latin america",
-        "access_status": "PUBLIC_ACCESS_VERIFIED",
-        "oa_status": "POR_VERIFICAR"
-      },
-      {
         "candidate_id": "CAND-1C364496C1699568",
         "title": "La inestabilidad como norma: Por qué las constituciones latinoamericanas no perduran",
         "source": "dialnet-articles-oai",
@@ -596,6 +571,19 @@
         "oa_status": "POR_VERIFICAR"
       },
       {
+        "candidate_id": "CAND-4808F12660036DDB",
+        "title": "Capital de trabajo y la rentabilidad de las micro y pequeñas compañías, Zona 7, Ecuador",
+        "source": "dialnet-articles-oai",
+        "type": "paper",
+        "score": "5.5",
+        "decision": "REVIEW",
+        "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=0.5;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=trabajo-distribucion-bienestar,finanzas-sector-publico;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
+        "relevance_score": "31",
+        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=trabajo-distribucion-bienestar,finanzas-sector-publico;anclas=financial,trabajo;pluralismo_rescate=no;senales_pluralistas=ninguna;trabajo-distribucion-bienestar=trabajo;finanzas-sector-publico=financial",
+        "access_status": "PUBLIC_ACCESS_VERIFIED",
+        "oa_status": "POR_VERIFICAR"
+      },
+      {
         "candidate_id": "CAND-4A85D8DD7A2991C5",
         "title": "Política y cultura clásica en el Plan Perú (1810) de Manuel Lorenzo de Vidaurre",
         "source": "dialnet-articles-oai",
@@ -644,6 +632,19 @@
         "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=0.5;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=internacional-latinoamerica,economia-politica-instituciones;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
         "relevance_score": "31",
         "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,economia-politica-instituciones;anclas=económica;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=chile;economia-politica-instituciones=poder",
+        "access_status": "PUBLIC_ACCESS_VERIFIED",
+        "oa_status": "POR_VERIFICAR"
+      },
+      {
+        "candidate_id": "CAND-E4357C8219C3B492",
+        "title": "La guerra (in)justa de Estados Unidos contra Venezuela: hegemonía, petróleo y geopolítica en el siglo XXI",
+        "source": "dialnet-articles-oai",
+        "type": "paper",
+        "score": "5.5",
+        "decision": "REVIEW",
+        "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=0.5;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=economia-politica-instituciones,internacional-latinoamerica;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
+        "relevance_score": "30",
+        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=economia-politica-instituciones,internacional-latinoamerica;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna;economia-politica-instituciones=power;internacional-latinoamerica=latin america",
         "access_status": "PUBLIC_ACCESS_VERIFIED",
         "oa_status": "POR_VERIFICAR"
       },
@@ -1029,6 +1030,19 @@
         "oa_status": "POR_VERIFICAR"
       },
       {
+        "candidate_id": "CAND-378A063046B57974",
+        "title": "La evasión fiscal y su efecto en la recaudación municipal en América Latina: una revisión sistemática",
+        "source": "dialnet-articles-oai",
+        "type": "paper",
+        "score": "6.5",
+        "decision": "REVIEW",
+        "components": "editorial_decision=REVIEW;P=3.0;V=2.0;A=0.5;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=internacional-latinoamerica,finanzas-sector-publico;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
+        "relevance_score": "35",
+        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,finanzas-sector-publico;anclas=economy;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=latin america,américa latina;finanzas-sector-publico=fiscal,fiscal",
+        "access_status": "PUBLIC_ACCESS_VERIFIED",
+        "oa_status": "POR_VERIFICAR"
+      },
+      {
         "candidate_id": "CAND-76B3EF4728A0767F",
         "title": "Otro pasado para Villa Elisa. Fábrica de memorias, una estrategia de transmisión intergeneracional de memorias obreras",
         "source": "dialnet-articles-oai",
@@ -1038,6 +1052,19 @@
         "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=0.5;O=0.0;R=1.0;H=1.0;freshness=bounded_stream_detection;areas=economia-politica-instituciones,historia-pensamiento-metodologia;plural_explicit=ninguna;plural_concepts=financialization;plural_history=ninguna",
         "relevance_score": "30",
         "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=economia-politica-instituciones,historia-pensamiento-metodologia;anclas=economy;pluralismo_rescate=no;senales_pluralistas=financialization;economia-politica-instituciones=class;historia-pensamiento-metodologia=financialization",
+        "access_status": "PUBLIC_ACCESS_VERIFIED",
+        "oa_status": "POR_VERIFICAR"
+      },
+      {
+        "candidate_id": "CAND-887684D3D8D7C66E",
+        "title": "Precarización, temporalidad y brechas generacionales del Cono Sur: Los casos de Chile y Uruguay (2010-2018).",
+        "source": "dialnet-articles-oai",
+        "type": "paper",
+        "score": "6.5",
+        "decision": "REVIEW",
+        "components": "editorial_decision=REVIEW;P=3.0;V=2.0;A=0.5;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=internacional-latinoamerica,trabajo-distribucion-bienestar;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
+        "relevance_score": "32",
+        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,trabajo-distribucion-bienestar;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=chile;trabajo-distribucion-bienestar=labor,employment,wage",
         "access_status": "PUBLIC_ACCESS_VERIFIED",
         "oa_status": "POR_VERIFICAR"
       },
@@ -1092,19 +1119,6 @@
         "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=macroeconomia-dinero,internacional-latinoamerica,finanzas-sector-publico;anclas=economy,monetary,financial,trade;pluralismo_rescate=no;senales_pluralistas=ninguna;macroeconomia-dinero=monetary;internacional-latinoamerica=trade;finanzas-sector-publico=financial",
         "access_status": "PUBLIC_ACCESS_VERIFIED",
         "oa_status": "VERIFICADO_FUENTE"
-      },
-      {
-        "candidate_id": "CAND-4808F12660036DDB",
-        "title": "Capital de trabajo y la rentabilidad de las micro y pequeñas compañías, Zona 7, Ecuador",
-        "source": "dialnet-articles-oai",
-        "type": "paper",
-        "score": "6.0",
-        "decision": "REVIEW",
-        "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=1.0;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=trabajo-distribucion-bienestar,finanzas-sector-publico;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
-        "relevance_score": "31",
-        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=trabajo-distribucion-bienestar,finanzas-sector-publico;anclas=financial,trabajo;pluralismo_rescate=no;senales_pluralistas=ninguna;trabajo-distribucion-bienestar=trabajo;finanzas-sector-publico=financial",
-        "access_status": "PUBLIC_ACCESS_VERIFIED",
-        "oa_status": "POR_VERIFICAR"
       },
       {
         "candidate_id": "CAND-4A7B14C83732EE3F",
@@ -1185,19 +1199,6 @@
         "oa_status": "POR_VERIFICAR"
       },
       {
-        "candidate_id": "CAND-E4357C8219C3B492",
-        "title": "La guerra (in)justa de Estados Unidos contra Venezuela: hegemonía, petróleo y geopolítica en el siglo XXI",
-        "source": "dialnet-articles-oai",
-        "type": "paper",
-        "score": "6.0",
-        "decision": "REVIEW",
-        "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=1.0;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=economia-politica-instituciones,internacional-latinoamerica;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
-        "relevance_score": "30",
-        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=economia-politica-instituciones,internacional-latinoamerica;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna;economia-politica-instituciones=power;internacional-latinoamerica=latin america",
-        "access_status": "PUBLIC_ACCESS_VERIFIED",
-        "oa_status": "POR_VERIFICAR"
-      },
-      {
         "candidate_id": "CAND-1C364496C1699568",
         "title": "La inestabilidad como norma: Por qué las constituciones latinoamericanas no perduran",
         "source": "dialnet-articles-oai",
@@ -1263,6 +1264,19 @@
         "oa_status": "POR_VERIFICAR"
       },
       {
+        "candidate_id": "CAND-4808F12660036DDB",
+        "title": "Capital de trabajo y la rentabilidad de las micro y pequeñas compañías, Zona 7, Ecuador",
+        "source": "dialnet-articles-oai",
+        "type": "paper",
+        "score": "5.5",
+        "decision": "REVIEW",
+        "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=0.5;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=trabajo-distribucion-bienestar,finanzas-sector-publico;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
+        "relevance_score": "31",
+        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=trabajo-distribucion-bienestar,finanzas-sector-publico;anclas=financial,trabajo;pluralismo_rescate=no;senales_pluralistas=ninguna;trabajo-distribucion-bienestar=trabajo;finanzas-sector-publico=financial",
+        "access_status": "PUBLIC_ACCESS_VERIFIED",
+        "oa_status": "POR_VERIFICAR"
+      },
+      {
         "candidate_id": "CAND-4A85D8DD7A2991C5",
         "title": "Política y cultura clásica en el Plan Perú (1810) de Manuel Lorenzo de Vidaurre",
         "source": "dialnet-articles-oai",
@@ -1313,19 +1327,6 @@
         "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,economia-politica-instituciones;anclas=económica;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=chile;economia-politica-instituciones=poder",
         "access_status": "PUBLIC_ACCESS_VERIFIED",
         "oa_status": "POR_VERIFICAR"
-      },
-      {
-        "candidate_id": "CAND-E5B77B09DC53B357",
-        "title": "Art Déco en Argentina",
-        "source": "dialnet-articles-oai",
-        "type": "paper",
-        "score": "5.5",
-        "decision": "REVIEW",
-        "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=0.5;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=internacional-latinoamerica,desarrollo-estructura;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
-        "relevance_score": "33",
-        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,desarrollo-estructura;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=argentina;desarrollo-estructura=industrialization",
-        "access_status": "PUBLIC_ACCESS_VERIFIED",
-        "oa_status": "POR_VERIFICAR"
       }
     ]
   },
@@ -1340,32 +1341,6 @@
       "components": "editorial_decision=PUBLISHABLE;P=3.0;V=2.0;A=1.0;O=0.0;R=1.0;H=1.0;freshness=bounded_stream_detection;areas=economia-politica-instituciones,historia-pensamiento-metodologia,internacional-latinoamerica,trabajo-distribucion-bienestar;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=political economy",
       "relevance_score": "53",
       "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=economia-politica-instituciones,historia-pensamiento-metodologia,internacional-latinoamerica,trabajo-distribucion-bienestar;anclas=economic,economy,political economy;pluralismo_rescate=no;senales_pluralistas=political economy;economia-politica-instituciones=political economy;historia-pensamiento-metodologia=political economy;internacional-latinoamerica=argentina,colombia;trabajo-distribucion-bienestar=employment",
-      "access_status": "PUBLIC_ACCESS_VERIFIED",
-      "oa_status": "POR_VERIFICAR"
-    },
-    {
-      "candidate_id": "CAND-378A063046B57974",
-      "title": "La evasión fiscal y su efecto en la recaudación municipal en América Latina: una revisión sistemática",
-      "source": "dialnet-articles-oai",
-      "type": "paper",
-      "score": "7.0",
-      "decision": "PUBLISHABLE",
-      "components": "editorial_decision=PUBLISHABLE;P=3.0;V=2.0;A=1.0;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=internacional-latinoamerica,finanzas-sector-publico;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
-      "relevance_score": "35",
-      "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,finanzas-sector-publico;anclas=economy;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=latin america,américa latina;finanzas-sector-publico=fiscal,fiscal",
-      "access_status": "PUBLIC_ACCESS_VERIFIED",
-      "oa_status": "POR_VERIFICAR"
-    },
-    {
-      "candidate_id": "CAND-887684D3D8D7C66E",
-      "title": "Precarización, temporalidad y brechas generacionales del Cono Sur: Los casos de Chile y Uruguay (2010-2018).",
-      "source": "dialnet-articles-oai",
-      "type": "paper",
-      "score": "7.0",
-      "decision": "PUBLISHABLE",
-      "components": "editorial_decision=PUBLISHABLE;P=3.0;V=2.0;A=1.0;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=internacional-latinoamerica,trabajo-distribucion-bienestar;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
-      "relevance_score": "32",
-      "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,trabajo-distribucion-bienestar;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=chile;trabajo-distribucion-bienestar=labor,employment,wage",
       "access_status": "PUBLIC_ACCESS_VERIFIED",
       "oa_status": "POR_VERIFICAR"
     },
@@ -1461,6 +1436,32 @@
       "oa_status": "POR_VERIFICAR"
     },
     {
+      "candidate_id": "CAND-378A063046B57974",
+      "title": "La evasión fiscal y su efecto en la recaudación municipal en América Latina: una revisión sistemática",
+      "source": "dialnet-articles-oai",
+      "type": "paper",
+      "score": "6.5",
+      "decision": "REVIEW",
+      "components": "editorial_decision=REVIEW;P=3.0;V=2.0;A=0.5;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=internacional-latinoamerica,finanzas-sector-publico;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
+      "relevance_score": "35",
+      "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,finanzas-sector-publico;anclas=economy;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=latin america,américa latina;finanzas-sector-publico=fiscal,fiscal",
+      "access_status": "PUBLIC_ACCESS_VERIFIED",
+      "oa_status": "POR_VERIFICAR"
+    },
+    {
+      "candidate_id": "CAND-887684D3D8D7C66E",
+      "title": "Precarización, temporalidad y brechas generacionales del Cono Sur: Los casos de Chile y Uruguay (2010-2018).",
+      "source": "dialnet-articles-oai",
+      "type": "paper",
+      "score": "6.5",
+      "decision": "REVIEW",
+      "components": "editorial_decision=REVIEW;P=3.0;V=2.0;A=0.5;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=internacional-latinoamerica,trabajo-distribucion-bienestar;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
+      "relevance_score": "32",
+      "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,trabajo-distribucion-bienestar;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=chile;trabajo-distribucion-bienestar=labor,employment,wage",
+      "access_status": "PUBLIC_ACCESS_VERIFIED",
+      "oa_status": "POR_VERIFICAR"
+    },
+    {
       "candidate_id": "CAND-43948BCC486176BE",
       "title": "Optimal monetary and exchange rate frameworks for commodity-exposed economies",
       "source": "nep-mon",
@@ -1474,15 +1475,15 @@
       "oa_status": "VERIFICADO_FUENTE"
     },
     {
-      "candidate_id": "CAND-4808F12660036DDB",
-      "title": "Capital de trabajo y la rentabilidad de las micro y pequeñas compañías, Zona 7, Ecuador",
+      "candidate_id": "CAND-B30C1238E87504CB",
+      "title": "Creación y consolidación del archivo del Museo Nacional de las Intervenciones, Ciudad de México",
       "source": "dialnet-articles-oai",
       "type": "paper",
       "score": "6.0",
       "decision": "REVIEW",
-      "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=1.0;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=trabajo-distribucion-bienestar,finanzas-sector-publico;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
-      "relevance_score": "31",
-      "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=trabajo-distribucion-bienestar,finanzas-sector-publico;anclas=financial,trabajo;pluralismo_rescate=no;senales_pluralistas=ninguna;trabajo-distribucion-bienestar=trabajo;finanzas-sector-publico=financial",
+      "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=1.0;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=internacional-latinoamerica,economia-politica-instituciones;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
+      "relevance_score": "34",
+      "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,economia-politica-instituciones;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=méxico;economia-politica-instituciones=institutions",
       "access_status": "PUBLIC_ACCESS_VERIFIED",
       "oa_status": "POR_VERIFICAR"
     }
