@@ -1,54 +1,54 @@
 {
-  "generated_at": "2026-12-27T17:27:24+00:00",
-  "records": 11889,
-  "academic_records": 10048,
+  "generated_at": "2026-12-28T21:33:27+00:00",
+  "records": 12009,
+  "academic_records": 10174,
   "missing_editorial_score": 0,
   "buckets": {
-    "0_4_9": 10017,
-    "5_6_9": 28,
+    "0_4_9": 10146,
+    "5_6_9": 25,
     "7_8_9": 3
   },
   "decisions": {
-    "INELIGIBLE": 847,
-    "THEMATIC_REJECTED": 7485,
-    "THEMATIC_REVIEW": 1685,
-    "REVIEW": 28,
+    "INELIGIBLE": 865,
+    "THEMATIC_REJECTED": 7580,
+    "THEMATIC_REVIEW": 1701,
+    "REVIEW": 25,
     "PUBLISHABLE": 3
   },
   "by_source": {
     "academic_oai": {
-      "0_4_9": 5846,
-      "5_6_9": 27,
+      "0_4_9": 5849,
+      "5_6_9": 24,
       "7_8_9": 3
     },
     "crossref_academic": {
-      "0_4_9": 1011
+      "0_4_9": 1014
     },
     "doab_oai": {
-      "0_4_9": 2579
+      "0_4_9": 2696
     },
     "nep_report": {
-      "0_4_9": 581,
+      "0_4_9": 587,
       "5_6_9": 1
     }
   },
   "by_type": {
     "book": {
-      "0_4_9": 2579
+      "0_4_9": 2696
     },
     "chapter": {
-      "0_4_9": 660
+      "0_4_9": 662
     },
     "edition_translation": {
       "0_4_9": 102
     },
     "paper": {
-      "0_4_9": 5341,
-      "5_6_9": 28,
+      "0_4_9": 5350,
+      "5_6_9": 25,
       "7_8_9": 3
     },
     "report": {
-      "0_4_9": 1298
+      "0_4_9": 1299
     },
     "special_issue": {
       "0_4_9": 4
@@ -75,10 +75,10 @@
       "thematic_rescue": 1
     },
     "crossref-academic-novelties": {
-      "discovered": 1011,
-      "thematic_rejected": 549,
-      "thematic_review": 297,
-      "thematic_auto": 163,
+      "discovered": 1014,
+      "thematic_rejected": 550,
+      "thematic_review": 298,
+      "thematic_auto": 164,
       "access_verified": 4,
       "oa_evidence": 3,
       "thematic_rescue": 2
@@ -87,7 +87,7 @@
       "discovered": 4850,
       "thematic_rejected": 4066,
       "thematic_review": 579,
-      "access_verified": 846,
+      "access_verified": 848,
       "thematic_auto": 205,
       "publishable": 3
     },
@@ -99,12 +99,12 @@
       "thematic_auto": 1
     },
     "doab-economics": {
-      "discovered": 2579,
-      "thematic_rejected": 2160,
-      "oa_evidence": 2579,
-      "access_verified": 32,
-      "thematic_auto": 144,
-      "thematic_review": 271,
+      "discovered": 2696,
+      "thematic_rejected": 2254,
+      "oa_evidence": 2696,
+      "access_verified": 33,
+      "thematic_auto": 154,
+      "thematic_review": 284,
       "thematic_rescue": 4
     },
     "nep-dev": {
@@ -189,12 +189,12 @@
       "thematic_rejected": 42
     },
     "nep-mon": {
-      "discovered": 115,
-      "thematic_auto": 68,
+      "discovered": 121,
+      "thematic_auto": 72,
       "access_verified": 28,
       "oa_evidence": 28,
       "thematic_rejected": 15,
-      "thematic_review": 32
+      "thematic_review": 34
     },
     "nep-pke": {
       "discovered": 14,
@@ -223,8 +223,8 @@
     }
   },
   "health": {
-    "oa_pending": 8747,
-    "repec_metadata_pending": 1834,
+    "oa_pending": 8870,
+    "repec_metadata_pending": 1828,
     "publishable": 3,
     "pluralist_rescues_total": 10
   },
@@ -519,6 +519,19 @@
         "oa_status": "POR_VERIFICAR"
       },
       {
+        "candidate_id": "CAND-EF44D56380A5C512",
+        "title": "Inteligencia artificial para la predicción de presupuestos financieros: Las redes neuronales marcan el camino",
+        "source": "dialnet-articles-oai",
+        "type": "paper",
+        "score": "6.0",
+        "decision": "REVIEW",
+        "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=1.0;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=macroeconomia-dinero,internacional-latinoamerica,finanzas-sector-publico;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
+        "relevance_score": "42",
+        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=macroeconomia-dinero,internacional-latinoamerica,finanzas-sector-publico;anclas=financial;pluralismo_rescate=no;senales_pluralistas=ninguna;macroeconomia-dinero=inflation;internacional-latinoamerica=latin american,mexico;finanzas-sector-publico=financial,fiscal,fiscal",
+        "access_status": "PUBLIC_ACCESS_VERIFIED",
+        "oa_status": "POR_VERIFICAR"
+      },
+      {
         "candidate_id": "CAND-1C364496C1699568",
         "title": "La inestabilidad como norma: Por qué las constituciones latinoamericanas no perduran",
         "source": "dialnet-articles-oai",
@@ -554,19 +567,6 @@
         "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=0.5;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=internacional-latinoamerica,economia-politica-instituciones;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
         "relevance_score": "31",
         "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,economia-politica-instituciones;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=chile;economia-politica-instituciones=instituciones",
-        "access_status": "PUBLIC_ACCESS_VERIFIED",
-        "oa_status": "POR_VERIFICAR"
-      },
-      {
-        "candidate_id": "CAND-447472EC33EC2FB3",
-        "title": "Chocolate museums in Mexico: Organizational management and their contribution to cultural tourism — ES: Museos de chocolate en México: Gestión organizacional y su contribución al turismo cultural",
-        "source": "dialnet-articles-oai",
-        "type": "paper",
-        "score": "5.5",
-        "decision": "REVIEW",
-        "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=0.5;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=internacional-latinoamerica,economia-politica-instituciones;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
-        "relevance_score": "34",
-        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,economia-politica-instituciones;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=mexico,méxico;economia-politica-instituciones=institutions",
         "access_status": "PUBLIC_ACCESS_VERIFIED",
         "oa_status": "POR_VERIFICAR"
       },
@@ -623,19 +623,6 @@
         "oa_status": "POR_VERIFICAR"
       },
       {
-        "candidate_id": "CAND-C0A345B5E4636297",
-        "title": "El discurso de la cotidianeidad y los sentimientos en textos epistolares y de escribanía de la colonia en chile",
-        "source": "dialnet-articles-oai",
-        "type": "paper",
-        "score": "5.5",
-        "decision": "REVIEW",
-        "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=0.5;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=internacional-latinoamerica,economia-politica-instituciones;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
-        "relevance_score": "31",
-        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,economia-politica-instituciones;anclas=económica;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=chile;economia-politica-instituciones=poder",
-        "access_status": "PUBLIC_ACCESS_VERIFIED",
-        "oa_status": "POR_VERIFICAR"
-      },
-      {
         "candidate_id": "CAND-E4357C8219C3B492",
         "title": "La guerra (in)justa de Estados Unidos contra Venezuela: hegemonía, petróleo y geopolítica en el siglo XXI",
         "source": "dialnet-articles-oai",
@@ -658,19 +645,6 @@
         "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=0.5;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=internacional-latinoamerica,desarrollo-estructura;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
         "relevance_score": "33",
         "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,desarrollo-estructura;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=argentina;desarrollo-estructura=industrialization",
-        "access_status": "PUBLIC_ACCESS_VERIFIED",
-        "oa_status": "POR_VERIFICAR"
-      },
-      {
-        "candidate_id": "CAND-F26BFF3EBBDC7D02",
-        "title": "Sandbox regulatorio y fintech en Perú: ¿innovación financiera o barrera invisible?",
-        "source": "dialnet-articles-oai",
-        "type": "paper",
-        "score": "5.5",
-        "decision": "REVIEW",
-        "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=0.5;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=internacional-latinoamerica,finanzas-sector-publico;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
-        "relevance_score": "31",
-        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,finanzas-sector-publico;anclas=finance,financial;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=colombia,peru,perú;finanzas-sector-publico=finance,financial,banking",
         "access_status": "PUBLIC_ACCESS_VERIFIED",
         "oa_status": "POR_VERIFICAR"
       }
@@ -1199,6 +1173,19 @@
         "oa_status": "POR_VERIFICAR"
       },
       {
+        "candidate_id": "CAND-EF44D56380A5C512",
+        "title": "Inteligencia artificial para la predicción de presupuestos financieros: Las redes neuronales marcan el camino",
+        "source": "dialnet-articles-oai",
+        "type": "paper",
+        "score": "6.0",
+        "decision": "REVIEW",
+        "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=1.0;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=macroeconomia-dinero,internacional-latinoamerica,finanzas-sector-publico;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
+        "relevance_score": "42",
+        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=macroeconomia-dinero,internacional-latinoamerica,finanzas-sector-publico;anclas=financial;pluralismo_rescate=no;senales_pluralistas=ninguna;macroeconomia-dinero=inflation;internacional-latinoamerica=latin american,mexico;finanzas-sector-publico=financial,fiscal,fiscal",
+        "access_status": "PUBLIC_ACCESS_VERIFIED",
+        "oa_status": "POR_VERIFICAR"
+      },
+      {
         "candidate_id": "CAND-1C364496C1699568",
         "title": "La inestabilidad como norma: Por qué las constituciones latinoamericanas no perduran",
         "source": "dialnet-articles-oai",
@@ -1208,19 +1195,6 @@
         "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=0.5;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=economia-politica-instituciones,internacional-latinoamerica;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
         "relevance_score": "30",
         "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=economia-politica-instituciones,internacional-latinoamerica;anclas=economic;pluralismo_rescate=no;senales_pluralistas=ninguna;economia-politica-instituciones=institutions;internacional-latinoamerica=latin america,latin american",
-        "access_status": "PUBLIC_ACCESS_VERIFIED",
-        "oa_status": "POR_VERIFICAR"
-      },
-      {
-        "candidate_id": "CAND-236226F0B06E8C82",
-        "title": "El modelo de centro de incubación en las universidades: impulsando la innovación empresarial y la transferencia de tecnología",
-        "source": "dialnet-articles-oai",
-        "type": "paper",
-        "score": "5.5",
-        "decision": "REVIEW",
-        "components": "editorial_decision=REVIEW;P=3.0;V=2.0;A=0.5;O=0.0;R=0.0;H=0.0;freshness=bounded_stream_detection;areas=economia-politica-instituciones,trabajo-distribucion-bienestar;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
-        "relevance_score": "30",
-        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=economia-politica-instituciones,trabajo-distribucion-bienestar;anclas=económico,económica;pluralismo_rescate=no;senales_pluralistas=ninguna;exclusiones=literatura;economia-politica-instituciones=instituciones;trabajo-distribucion-bienestar=empleo",
         "access_status": "PUBLIC_ACCESS_VERIFIED",
         "oa_status": "POR_VERIFICAR"
       },
@@ -1247,19 +1221,6 @@
         "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=0.5;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=internacional-latinoamerica,economia-politica-instituciones;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
         "relevance_score": "31",
         "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,economia-politica-instituciones;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=chile;economia-politica-instituciones=instituciones",
-        "access_status": "PUBLIC_ACCESS_VERIFIED",
-        "oa_status": "POR_VERIFICAR"
-      },
-      {
-        "candidate_id": "CAND-447472EC33EC2FB3",
-        "title": "Chocolate museums in Mexico: Organizational management and their contribution to cultural tourism — ES: Museos de chocolate en México: Gestión organizacional y su contribución al turismo cultural",
-        "source": "dialnet-articles-oai",
-        "type": "paper",
-        "score": "5.5",
-        "decision": "REVIEW",
-        "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=0.5;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=internacional-latinoamerica,economia-politica-instituciones;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
-        "relevance_score": "34",
-        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,economia-politica-instituciones;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=mexico,méxico;economia-politica-instituciones=institutions",
         "access_status": "PUBLIC_ACCESS_VERIFIED",
         "oa_status": "POR_VERIFICAR"
       },
@@ -1316,15 +1277,28 @@
         "oa_status": "POR_VERIFICAR"
       },
       {
-        "candidate_id": "CAND-C0A345B5E4636297",
-        "title": "El discurso de la cotidianeidad y los sentimientos en textos epistolares y de escribanía de la colonia en chile",
+        "candidate_id": "CAND-E4357C8219C3B492",
+        "title": "La guerra (in)justa de Estados Unidos contra Venezuela: hegemonía, petróleo y geopolítica en el siglo XXI",
         "source": "dialnet-articles-oai",
         "type": "paper",
         "score": "5.5",
         "decision": "REVIEW",
-        "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=0.5;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=internacional-latinoamerica,economia-politica-instituciones;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
-        "relevance_score": "31",
-        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,economia-politica-instituciones;anclas=económica;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=chile;economia-politica-instituciones=poder",
+        "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=0.5;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=economia-politica-instituciones,internacional-latinoamerica;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
+        "relevance_score": "30",
+        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=economia-politica-instituciones,internacional-latinoamerica;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna;economia-politica-instituciones=power;internacional-latinoamerica=latin america",
+        "access_status": "PUBLIC_ACCESS_VERIFIED",
+        "oa_status": "POR_VERIFICAR"
+      },
+      {
+        "candidate_id": "CAND-E5B77B09DC53B357",
+        "title": "Art Déco en Argentina",
+        "source": "dialnet-articles-oai",
+        "type": "paper",
+        "score": "5.5",
+        "decision": "REVIEW",
+        "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=0.5;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=internacional-latinoamerica,desarrollo-estructura;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
+        "relevance_score": "33",
+        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,desarrollo-estructura;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=argentina;desarrollo-estructura=industrialization",
         "access_status": "PUBLIC_ACCESS_VERIFIED",
         "oa_status": "POR_VERIFICAR"
       }
