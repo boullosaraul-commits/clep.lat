@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-28T21:33:27+00:00",
-  "records": 12009,
-  "academic_records": 10174,
+  "generated_at": "2026-12-29T18:52:20+00:00",
+  "records": 12011,
+  "academic_records": 10181,
   "missing_editorial_score": 0,
   "buckets": {
-    "0_4_9": 10146,
+    "0_4_9": 10152,
     "5_6_9": 25,
-    "7_8_9": 3
+    "7_8_9": 4
   },
   "decisions": {
-    "INELIGIBLE": 865,
-    "THEMATIC_REJECTED": 7580,
-    "THEMATIC_REVIEW": 1701,
+    "INELIGIBLE": 868,
+    "THEMATIC_REJECTED": 7581,
+    "THEMATIC_REVIEW": 1703,
     "REVIEW": 25,
-    "PUBLISHABLE": 3
+    "PUBLISHABLE": 4
   },
   "by_source": {
     "academic_oai": {
-      "0_4_9": 5849,
+      "0_4_9": 5850,
       "5_6_9": 24,
-      "7_8_9": 3
+      "7_8_9": 4
     },
     "crossref_academic": {
       "0_4_9": 1014
@@ -28,7 +28,7 @@
       "0_4_9": 2696
     },
     "nep_report": {
-      "0_4_9": 587,
+      "0_4_9": 592,
       "5_6_9": 1
     }
   },
@@ -43,12 +43,12 @@
       "0_4_9": 102
     },
     "paper": {
-      "0_4_9": 5350,
+      "0_4_9": 5354,
       "5_6_9": 25,
-      "7_8_9": 3
+      "7_8_9": 4
     },
     "report": {
-      "0_4_9": 1299
+      "0_4_9": 1301
     },
     "special_issue": {
       "0_4_9": 4
@@ -59,11 +59,11 @@
   },
   "source_funnel": {
     "cepal-oai-publications": {
-      "discovered": 703,
+      "discovered": 705,
       "thematic_rejected": 256,
-      "thematic_review": 286,
+      "thematic_review": 287,
       "access_verified": 185,
-      "thematic_auto": 161
+      "thematic_auto": 162
     },
     "clacso-repository-oai": {
       "discovered": 306,
@@ -87,9 +87,9 @@
       "discovered": 4850,
       "thematic_rejected": 4066,
       "thematic_review": 579,
-      "access_verified": 848,
+      "access_verified": 854,
       "thematic_auto": 205,
-      "publishable": 3
+      "publishable": 4
     },
     "dialnet-theses-oai": {
       "discovered": 17,
@@ -189,12 +189,12 @@
       "thematic_rejected": 42
     },
     "nep-mon": {
-      "discovered": 121,
-      "thematic_auto": 72,
+      "discovered": 126,
+      "thematic_auto": 75,
       "access_verified": 28,
       "oa_evidence": 28,
-      "thematic_rejected": 15,
-      "thematic_review": 34
+      "thematic_rejected": 16,
+      "thematic_review": 35
     },
     "nep-pke": {
       "discovered": 14,
@@ -223,9 +223,9 @@
     }
   },
   "health": {
-    "oa_pending": 8870,
-    "repec_metadata_pending": 1828,
-    "publishable": 3,
+    "oa_pending": 8871,
+    "repec_metadata_pending": 1823,
+    "publishable": 4,
     "pluralist_rescues_total": 10
   },
   "calibration_sample": {
@@ -1332,6 +1332,19 @@
       "oa_status": "POR_VERIFICAR"
     },
     {
+      "candidate_id": "CAND-225BD47F5A405583",
+      "title": "La crítica cultural en tiempos de neoliberalismo. Entrevista a Alberto Santamaría",
+      "source": "dialnet-articles-oai",
+      "type": "paper",
+      "score": "7.0",
+      "decision": "PUBLISHABLE",
+      "components": "editorial_decision=PUBLISHABLE;P=3.0;V=1.0;A=1.0;O=0.0;R=0.0;H=2.0;freshness=bounded_stream_detection;areas=economia-politica-instituciones,historia-pensamiento-metodologia;plural_explicit=marxista;plural_concepts=ninguna;plural_history=ninguna",
+      "relevance_score": "30",
+      "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=economia-politica-instituciones,historia-pensamiento-metodologia;anclas=capitalismo;pluralismo_rescate=no;senales_pluralistas=marxista;economia-politica-instituciones=capitalismo;historia-pensamiento-metodologia=marxista",
+      "access_status": "PUBLIC_ACCESS_VERIFIED",
+      "oa_status": "POR_VERIFICAR"
+    },
+    {
       "candidate_id": "CAND-CAC9BDEBDB4FC95A",
       "title": "El (no)lugar que ocupan las teóricas clásicas en la enseñanza de la Sociología, las Ciencias Políticas, la Antropología y la Metodología en los estudios de grado de Ciencias Sociales y afines en las Instituciones Federales de Educación Superior (IFES) de Brasil",
       "source": "dialnet-articles-oai",
@@ -1447,19 +1460,6 @@
       "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=macroeconomia-dinero,internacional-latinoamerica,finanzas-sector-publico;anclas=economy,monetary,financial,trade;pluralismo_rescate=no;senales_pluralistas=ninguna;macroeconomia-dinero=monetary;internacional-latinoamerica=trade;finanzas-sector-publico=financial",
       "access_status": "PUBLIC_ACCESS_VERIFIED",
       "oa_status": "VERIFICADO_FUENTE"
-    },
-    {
-      "candidate_id": "CAND-B30C1238E87504CB",
-      "title": "Creación y consolidación del archivo del Museo Nacional de las Intervenciones, Ciudad de México",
-      "source": "dialnet-articles-oai",
-      "type": "paper",
-      "score": "6.0",
-      "decision": "REVIEW",
-      "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=1.0;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=internacional-latinoamerica,economia-politica-instituciones;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
-      "relevance_score": "34",
-      "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,economia-politica-instituciones;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=méxico;economia-politica-instituciones=institutions",
-      "access_status": "PUBLIC_ACCESS_VERIFIED",
-      "oa_status": "POR_VERIFICAR"
     }
   ]
 }
