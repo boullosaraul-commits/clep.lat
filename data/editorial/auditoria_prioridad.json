@@ -1,54 +1,54 @@
 {
-  "generated_at": "2026-12-29T18:52:20+00:00",
-  "records": 12011,
-  "academic_records": 10181,
+  "generated_at": "2026-12-30T23:08:57+00:00",
+  "records": 12062,
+  "academic_records": 10202,
   "missing_editorial_score": 0,
   "buckets": {
-    "0_4_9": 10152,
-    "5_6_9": 25,
+    "0_4_9": 10171,
+    "5_6_9": 27,
     "7_8_9": 4
   },
   "decisions": {
-    "INELIGIBLE": 868,
-    "THEMATIC_REJECTED": 7581,
-    "THEMATIC_REVIEW": 1703,
-    "REVIEW": 25,
+    "INELIGIBLE": 869,
+    "THEMATIC_REJECTED": 7594,
+    "THEMATIC_REVIEW": 1708,
+    "REVIEW": 27,
     "PUBLISHABLE": 4
   },
   "by_source": {
     "academic_oai": {
-      "0_4_9": 5850,
-      "5_6_9": 24,
+      "0_4_9": 5851,
+      "5_6_9": 26,
       "7_8_9": 4
     },
     "crossref_academic": {
-      "0_4_9": 1014
+      "0_4_9": 1025
     },
     "doab_oai": {
-      "0_4_9": 2696
+      "0_4_9": 2698
     },
     "nep_report": {
-      "0_4_9": 592,
+      "0_4_9": 597,
       "5_6_9": 1
     }
   },
   "by_type": {
     "book": {
-      "0_4_9": 2696
+      "0_4_9": 2698
     },
     "chapter": {
-      "0_4_9": 662
+      "0_4_9": 670
     },
     "edition_translation": {
       "0_4_9": 102
     },
     "paper": {
-      "0_4_9": 5354,
-      "5_6_9": 25,
+      "0_4_9": 5357,
+      "5_6_9": 27,
       "7_8_9": 4
     },
     "report": {
-      "0_4_9": 1301
+      "0_4_9": 1307
     },
     "special_issue": {
       "0_4_9": 4
@@ -59,11 +59,11 @@
   },
   "source_funnel": {
     "cepal-oai-publications": {
-      "discovered": 705,
-      "thematic_rejected": 256,
-      "thematic_review": 287,
+      "discovered": 708,
+      "thematic_rejected": 257,
+      "thematic_review": 288,
       "access_verified": 185,
-      "thematic_auto": 162
+      "thematic_auto": 163
     },
     "clacso-repository-oai": {
       "discovered": 306,
@@ -75,10 +75,10 @@
       "thematic_rescue": 1
     },
     "crossref-academic-novelties": {
-      "discovered": 1014,
-      "thematic_rejected": 550,
-      "thematic_review": 298,
-      "thematic_auto": 164,
+      "discovered": 1025,
+      "thematic_rejected": 558,
+      "thematic_review": 299,
+      "thematic_auto": 166,
       "access_verified": 4,
       "oa_evidence": 3,
       "thematic_rescue": 2
@@ -87,7 +87,7 @@
       "discovered": 4850,
       "thematic_rejected": 4066,
       "thematic_review": 579,
-      "access_verified": 854,
+      "access_verified": 860,
       "thematic_auto": 205,
       "publishable": 4
     },
@@ -99,9 +99,9 @@
       "thematic_auto": 1
     },
     "doab-economics": {
-      "discovered": 2696,
-      "thematic_rejected": 2254,
-      "oa_evidence": 2696,
+      "discovered": 2698,
+      "thematic_rejected": 2256,
+      "oa_evidence": 2698,
       "access_verified": 33,
       "thematic_auto": 154,
       "thematic_review": 284,
@@ -189,12 +189,12 @@
       "thematic_rejected": 42
     },
     "nep-mon": {
-      "discovered": 126,
+      "discovered": 131,
       "thematic_auto": 75,
       "access_verified": 28,
       "oa_evidence": 28,
-      "thematic_rejected": 16,
-      "thematic_review": 35
+      "thematic_rejected": 18,
+      "thematic_review": 38
     },
     "nep-pke": {
       "discovered": 14,
@@ -223,8 +223,8 @@
     }
   },
   "health": {
-    "oa_pending": 8871,
-    "repec_metadata_pending": 1823,
+    "oa_pending": 8886,
+    "repec_metadata_pending": 1853,
     "publishable": 4,
     "pluralist_rescues_total": 10
   },
@@ -493,19 +493,6 @@
         "oa_status": "POR_VERIFICAR"
       },
       {
-        "candidate_id": "CAND-B30C1238E87504CB",
-        "title": "Creación y consolidación del archivo del Museo Nacional de las Intervenciones, Ciudad de México",
-        "source": "dialnet-articles-oai",
-        "type": "paper",
-        "score": "6.0",
-        "decision": "REVIEW",
-        "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=1.0;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=internacional-latinoamerica,economia-politica-instituciones;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
-        "relevance_score": "34",
-        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,economia-politica-instituciones;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=méxico;economia-politica-instituciones=institutions",
-        "access_status": "PUBLIC_ACCESS_VERIFIED",
-        "oa_status": "POR_VERIFICAR"
-      },
-      {
         "candidate_id": "CAND-C89CE98684AE51A6",
         "title": "El riesgo de ser verde.: La implementación de políticas climáticas en el Banco Central de Chile",
         "source": "dialnet-articles-oai",
@@ -515,19 +502,6 @@
         "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=1.0;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=macroeconomia-dinero,internacional-latinoamerica,finanzas-sector-publico;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
         "relevance_score": "50",
         "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=macroeconomia-dinero,internacional-latinoamerica,finanzas-sector-publico;anclas=monetary,financial;pluralismo_rescate=no;senales_pluralistas=ninguna;macroeconomia-dinero=monetary,central bank,banco central;internacional-latinoamerica=chile;finanzas-sector-publico=financial,banking",
-        "access_status": "PUBLIC_ACCESS_VERIFIED",
-        "oa_status": "POR_VERIFICAR"
-      },
-      {
-        "candidate_id": "CAND-EF44D56380A5C512",
-        "title": "Inteligencia artificial para la predicción de presupuestos financieros: Las redes neuronales marcan el camino",
-        "source": "dialnet-articles-oai",
-        "type": "paper",
-        "score": "6.0",
-        "decision": "REVIEW",
-        "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=1.0;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=macroeconomia-dinero,internacional-latinoamerica,finanzas-sector-publico;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
-        "relevance_score": "42",
-        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=macroeconomia-dinero,internacional-latinoamerica,finanzas-sector-publico;anclas=financial;pluralismo_rescate=no;senales_pluralistas=ninguna;macroeconomia-dinero=inflation;internacional-latinoamerica=latin american,mexico;finanzas-sector-publico=financial,fiscal,fiscal",
         "access_status": "PUBLIC_ACCESS_VERIFIED",
         "oa_status": "POR_VERIFICAR"
       },
@@ -610,6 +584,45 @@
         "oa_status": "POR_VERIFICAR"
       },
       {
+        "candidate_id": "CAND-A59BB24E59725732",
+        "title": "Génesis, características e implementación de políticas públicas de cuidados vinculadas a entornos rurales y agrarios. El programa Buena Cosecha en Tucumán, Argentina.",
+        "source": "dialnet-articles-oai",
+        "type": "paper",
+        "score": "5.5",
+        "decision": "REVIEW",
+        "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=0.5;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=internacional-latinoamerica,trabajo-distribucion-bienestar;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
+        "relevance_score": "32",
+        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,trabajo-distribucion-bienestar;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=argentina;trabajo-distribucion-bienestar=labor,employment,wage",
+        "access_status": "PUBLIC_ACCESS_VERIFIED",
+        "oa_status": "POR_VERIFICAR"
+      },
+      {
+        "candidate_id": "CAND-A6B1235C0A880A56",
+        "title": "Los desafíos contemporáneos del sujeto ante el Estado liberal: lecturas desde una teoría contrahegemónica del poder",
+        "source": "dialnet-articles-oai",
+        "type": "paper",
+        "score": "5.5",
+        "decision": "REVIEW",
+        "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=0.5;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=economia-politica-instituciones,internacional-latinoamerica;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
+        "relevance_score": "34",
+        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=economia-politica-instituciones,internacional-latinoamerica;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna;economia-politica-instituciones=poder;internacional-latinoamerica=latin american,global south",
+        "access_status": "PUBLIC_ACCESS_VERIFIED",
+        "oa_status": "POR_VERIFICAR"
+      },
+      {
+        "candidate_id": "CAND-B30C1238E87504CB",
+        "title": "Creación y consolidación del archivo del Museo Nacional de las Intervenciones, Ciudad de México",
+        "source": "dialnet-articles-oai",
+        "type": "paper",
+        "score": "5.5",
+        "decision": "REVIEW",
+        "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=0.5;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=internacional-latinoamerica,economia-politica-instituciones;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
+        "relevance_score": "34",
+        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,economia-politica-instituciones;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=méxico;economia-politica-instituciones=institutions",
+        "access_status": "PUBLIC_ACCESS_VERIFIED",
+        "oa_status": "POR_VERIFICAR"
+      },
+      {
         "candidate_id": "CAND-B3DBD1DDDD80B43D",
         "title": "Inserción sociolaboral de egresados de doctorado con perfil investigador en el norte de México",
         "source": "dialnet-articles-oai",
@@ -645,6 +658,19 @@
         "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=0.5;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=internacional-latinoamerica,desarrollo-estructura;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
         "relevance_score": "33",
         "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,desarrollo-estructura;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=argentina;desarrollo-estructura=industrialization",
+        "access_status": "PUBLIC_ACCESS_VERIFIED",
+        "oa_status": "POR_VERIFICAR"
+      },
+      {
+        "candidate_id": "CAND-EF44D56380A5C512",
+        "title": "Inteligencia artificial para la predicción de presupuestos financieros: Las redes neuronales marcan el camino",
+        "source": "dialnet-articles-oai",
+        "type": "paper",
+        "score": "5.5",
+        "decision": "REVIEW",
+        "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=0.5;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=macroeconomia-dinero,internacional-latinoamerica,finanzas-sector-publico;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
+        "relevance_score": "42",
+        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=macroeconomia-dinero,internacional-latinoamerica,finanzas-sector-publico;anclas=financial;pluralismo_rescate=no;senales_pluralistas=ninguna;macroeconomia-dinero=inflation;internacional-latinoamerica=latin american,mexico;finanzas-sector-publico=financial,fiscal,fiscal",
         "access_status": "PUBLIC_ACCESS_VERIFIED",
         "oa_status": "POR_VERIFICAR"
       }
@@ -1147,19 +1173,6 @@
         "oa_status": "POR_VERIFICAR"
       },
       {
-        "candidate_id": "CAND-B30C1238E87504CB",
-        "title": "Creación y consolidación del archivo del Museo Nacional de las Intervenciones, Ciudad de México",
-        "source": "dialnet-articles-oai",
-        "type": "paper",
-        "score": "6.0",
-        "decision": "REVIEW",
-        "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=1.0;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=internacional-latinoamerica,economia-politica-instituciones;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
-        "relevance_score": "34",
-        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,economia-politica-instituciones;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=méxico;economia-politica-instituciones=institutions",
-        "access_status": "PUBLIC_ACCESS_VERIFIED",
-        "oa_status": "POR_VERIFICAR"
-      },
-      {
         "candidate_id": "CAND-C89CE98684AE51A6",
         "title": "El riesgo de ser verde.: La implementación de políticas climáticas en el Banco Central de Chile",
         "source": "dialnet-articles-oai",
@@ -1169,19 +1182,6 @@
         "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=1.0;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=macroeconomia-dinero,internacional-latinoamerica,finanzas-sector-publico;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
         "relevance_score": "50",
         "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=macroeconomia-dinero,internacional-latinoamerica,finanzas-sector-publico;anclas=monetary,financial;pluralismo_rescate=no;senales_pluralistas=ninguna;macroeconomia-dinero=monetary,central bank,banco central;internacional-latinoamerica=chile;finanzas-sector-publico=financial,banking",
-        "access_status": "PUBLIC_ACCESS_VERIFIED",
-        "oa_status": "POR_VERIFICAR"
-      },
-      {
-        "candidate_id": "CAND-EF44D56380A5C512",
-        "title": "Inteligencia artificial para la predicción de presupuestos financieros: Las redes neuronales marcan el camino",
-        "source": "dialnet-articles-oai",
-        "type": "paper",
-        "score": "6.0",
-        "decision": "REVIEW",
-        "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=1.0;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=macroeconomia-dinero,internacional-latinoamerica,finanzas-sector-publico;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
-        "relevance_score": "42",
-        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=macroeconomia-dinero,internacional-latinoamerica,finanzas-sector-publico;anclas=financial;pluralismo_rescate=no;senales_pluralistas=ninguna;macroeconomia-dinero=inflation;internacional-latinoamerica=latin american,mexico;finanzas-sector-publico=financial,fiscal,fiscal",
         "access_status": "PUBLIC_ACCESS_VERIFIED",
         "oa_status": "POR_VERIFICAR"
       },
@@ -1264,6 +1264,45 @@
         "oa_status": "POR_VERIFICAR"
       },
       {
+        "candidate_id": "CAND-A59BB24E59725732",
+        "title": "Génesis, características e implementación de políticas públicas de cuidados vinculadas a entornos rurales y agrarios. El programa Buena Cosecha en Tucumán, Argentina.",
+        "source": "dialnet-articles-oai",
+        "type": "paper",
+        "score": "5.5",
+        "decision": "REVIEW",
+        "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=0.5;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=internacional-latinoamerica,trabajo-distribucion-bienestar;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
+        "relevance_score": "32",
+        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,trabajo-distribucion-bienestar;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=argentina;trabajo-distribucion-bienestar=labor,employment,wage",
+        "access_status": "PUBLIC_ACCESS_VERIFIED",
+        "oa_status": "POR_VERIFICAR"
+      },
+      {
+        "candidate_id": "CAND-A6B1235C0A880A56",
+        "title": "Los desafíos contemporáneos del sujeto ante el Estado liberal: lecturas desde una teoría contrahegemónica del poder",
+        "source": "dialnet-articles-oai",
+        "type": "paper",
+        "score": "5.5",
+        "decision": "REVIEW",
+        "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=0.5;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=economia-politica-instituciones,internacional-latinoamerica;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
+        "relevance_score": "34",
+        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=economia-politica-instituciones,internacional-latinoamerica;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna;economia-politica-instituciones=poder;internacional-latinoamerica=latin american,global south",
+        "access_status": "PUBLIC_ACCESS_VERIFIED",
+        "oa_status": "POR_VERIFICAR"
+      },
+      {
+        "candidate_id": "CAND-B30C1238E87504CB",
+        "title": "Creación y consolidación del archivo del Museo Nacional de las Intervenciones, Ciudad de México",
+        "source": "dialnet-articles-oai",
+        "type": "paper",
+        "score": "5.5",
+        "decision": "REVIEW",
+        "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=0.5;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=internacional-latinoamerica,economia-politica-instituciones;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
+        "relevance_score": "34",
+        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,economia-politica-instituciones;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=méxico;economia-politica-instituciones=institutions",
+        "access_status": "PUBLIC_ACCESS_VERIFIED",
+        "oa_status": "POR_VERIFICAR"
+      },
+      {
         "candidate_id": "CAND-B3DBD1DDDD80B43D",
         "title": "Inserción sociolaboral de egresados de doctorado con perfil investigador en el norte de México",
         "source": "dialnet-articles-oai",
@@ -1286,19 +1325,6 @@
         "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=0.5;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=economia-politica-instituciones,internacional-latinoamerica;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
         "relevance_score": "30",
         "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=economia-politica-instituciones,internacional-latinoamerica;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna;economia-politica-instituciones=power;internacional-latinoamerica=latin america",
-        "access_status": "PUBLIC_ACCESS_VERIFIED",
-        "oa_status": "POR_VERIFICAR"
-      },
-      {
-        "candidate_id": "CAND-E5B77B09DC53B357",
-        "title": "Art Déco en Argentina",
-        "source": "dialnet-articles-oai",
-        "type": "paper",
-        "score": "5.5",
-        "decision": "REVIEW",
-        "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=0.5;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=internacional-latinoamerica,desarrollo-estructura;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
-        "relevance_score": "33",
-        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,desarrollo-estructura;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=argentina;desarrollo-estructura=industrialization",
         "access_status": "PUBLIC_ACCESS_VERIFIED",
         "oa_status": "POR_VERIFICAR"
       }
