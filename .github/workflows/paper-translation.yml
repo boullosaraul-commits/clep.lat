@@ -25,7 +25,7 @@ jobs:
           python-version: "3.12"
       - name: Install Argos Translate EN-ES
         run: |
-          python -m pip install --disable-pip-version-check -q argostranslate
+          python -m pip install --disable-pip-version-check -q argostranslate==1.11.0
           python scripts/editorial/instalar_argos_en_es.py
       - name: Translate English paper metadata
         run: python scripts/editorial/traducir_papers.py
@@ -41,3 +41,5 @@ jobs:
           git commit -m "editorial: translate paper titles and abstracts"
           git pull --rebase origin main
           git push
+      - name: Verify cold EN-ES inference and isolated replay
+        run: python scripts/editorial/salud_traduccion.py

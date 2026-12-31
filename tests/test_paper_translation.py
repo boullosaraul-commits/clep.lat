@@ -68,5 +68,62 @@ class PaperTranslationTests(unittest.TestCase):
         self.assertEqual(row, original)
 
 
+    def test_academic_boundaries(self):
+        from traducir_papers import EnglishSentences
+        expected = ["Dr. Smith et al. (2020) estimate a U.S. growth rate of 2.5%.",
+                    "See Fig. 2 and Eq. (3).", "Profits satisfy P = I + C.",
+                    "This result holds for 12 firms."]
+        self.assertEqual(EnglishSentences().split_sentences(" ".join(expected)), expected)
+
+    def test_existing_record_is_immutable(self):
+        row = self.row(title_es="Título", summary_es="Resumen", translation_engine="human")
+        original = dict(row)
+        self.assertEqual(translate_rows([row], lambda _: self.fail()), 0)
+        self.assertEqual(row, original)
+
+    def test_partial_translation_preserves_title(self):
+        row = self.row(title_es="Título")
+        calls = []
+        translate_rows([row], lambda text: calls.append(text) or "Resumen")
+        self.assertEqual(calls, ["Original abstract."])
+        self.assertEqual(row["title_es"], "Título")
+
+    def test_failure_metrics_and_atomicity(self):
+        import contextlib
+        import csv
+        import io
+        import json
+        import tempfile
+        from unittest.mock import patch
+        import traducir_papers as module
+
+        with tempfile.TemporaryDirectory() as folder:
+            path = Path(folder) / "test.csv"
+            with path.open("w", newline="") as stream:
+                writer = csv.DictWriter(stream, fieldnames=self.row())
+                writer.writeheader()
+                writer.writerow(self.row())
+            original = path.read_bytes()
+            for key, error in [("segmentation_errors", module.SegmentationError()),
+                               ("translation_errors", RuntimeError()),
+                               ("persistence_errors", None)]:
+                out = io.StringIO()
+                with (self.subTest(key=key), patch.object(module, "CANDIDATES", path),
+                      patch.object(module, "_translator") as engine,
+                      patch.object(module, "package_version", return_value="test"),
+                      patch.object(Path, "replace", side_effect=OSError),
+                      contextlib.redirect_stdout(out)):
+                    engine.return_value.cache = {}
+                    engine.return_value.translate.side_effect = ["Título", error or "Resumen"]
+                    with self.assertRaises((RuntimeError, OSError)):
+                        module.main()
+                    metrics = json.loads(out.getvalue())
+                    self.assertEqual(metrics[key], 1)
+                    self.assertEqual(metrics["pending_articles"], 1)
+                    self.assertEqual(metrics["completed_fields"], 1 if error else 2)
+                    self.assertEqual(metrics["persisted_fields"], 0)
+                    self.assertEqual(path.read_bytes(), original)
+
+
 if __name__ == "__main__":
     unittest.main()
