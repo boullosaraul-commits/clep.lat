@@ -1,54 +1,54 @@
 {
-  "generated_at": "2026-12-31T18:43:35+00:00",
-  "records": 12262,
-  "academic_records": 10407,
+  "generated_at": "2027-01-01T18:54:53+00:00",
+  "records": 12272,
+  "academic_records": 10423,
   "missing_editorial_score": 0,
   "buckets": {
-    "0_4_9": 10373,
-    "5_6_9": 30,
-    "7_8_9": 4
+    "0_4_9": 10389,
+    "5_6_9": 31,
+    "7_8_9": 3
   },
   "decisions": {
-    "INELIGIBLE": 877,
-    "THEMATIC_REJECTED": 7742,
-    "THEMATIC_REVIEW": 1754,
-    "REVIEW": 30,
-    "PUBLISHABLE": 4
+    "INELIGIBLE": 868,
+    "THEMATIC_REJECTED": 7770,
+    "THEMATIC_REVIEW": 1751,
+    "REVIEW": 31,
+    "PUBLISHABLE": 3
   },
   "by_source": {
     "academic_oai": {
-      "0_4_9": 5952,
-      "5_6_9": 29,
-      "7_8_9": 4
+      "0_4_9": 5958,
+      "5_6_9": 30,
+      "7_8_9": 3
     },
     "crossref_academic": {
-      "0_4_9": 1076
+      "0_4_9": 1079
     },
     "doab_oai": {
-      "0_4_9": 2743
+      "0_4_9": 2744
     },
     "nep_report": {
-      "0_4_9": 602,
+      "0_4_9": 608,
       "5_6_9": 1
     }
   },
   "by_type": {
     "book": {
-      "0_4_9": 2743
+      "0_4_9": 2744
     },
     "chapter": {
-      "0_4_9": 719
+      "0_4_9": 721
     },
     "edition_translation": {
       "0_4_9": 102
     },
     "paper": {
-      "0_4_9": 5458,
-      "5_6_9": 29,
-      "7_8_9": 4
+      "0_4_9": 5464,
+      "5_6_9": 30,
+      "7_8_9": 3
     },
     "report": {
-      "0_4_9": 1313
+      "0_4_9": 1320
     },
     "special_issue": {
       "0_4_9": 6
@@ -60,11 +60,11 @@
   },
   "source_funnel": {
     "cepal-oai-publications": {
-      "discovered": 712,
-      "thematic_rejected": 259,
-      "thematic_review": 289,
+      "discovered": 718,
+      "thematic_rejected": 262,
+      "thematic_review": 294,
       "access_verified": 185,
-      "thematic_auto": 164
+      "thematic_auto": 162
     },
     "clacso-repository-oai": {
       "discovered": 306,
@@ -76,8 +76,8 @@
       "thematic_rescue": 1
     },
     "crossref-academic-novelties": {
-      "discovered": 1076,
-      "thematic_rejected": 587,
+      "discovered": 1079,
+      "thematic_rejected": 590,
       "thematic_review": 317,
       "thematic_auto": 170,
       "access_verified": 4,
@@ -86,11 +86,11 @@
     },
     "dialnet-articles-oai": {
       "discovered": 4950,
-      "thematic_rejected": 4139,
-      "thematic_review": 600,
+      "thematic_rejected": 4150,
+      "thematic_review": 594,
       "access_verified": 867,
-      "thematic_auto": 211,
-      "publishable": 4
+      "thematic_auto": 206,
+      "publishable": 3
     },
     "dialnet-theses-oai": {
       "discovered": 17,
@@ -100,12 +100,12 @@
       "thematic_auto": 1
     },
     "doab-economics": {
-      "discovered": 2743,
-      "thematic_rejected": 2297,
-      "oa_evidence": 2743,
+      "discovered": 2744,
+      "thematic_rejected": 2302,
+      "oa_evidence": 2744,
       "access_verified": 34,
-      "thematic_auto": 154,
-      "thematic_review": 288,
+      "thematic_auto": 151,
+      "thematic_review": 287,
       "thematic_rescue": 4
     },
     "nep-dev": {
@@ -182,19 +182,19 @@
       "oa_evidence": 1
     },
     "nep-mac": {
-      "discovered": 72,
-      "thematic_review": 18,
+      "discovered": 77,
+      "thematic_review": 17,
       "access_verified": 10,
       "oa_evidence": 10,
-      "thematic_auto": 11,
-      "thematic_rejected": 43
+      "thematic_auto": 12,
+      "thematic_rejected": 48
     },
     "nep-mon": {
-      "discovered": 133,
+      "discovered": 134,
       "thematic_auto": 75,
       "access_verified": 28,
       "oa_evidence": 28,
-      "thematic_rejected": 20,
+      "thematic_rejected": 21,
       "thematic_review": 38
     },
     "nep-pke": {
@@ -224,9 +224,9 @@
     }
   },
   "health": {
-    "oa_pending": 9083,
-    "repec_metadata_pending": 1848,
-    "publishable": 4,
+    "oa_pending": 9099,
+    "repec_metadata_pending": 1842,
+    "publishable": 3,
     "pluralist_rescues_total": 10
   },
   "calibration_sample": {
@@ -494,19 +494,6 @@
         "oa_status": "POR_VERIFICAR"
       },
       {
-        "candidate_id": "CAND-844DAE39DFCCB5B9",
-        "title": "Na luta por uma vida melhor: percepções sobre os efeitos do programa de assistência estudantil",
-        "source": "dialnet-articles-oai",
-        "type": "paper",
-        "score": "6.0",
-        "decision": "REVIEW",
-        "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=1.0;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=economia-politica-instituciones,internacional-latinoamerica,trabajo-distribucion-bienestar,finanzas-sector-publico;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
-        "relevance_score": "52",
-        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=economia-politica-instituciones,internacional-latinoamerica,trabajo-distribucion-bienestar,finanzas-sector-publico;anclas=economic,financial,inequality;pluralismo_rescate=no;senales_pluralistas=ninguna;economia-politica-instituciones=institutions;internacional-latinoamerica=brazil;trabajo-distribucion-bienestar=inequality;finanzas-sector-publico=financial",
-        "access_status": "PUBLIC_ACCESS_VERIFIED",
-        "oa_status": "POR_VERIFICAR"
-      },
-      {
         "candidate_id": "CAND-F3FCAFC98E4548F2",
         "title": "Vigilancia tecnológica y análisis bibliométrico para la innovación agroecológica en el sector cafetalero cubano: caso del proyecto ADAPCAFE",
         "source": "dialnet-articles-oai",
@@ -607,6 +594,19 @@
         "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=0.5;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=internacional-latinoamerica,trabajo-distribucion-bienestar;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
         "relevance_score": "32",
         "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,trabajo-distribucion-bienestar;anclas=desigualdad;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=chile;trabajo-distribucion-bienestar=desigualdad",
+        "access_status": "PUBLIC_ACCESS_VERIFIED",
+        "oa_status": "POR_VERIFICAR"
+      },
+      {
+        "candidate_id": "CAND-844DAE39DFCCB5B9",
+        "title": "Na luta por uma vida melhor: percepções sobre os efeitos do programa de assistência estudantil",
+        "source": "dialnet-articles-oai",
+        "type": "paper",
+        "score": "5.5",
+        "decision": "REVIEW",
+        "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=0.5;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=economia-politica-instituciones,internacional-latinoamerica,trabajo-distribucion-bienestar,finanzas-sector-publico;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
+        "relevance_score": "52",
+        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=economia-politica-instituciones,internacional-latinoamerica,trabajo-distribucion-bienestar,finanzas-sector-publico;anclas=economic,financial,inequality;pluralismo_rescate=no;senales_pluralistas=ninguna;economia-politica-instituciones=institutions;internacional-latinoamerica=brazil;trabajo-distribucion-bienestar=inequality;finanzas-sector-publico=financial",
         "access_status": "PUBLIC_ACCESS_VERIFIED",
         "oa_status": "POR_VERIFICAR"
       },
@@ -1044,6 +1044,19 @@
         "oa_status": "POR_VERIFICAR"
       },
       {
+        "candidate_id": "CAND-225BD47F5A405583",
+        "title": "La crítica cultural en tiempos de neoliberalismo. Entrevista a Alberto Santamaría",
+        "source": "dialnet-articles-oai",
+        "type": "paper",
+        "score": "6.5",
+        "decision": "REVIEW",
+        "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=0.5;O=0.0;R=0.0;H=2.0;freshness=bounded_stream_detection;areas=economia-politica-instituciones,historia-pensamiento-metodologia;plural_explicit=marxista;plural_concepts=ninguna;plural_history=ninguna",
+        "relevance_score": "30",
+        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=economia-politica-instituciones,historia-pensamiento-metodologia;anclas=capitalismo;pluralismo_rescate=no;senales_pluralistas=marxista;economia-politica-instituciones=capitalismo;historia-pensamiento-metodologia=marxista",
+        "access_status": "PUBLIC_ACCESS_VERIFIED",
+        "oa_status": "POR_VERIFICAR"
+      },
+      {
         "candidate_id": "CAND-378A063046B57974",
         "title": "La evasión fiscal y su efecto en la recaudación municipal en América Latina: una revisión sistemática",
         "source": "dialnet-articles-oai",
@@ -1174,19 +1187,6 @@
         "oa_status": "POR_VERIFICAR"
       },
       {
-        "candidate_id": "CAND-844DAE39DFCCB5B9",
-        "title": "Na luta por uma vida melhor: percepções sobre os efeitos do programa de assistência estudantil",
-        "source": "dialnet-articles-oai",
-        "type": "paper",
-        "score": "6.0",
-        "decision": "REVIEW",
-        "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=1.0;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=economia-politica-instituciones,internacional-latinoamerica,trabajo-distribucion-bienestar,finanzas-sector-publico;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
-        "relevance_score": "52",
-        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=economia-politica-instituciones,internacional-latinoamerica,trabajo-distribucion-bienestar,finanzas-sector-publico;anclas=economic,financial,inequality;pluralismo_rescate=no;senales_pluralistas=ninguna;economia-politica-instituciones=institutions;internacional-latinoamerica=brazil;trabajo-distribucion-bienestar=inequality;finanzas-sector-publico=financial",
-        "access_status": "PUBLIC_ACCESS_VERIFIED",
-        "oa_status": "POR_VERIFICAR"
-      },
-      {
         "candidate_id": "CAND-F3FCAFC98E4548F2",
         "title": "Vigilancia tecnológica y análisis bibliométrico para la innovación agroecológica en el sector cafetalero cubano: caso del proyecto ADAPCAFE",
         "source": "dialnet-articles-oai",
@@ -1304,6 +1304,19 @@
         "oa_status": "POR_VERIFICAR"
       },
       {
+        "candidate_id": "CAND-844DAE39DFCCB5B9",
+        "title": "Na luta por uma vida melhor: percepções sobre os efeitos do programa de assistência estudantil",
+        "source": "dialnet-articles-oai",
+        "type": "paper",
+        "score": "5.5",
+        "decision": "REVIEW",
+        "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=0.5;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=economia-politica-instituciones,internacional-latinoamerica,trabajo-distribucion-bienestar,finanzas-sector-publico;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
+        "relevance_score": "52",
+        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=economia-politica-instituciones,internacional-latinoamerica,trabajo-distribucion-bienestar,finanzas-sector-publico;anclas=economic,financial,inequality;pluralismo_rescate=no;senales_pluralistas=ninguna;economia-politica-instituciones=institutions;internacional-latinoamerica=brazil;trabajo-distribucion-bienestar=inequality;finanzas-sector-publico=financial",
+        "access_status": "PUBLIC_ACCESS_VERIFIED",
+        "oa_status": "POR_VERIFICAR"
+      },
+      {
         "candidate_id": "CAND-A59BB24E59725732",
         "title": "Génesis, características e implementación de políticas públicas de cuidados vinculadas a entornos rurales y agrarios. El programa Buena Cosecha en Tucumán, Argentina.",
         "source": "dialnet-articles-oai",
@@ -1328,19 +1341,6 @@
         "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=economia-politica-instituciones,internacional-latinoamerica;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna;economia-politica-instituciones=poder;internacional-latinoamerica=latin american,global south",
         "access_status": "PUBLIC_ACCESS_VERIFIED",
         "oa_status": "POR_VERIFICAR"
-      },
-      {
-        "candidate_id": "CAND-B30C1238E87504CB",
-        "title": "Creación y consolidación del archivo del Museo Nacional de las Intervenciones, Ciudad de México",
-        "source": "dialnet-articles-oai",
-        "type": "paper",
-        "score": "5.5",
-        "decision": "REVIEW",
-        "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=0.5;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=internacional-latinoamerica,economia-politica-instituciones;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
-        "relevance_score": "34",
-        "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=internacional-latinoamerica,economia-politica-instituciones;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna;internacional-latinoamerica=méxico;economia-politica-instituciones=institutions",
-        "access_status": "PUBLIC_ACCESS_VERIFIED",
-        "oa_status": "POR_VERIFICAR"
       }
     ]
   },
@@ -1355,19 +1355,6 @@
       "components": "editorial_decision=PUBLISHABLE;P=3.0;V=2.0;A=0.5;O=0.0;R=1.0;H=1.0;freshness=bounded_stream_detection;areas=economia-politica-instituciones,historia-pensamiento-metodologia,internacional-latinoamerica,trabajo-distribucion-bienestar;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=political economy",
       "relevance_score": "53",
       "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=economia-politica-instituciones,historia-pensamiento-metodologia,internacional-latinoamerica,trabajo-distribucion-bienestar;anclas=economic,economy,political economy;pluralismo_rescate=no;senales_pluralistas=political economy;economia-politica-instituciones=political economy;historia-pensamiento-metodologia=political economy;internacional-latinoamerica=argentina,colombia;trabajo-distribucion-bienestar=employment",
-      "access_status": "PUBLIC_ACCESS_VERIFIED",
-      "oa_status": "POR_VERIFICAR"
-    },
-    {
-      "candidate_id": "CAND-225BD47F5A405583",
-      "title": "La crítica cultural en tiempos de neoliberalismo. Entrevista a Alberto Santamaría",
-      "source": "dialnet-articles-oai",
-      "type": "paper",
-      "score": "7.0",
-      "decision": "PUBLISHABLE",
-      "components": "editorial_decision=PUBLISHABLE;P=3.0;V=1.0;A=1.0;O=0.0;R=0.0;H=2.0;freshness=bounded_stream_detection;areas=economia-politica-instituciones,historia-pensamiento-metodologia;plural_explicit=marxista;plural_concepts=ninguna;plural_history=ninguna",
-      "relevance_score": "30",
-      "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=economia-politica-instituciones,historia-pensamiento-metodologia;anclas=capitalismo;pluralismo_rescate=no;senales_pluralistas=marxista;economia-politica-instituciones=capitalismo;historia-pensamiento-metodologia=marxista",
       "access_status": "PUBLIC_ACCESS_VERIFIED",
       "oa_status": "POR_VERIFICAR"
     },
@@ -1498,6 +1485,19 @@
       "components": "editorial_decision=REVIEW;P=3.0;V=2.0;A=0.5;O=0.0;R=1.0;H=0.0;freshness=bounded_stream_detection;areas=economia-politica-instituciones,internacional-latinoamerica;plural_explicit=ninguna;plural_concepts=ninguna;plural_history=ninguna",
       "relevance_score": "30",
       "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=economia-politica-instituciones,internacional-latinoamerica;anclas=ninguna;pluralismo_rescate=no;senales_pluralistas=ninguna;economia-politica-instituciones=institutions;internacional-latinoamerica=brazil",
+      "access_status": "PUBLIC_ACCESS_VERIFIED",
+      "oa_status": "POR_VERIFICAR"
+    },
+    {
+      "candidate_id": "CAND-225BD47F5A405583",
+      "title": "La crítica cultural en tiempos de neoliberalismo. Entrevista a Alberto Santamaría",
+      "source": "dialnet-articles-oai",
+      "type": "paper",
+      "score": "6.5",
+      "decision": "REVIEW",
+      "components": "editorial_decision=REVIEW;P=3.0;V=1.0;A=0.5;O=0.0;R=0.0;H=2.0;freshness=bounded_stream_detection;areas=economia-politica-instituciones,historia-pensamiento-metodologia;plural_explicit=marxista;plural_concepts=ninguna;plural_history=ninguna",
+      "relevance_score": "30",
+      "relevance_reasons": "decision=PROMOCION_AUTOMATICA;disciplina=economia;areas=economia-politica-instituciones,historia-pensamiento-metodologia;anclas=capitalismo;pluralismo_rescate=no;senales_pluralistas=marxista;economia-politica-instituciones=capitalismo;historia-pensamiento-metodologia=marxista",
       "access_status": "PUBLIC_ACCESS_VERIFIED",
       "oa_status": "POR_VERIFICAR"
     }
